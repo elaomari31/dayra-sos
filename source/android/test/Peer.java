@@ -1,0 +1,4 @@
+package app.dayra.sos; import java.io.File; import java.util.Map;
+/** The other person's phone, from a terminal. args: DIR RELAY CODE [alert-id kind] */
+public class Peer { public static void main(String[] a) throws Exception { new File(a[0]).mkdirs(); Core c = new Core(new File(a[0]), a[1], new Core.Listener() { public void changed() {} public void received(String x, String y, String j, boolean n) { System.out.println("GOT " + x + "/" + y + " " + j); } });
+  c.put("members", c.uid(), "{\"name\":\"خويا\"}"); c.start(); System.out.println("join " + c.join(a[2])); if (a.length > 3) c.put("alerts", a[3], "{\"by\":\"" + c.uid() + "\",\"kind\":\"" + a[4] + "\",\"note\":\"\",\"at\":" + System.currentTimeMillis() + ",\"open\":true,\"lat\":34.2611,\"lng\":-6.5802}"); Thread.sleep(20000); System.out.println("pending " + c.pending()); System.exit(0); } }

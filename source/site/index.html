@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ar-MA" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dayra SOS</title>
+<meta name="claude:search" content="Private danger-alert app in Darija for a family or group of friends in Rabat, Salé and Kenitra. One press tells the circle you are in danger, or that a mugging, theft or accident happened, with the place on a real city map; relatives answer that they are coming. Includes ready WhatsApp and SMS messages and Moroccan emergency numbers. Trial, unofficial family safety, SOS and panic-button app.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10202a);--ink:light-dark(#10222d,#eef5f7);--mut:light-dark(#52646f,#a5b7c0);--line:light-dark(#dbe3e6,#2a3f4b);--soft:light-dark(#eef4f5,#1a2e39);
+--teal:#075e68;--red:light-dark(#d92c1c,#ff6a57);--redbg:#d92c1c;--sea:light-dark(#a5d8e2,#0a3340);--land:light-dark(#faf8f1,#182a33);--r1:light-dark(#f2b84b,#a87a2b);--r2:light-dark(#f6d58e,#6e5a34);--r3:light-dark(#dcd9cd,#334953);--r4:light-dark(#e8e5da,#263b45);--tram:light-dark(#b0482f,#c9735c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html,body{height:100%}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Readex Pro",Tahoma,sans-serif;overflow:hidden;display:grid;grid-template:auto minmax(0,42fr) minmax(0,58fr) auto/minmax(0,1fr)}
+button,input,textarea,select{font:inherit;color:inherit}button{cursor:pointer;min-height:44px;border:0;border-radius:12px;background:var(--soft);padding:8px 14px}
+:focus-visible{outline:3px solid #f2a516;outline-offset:2px}
+header{background:var(--teal);color:#fff;display:flex;align-items:center;gap:12px;padding:8px 16px;--claude-color:#fff;--claude-background:transparent}
+h1{font-size:21px;line-height:1.1;margin:0;direction:ltr;text-align:right}header p{margin:2px 0 0;font-size:13px;line-height:1.3}header div{flex:1}
+#sos{background:var(--redbg);color:#fff;font-weight:700;padding:8px 18px}
+#mapw{position:relative;z-index:0}#map{position:absolute;inset:0;background:var(--land);font:inherit}
+.leaflet-container a{color:inherit}.leaflet-control-attribution{background:var(--bg)!important;color:var(--mut)!important;font-size:11px;direction:ltr}
+.leaflet-bar a{background:var(--bg);color:var(--ink)!important;border-color:var(--line);width:40px!important;height:40px!important;line-height:40px!important}
+.pl{color:var(--mut);font-size:13px;white-space:nowrap;text-align:center;text-shadow:0 0 3px var(--land),0 0 3px var(--land),0 0 3px var(--land)}.pl.m{font-weight:700;color:var(--ink);font-size:14px}
+.pin{display:grid;place-items:center;border-radius:50% 50% 50% 4px;transform:rotate(-45deg);width:38px;height:38px;border:3px solid #fff;box-shadow:0 2px 6px #0006}.pin svg{width:20px;transform:rotate(45deg)}.pin.on{outline:5px solid #f2a51699}.pin.pending{border-style:dashed}.pin.closed{filter:grayscale(1);opacity:.65}
+.k0{background:#d92c1c;color:#fff}.k1{background:#f2b11d;color:#2b1d00}.k2{background:#1c62c4;color:#fff}
+.me{width:20px;height:20px;border-radius:50%;background:#075e68;border:4px solid #fff;box-shadow:0 1px 5px #0008}.pick{width:30px;height:30px;border-radius:50%;border:5px solid #d92c1c;background:#fff8;box-shadow:0 0 0 3px #fff}
+#city{position:absolute;z-index:500;top:10px;right:10px}#city button{background:var(--bg);box-shadow:0 1px 5px #0005}#city [aria-pressed=true]{background:var(--ink)}
+#hint{position:absolute;z-index:500;top:64px;right:10px;left:62px;background:var(--ink);color:var(--bg);border-radius:12px;padding:8px 14px;font-size:14px}
+main{overflow-y:auto;padding:14px 16px 24px;border-top:1px solid var(--line)}
+h2{font-size:22px;line-height:1.2;margin:0 0 10px}h3{font-size:16px;margin:20px 0 8px}p{margin:0 0 10px}.mut{color:var(--mut);font-size:14px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.scroll{display:flex;gap:8px;overflow-x:auto;padding:3px;margin:0 -3px 8px}.scroll button{flex:none;white-space:nowrap}
+[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+#list,.pp{list-style:none;margin:0;padding:0}li.it{border-bottom:1px solid var(--line)}
+li.it>button{width:100%;display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;text-align:start;background:none;border-radius:0;padding:13px 0}
+.ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center}.ic svg{width:24px}.it b{display:block;font-weight:700;line-height:1.35}.it .mut{display:block;font-size:13px}
+.st{font-weight:700}.st.live{color:var(--ink)}.st.ok{color:light-dark(#075e68,#6fd0da)}.st.pending{color:light-dark(#8a5a00,#f5c255)}
+input[type=text],input[type=tel],textarea,select{width:100%;min-height:46px;background:var(--bg);border:1px solid var(--mut);border-radius:12px;padding:10px 12px;font-size:16px}label,legend{font-weight:500;display:block;margin:14px 0 6px;padding:0}fieldset{border:0;margin:0;padding:0}
+#cats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}#cats button{display:grid;justify-items:center;gap:4px;font-size:13px;line-height:1.25;padding:8px 2px;align-content:start}
+.go{background:var(--teal);color:#fff;font-weight:700}.bad{background:var(--redbg);color:#fff}.wide{width:100%}
+.big{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}
+.tl{list-style:none;margin:0;padding:0 14px 0 0;border-right:3px solid var(--line)}.tl li{padding:0 0 14px;white-space:pre-wrap;overflow-wrap:anywhere}.tl time{display:block;color:var(--mut);font-size:13px}
+
+input[type=range]{width:100%;accent-color:var(--teal);height:44px}
+nav{display:grid;grid-template-columns:repeat(3,1fr);background:var(--bg);border-top:1px solid var(--line);padding:4px 8px}nav button{background:none;font-size:13px;padding:4px;display:grid;justify-items:center;gap:0;position:relative;color:var(--mut)}nav svg{width:24px}nav [aria-current=page]{color:var(--ink);font-weight:700}
+#cnt{position:absolute;top:0;right:calc(50% + 6px);background:var(--redbg);color:#fff;border-radius:10px;padding:0 6px;font-size:13px;line-height:20px}
+dialog{border:0;border-radius:20px;background:var(--bg);color:var(--ink);width:min(420px,calc(100% - 32px));padding:20px}dialog::backdrop{background:#0009}
+.call{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;border-radius:14px;margin-bottom:8px;color:#fff;background:var(--redbg);text-decoration:none;font-weight:700}.call b{font-size:32px;line-height:1}.call:nth-of-type(n+2){background:var(--teal)}
+#toast{position:fixed;z-index:900;bottom:78px;left:16px;right:16px;margin:auto;max-width:420px;background:var(--ink);color:var(--bg);border-radius:14px;padding:12px 16px}
+#panic{width:100%;min-height:116px;background:var(--redbg);color:#fff;border-radius:24px;font-size:30px;font-weight:700;line-height:1.2;box-shadow:inset 0 -7px #0003}#panic small{display:block;font-size:14px;font-weight:400;margin-top:6px}#panic.arm{background:#f2b11d;color:#2b1d00}
+.loc{margin:14px 0 0}.loc p{margin:0 0 8px}#err,#cerr{color:var(--red);margin:10px 0}#alarm{background:var(--redbg);color:#fff;border-radius:16px;padding:12px 14px;margin-bottom:14px}#alarm button{background:#fff;color:#8e1409;font-weight:700;margin-top:8px}
+.pp li{display:flex;gap:8px;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding:10px 0}.nw{flex-wrap:nowrap}.row a{display:inline-flex;align-items:center;min-height:44px;border-radius:12px;padding:8px 14px;background:var(--teal);color:#fff;text-decoration:none}.box{background:var(--soft);border-radius:16px;padding:12px 14px;margin:12px 0}
+#code{font-size:21px;font-weight:700;margin:4px 0;letter-spacing:.04em}
+.who{background:var(--teal);color:#fff;border-radius:14px;padding:3px 10px;font-size:13px;white-space:nowrap;width:max-content;transform:translate(-50%,-130%);border:2px solid #fff}
+@media(min-width:680px){body{grid-template:auto minmax(0,1fr) auto/minmax(320px,400px) minmax(0,1fr)}header{grid-column:1/-1}#mapw{grid-area:2/2/4/3}main{grid-area:2/1;border:0}nav{grid-area:3/1}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style></head><body>
+<header><div><h1>Dayra SOS</h1><p>شبكة خاصة ديال العائلة والصحاب</p></div><claude-share></claude-share><button id="sos">19 / 15</button></header>
+<section id="mapw" aria-label="الخريطة"><div id="map"></div><div id="city" class="row"></div><div id="hint" hidden></div></section>
+<main id="main">
+<div id="alarm" role="alert" hidden></div>
+<section id="v-home"><h2>علّم الشبكة ديالك</h2>
+<button id="panic"><span id="pt">راني فخطر</span><small id="ps">ورك، وعندك 3 ثواني باش تلغي</small></button>
+<div class="loc"><p id="where"></p><div class="row"><button id="gps">لقاني بـGPS</button><button id="setpos">حدّد فالخريطة</button></div><p class="mut" id="gpst" role="status"></p></div>
+<fieldset><legend>ولا ختار شنو وقع</legend><div id="cats"></div></fieldset>
+<label for="de">زيد شي كلمة (اختياري)</label><textarea id="de" rows="2" maxlength="400" placeholder="مثلا: حدا الفرماصيان، لابس كحل"></textarea>
+<p id="err" role="alert"></p><button class="go wide" id="send">صيفط التنبيه</button>
+<button class="wide" id="safe" style="margin-top:8px">وصلت بخير</button><p class="mut" id="mode" style="margin-top:12px"></p></section>
+<section id="v-feed" hidden><h2>التنبيهات</h2><ul id="list"></ul><p id="none" hidden>ما كاين حتى تنبيه. كلشي بخير.</p><p class="mut" style="margin-top:14px">اللي مكتوب عليهم «مثال» مخترعين غير للتجربة. <button id="ex"></button></p></section>
+<section id="v-detail" hidden><button data-v="feed">رجوع</button><div id="dbody" style="margin-top:12px"></div><div id="own"></div><div id="out"></div>
+<div id="dact"><div class="big" id="rep"></div><h3>شنو طرا من بعد</h3><ol class="tl" id="tl"></ol><label for="up">كتب ليهم</label><textarea id="up" rows="2" maxlength="300"></textarea><button class="go" id="upgo" style="margin-top:8px">صيفط</button></div></section>
+<section id="v-circle" hidden><h2>الشبكة ديالي</h2>
+<div id="nat" hidden><div id="nocode"><p id="full" role="alert" style="color:var(--red)" hidden>هاد الشبكة عامرة، فيها 10 ديال الناس. دير شبكة ديالك ولا طلب منهم بلاصة.</p><p>واحد فيكم يدير شبكة جديدة ويصيفط الكود. لاخر يدخل نفس الكود.</p><button class="go wide" id="mk">دير شبكة جديدة</button><label for="jc">ولا دخل الكود اللي عطاوك</label><div class="row nw"><input type="text" id="jc" dir="ltr" maxlength="24" autocomplete="off" autocapitalize="characters"><button class="go" id="jgo">دخل</button></div></div>
+<div id="hascode" class="box"><b>الكود ديال الشبكة</b><p id="code" dir="ltr"></p><p id="num"></p><p class="mut">غير اللي عندو هاد الكود كيشوف التنبيهات ديالكم. ما تعطيه غير للي كتيق فيه.</p><div class="row"><button class="go" id="shc">صيفط الكود</button><button id="test">صيفط تجربة</button><button id="lv">خرج من الشبكة</button></div></div>
+<div id="fix"></div><p id="nerr" role="alert" style="color:var(--red)"></p></div><label for="nm">السمية اللي غيشوفو</label><div class="row nw"><input type="text" id="nm" maxlength="30" autocomplete="off" placeholder="مثلا: يوسف"><button class="go" id="nmgo">سجل</button></div>
+<h3>اللي داخلين للتطبيق</h3><ul class="pp" id="ppl"></ul><p class="mut" id="pnone"></p>
+<h3>نمر ديال العائلة والصحاب</h3><p class="mut">باش توجد ليهم ميساج واتساب ولا SMS. النمر كيبقاو غير فهاد الجهاز.</p><ul class="pp" id="cts"></ul>
+<label for="cn">السمية</label><input type="text" id="cn" maxlength="30" autocomplete="off"><label for="cp">النمرة</label><input type="tel" id="cp" maxlength="20" dir="ltr" autocomplete="off" placeholder="06 00 00 00 00"><p id="cerr" role="alert"></p><button class="go" id="cgo">زيد النمرة</button></section>
+</main>
+<nav id="nav"></nav>
+<dialog id="dlg" aria-labelledby="dt"><h2 id="dt">حالة مستعجلة</h2><p>هاد التطبيق ما كيوصلش للبوليس. عيّط نتا، وقول البلاصة هي الأولى.</p>
+<a class="call" href="tel:19"><span>البوليس (المدينة)</span><b>19</b></a><a class="call" href="tel:177"><span>الدرك الملكي (خارج المدينة)</span><b>177</b></a><a class="call" href="tel:15"><span>الإسعاف والوقاية المدنية</span><b>15</b></a>
+<p class="mut" id="sosloc"></p><div class="row"><button id="cploc">كوبي البلاصة</button><button id="dx">سد</button></div></dialog>
+<div id="toast" role="status" hidden></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="app.js"></script></body></html>

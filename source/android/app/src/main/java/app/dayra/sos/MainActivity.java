@@ -36,7 +36,7 @@ public class MainActivity extends Activity {
             @Override public boolean shouldOverrideUrlLoading(WebView v, WebResourceRequest r) {
                 Uri u = r.getUrl(); if (HOST.equals(u.getHost())) return false;
                 String c = String.valueOf(u.getScheme());
-                try { if (c.equals("tel")) startActivity(new Intent(Intent.ACTION_DIAL, u)); else if (c.equals("sms")) startActivity(new Intent(Intent.ACTION_SENDTO, u)); else if (c.equals("https")) startActivity(new Intent(Intent.ACTION_VIEW, u)); } catch (ActivityNotFoundException e) { android.widget.Toast.makeText(MainActivity.this, "ما لقيناش التطبيق اللي يحل هادشي", android.widget.Toast.LENGTH_LONG).show(); }
+                try { if (c.equals("tel")) startActivity(new Intent(Intent.ACTION_DIAL, u)); else if (c.equals("sms")) startActivity(new Intent(Intent.ACTION_SENDTO, u)); else if (c.equals("https")) startActivity(new Intent(Intent.ACTION_VIEW, u)); } catch (ActivityNotFoundException e) { android.widget.Toast.makeText(MainActivity.this, "لا يوجد تطبيق لفتح هذا الرابط", android.widget.Toast.LENGTH_LONG).show(); }
                 return true; } });
         web.loadUrl("https://" + HOST + "/");
         ask(); if (!core.code().isEmpty()) AlertService.start(this);

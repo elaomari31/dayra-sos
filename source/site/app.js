@@ -3,24 +3,24 @@ const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=
 const svg=p=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
 // kind: [button label, colour group, icon, sentence the circle reads]
 const C={
-danger:['خطر',0,'<path d="M12 3 2 20h20zM12 10v5M12 17.500v.1"/>','راني فخطر'],
-mug:['كريساج',0,'<path d="m4 20 5-5M8 13l3 3M10 14 20 3v6l-7 8z"/>','تكريسيت'],
-theft:['سرقة',0,'<path d="M5 8h14l1 12H4zM9 8V6a3 3 0 0 1 6 0v2"/>','تسرقت'],
-follow:['تابعني شي واحد',0,'<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>','شي واحد تابعني'],
-crash:['كسيدة',1,'<path d="M3 16v-4l2-5h14l2 5v4zM3 12h18M6 16v3M18 16v3"/>','درت كسيدة'],
-fire:['عافية',1,'<path d="M12 3c1 4 6 6 6 11a6 6 0 0 1-12 0c0-2 1-4 3-5 0 2 1 3 2 3 1-3-1-5 1-9z"/>','شعلات العافية'],
-health:['مريض',2,'<path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/>','مريض ومحتاج مساعدة'],
-lost:['تلفت',2,'<path d="M12 21s7-7 7-12a7 7 0 0 0-14 0c0 5 7 12 7 12z"/><circle cx="12" cy="9" r="2.500"/>','تلفت وما عرفتش فين أنا'],
-test:['تجربة',2,'<path d="m4 12 5 5L20 6"/>','هادي غير تجربة'],
-other:['مشكل آخر',2,'<path d="M12 6v8M12 18v.1"/><circle cx="12" cy="12" r="10"/>','عندي مشكل ومحتاج مساعدة']};
+danger:['خطر',0,'<path d="M12 3 2 20h20zM12 10v5M12 17.500v.1"/>','أنا في خطر'],
+mug:['اعتداء',0,'<path d="m4 20 5-5M8 13l3 3M10 14 20 3v6l-7 8z"/>','تعرضت لاعتداء وسرقة'],
+theft:['سرقة',0,'<path d="M5 8h14l1 12H4zM9 8V6a3 3 0 0 1 6 0v2"/>','تعرضت للسرقة'],
+follow:['ملاحقة',0,'<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>','هناك من يلاحقني'],
+crash:['حادث سير',1,'<path d="M3 16v-4l2-5h14l2 5v4zM3 12h18M6 16v3M18 16v3"/>','تعرضت لحادث سير'],
+fire:['حريق',1,'<path d="M12 3c1 4 6 6 6 11a6 6 0 0 1-12 0c0-2 1-4 3-5 0 2 1 3 2 3 1-3-1-5 1-9z"/>','اندلع حريق'],
+health:['حالة صحية',2,'<path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/>','أنا مريض وأحتاج إلى مساعدة'],
+lost:['ضللت الطريق',2,'<path d="M12 21s7-7 7-12a7 7 0 0 0-14 0c0 5 7 12 7 12z"/><circle cx="12" cy="9" r="2.500"/>','ضللت الطريق ولا أعرف مكاني'],
+test:['تجربة',2,'<path d="m4 12 5 5L20 6"/>','هذه مجرد تجربة'],
+other:['مشكلة أخرى',2,'<path d="M12 6v8M12 18v.1"/><circle cx="12" cy="12" r="10"/>','لدي مشكلة وأحتاج إلى مساعدة']};
 const cat=k=>Object.hasOwn(C,k)?C[k]:C.other;
 const CT={rabat:['الرباط وسلا',[34.012,-6.832]],kenitra:['القنيطرة',[34.258,-6.585]]};
-const R={come:'جاي عندك',call:'عيّطت للنجدة',saw:'شفتها'};
+const R={come:'أنا قادم إليك',call:'اتصلت بالنجدة',saw:'رأيت التنبيه'};
 const ls={get(k,d){try{return JSON.parse(localStorage.getItem('pa_'+k))??d}catch{return d}},set(k,v){try{localStorage.setItem('pa_'+k,JSON.stringify(v))}catch{}}};
 const T0=Date.now(),mn=60000;
 // invented examples, always labelled in the interface
-const EX=[{id:'ex0',ex:1,who:'سارة',kind:'follow',note:'خارجة من الخدمة، غادية جهة الترام.',lat:33.9985,lng:-6.8475,at:T0-6*mn,open:true,ups:[{text:'كريم: جاي عندك',at:T0-4*mn}]},
-{id:'ex1',ex:1,who:'كريم',kind:'crash',note:'الطوموبيل تضربات، أنا بخير.',lat:34.2611,lng:-6.5792,at:T0-150*mn,open:false,ups:[{text:'كريم: راني بخير',at:T0-95*mn}]}];
+const EX=[{id:'ex0',ex:1,who:'سارة',kind:'follow',note:'خرجت من العمل، وأتجه نحو الترام.',lat:33.9985,lng:-6.8475,at:T0-6*mn,open:true,ups:[{text:'كريم: أنا قادم إليك',at:T0-4*mn}]},
+{id:'ex1',ex:1,who:'كريم',kind:'crash',note:'تضررت السيارة، وأنا بخير.',lat:34.2611,lng:-6.5792,at:T0-150*mn,open:false,ups:[{text:'كريم: أنا بخير',at:T0-95*mn}]}];
 const S={alerts:{},replies:{},members:{}};
 /* Inside the Android app, window.Native stores, encrypts and delivers; on the web it is absent. */
 const N=window.Native;let NS=N?JSON.parse(N.state()):null;
@@ -28,12 +28,12 @@ let db=null,me='local',shared=false,loaded=false,view='home',cur=null,showEx=ls.
 if(!Object.hasOwn(CT,city))city='rabat';
 let pos=ls.get('pos',null); // {lat,lng,at,src}
 const km=(a,b)=>{const r=Math.PI/180,x=(b.lng-a.lng)*r*Math.cos((a.lat+b.lat)/2*r),y=(b.lat-a.lat)*r;return 6371*Math.hypot(x,y)};
-const area=p=>{let b=null,d=4;for(const x of places){const k=km(p,{lat:x[1],lng:x[2]});if(k<d){d=k;b=x[0]}}return b?'قريب من '+b:p.lat.toFixed(4)+', '+p.lng.toFixed(4)};
-const ago=t=>{const m=Math.max(0,Math.round((Date.now()-t)/mn));return m<1?'دابا':m<60?`هادي ${m} دقيقة`:m<1440?`هادي ${Math.floor(m/60)} س`:new Date(t).toLocaleDateString('ar-MA')};
+const area=p=>{let b=null,d=4;for(const x of places){const k=km(p,{lat:x[1],lng:x[2]});if(k<d){d=k;b=x[0]}}return b?'بالقرب من '+b:p.lat.toFixed(4)+', '+p.lng.toFixed(4)};
+const ago=t=>{const m=Math.max(0,Math.round((Date.now()-t)/mn));return m<1?'الآن':m<60?`منذ ${m} د`:m<1440?`منذ ${Math.floor(m/60)} س`:new Date(t).toLocaleDateString('ar-MA')};
 const ok=p=>p&&Number.isFinite(p.lat)&&Number.isFinite(p.lng);
 const waiting=id=>N?NS.pending.includes('alerts/'+id):queue.some(q=>q.id==id);
 const all=()=>[...Object.values(S.alerts),...queue.filter(q=>q.col=='alerts'&&q.doc&&!S.alerts[q.id]).map(q=>({...q.doc,id:q.id})),...(showEx?EX:[])].filter(r=>Number.isFinite(r.at)).sort((a,b)=>b.at-a.at);
-const name=r=>r.who||S.members[r.by]?.name||(r.by==me?'أنا':'شي واحد من الشبكة');
+const name=r=>r.who||S.members[r.by]?.name||(r.by==me?'أنا':'أحد أفراد الشبكة');
 let tt;const toast=m=>{$('toast').textContent=m;$('toast').hidden=false;clearTimeout(tt);tt=setTimeout(()=>$('toast').hidden=true,6000)};
 const nid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,8);
 const lim=p=>Promise.race([p,new Promise((_,j)=>setTimeout(()=>j(Error('timeout')),9000))]);
@@ -46,13 +46,13 @@ async function save(col,id,doc){
 }
 function hold(col,id,doc){queue=queue.filter(q=>q.id!=id);queue.push({col,id,doc});ls.set('queue',queue);render();return false}
 let fl=false;async function flush(){if(fl||!db||!navigator.onLine||!queue.length)return;fl=true;
-  try{for(const q of [...queue]){await lim(db.doc(q.col+'/'+q.id).set(q.doc));S[q.col][q.id]={...q.doc,id:q.id};queue=queue.filter(x=>x!==q);ls.set('queue',queue)}toast('رجع الريزو، وتصيفط اللي كان كيتسنى.')}catch{}fl=false;render()}
-const guard=async f=>{if(busy)return;busy=true;try{await f()}catch{toast('ما خدماتش. عاود جرّب.')}finally{busy=false}};
+  try{for(const q of [...queue]){await lim(db.doc(q.col+'/'+q.id).set(q.doc));S[q.col][q.id]={...q.doc,id:q.id};queue=queue.filter(x=>x!==q);ls.set('queue',queue)}toast('عاد الاتصال، وأُرسل ما كان في الانتظار.')}catch{}fl=false;render()}
+const guard=async f=>{if(busy)return;busy=true;try{await f()}catch{toast('لم تنجح العملية. حاول مجدداً.')}finally{busy=false}};
 
 /* map */
 const css=v=>{const e=document.createElement('i');e.style.color=`var(${v})`;document.body.append(e);const c=getComputedStyle(e).color;e.remove();return c};
 const map=L.map('map',{preferCanvas:true,zoomControl:false,minZoom:11,maxZoom:17,maxBoundsViscosity:.8}).setView(CT[city][1],13);
-L.control.zoom({position:'topleft',zoomInTitle:'قرّب',zoomOutTitle:'بعّد'}).addTo(map);
+L.control.zoom({position:'topleft',zoomInTitle:'تكبير',zoomOutTitle:'تصغير'}).addTo(map);
 map.attributionControl.setPrefix(false).addAttribution('© OpenStreetMap contributors, Overture Maps');
 const rend=L.canvas({padding:.3}),dec=a=>{const r=[];let y=0,x=0;for(let i=0;i<a.length;i+=2){y+=a[i];x+=a[i+1];r.push([y/1e5,x/1e5])}return r};
 const styled=[],line=(d,v,w)=>{const l=L.polyline(d,{renderer:rend,interactive:false,color:css(v),weight:w,smoothFactor:1.2});l._v=v;styled.push(l);return l};
@@ -72,7 +72,7 @@ async function loadCity(k,fly){
     sea=L.polygon(m.sea.map(p=>p.map(dec)),{renderer:rend,interactive:false,stroke:false,fillOpacity:1,fillColor:css('--sea')}).addTo(map);
     for(const q of ['d','c','b','a','t'])if(m.roads[q])roadL[q]=line(m.roads[q].map(dec),...RW[q]).addTo(map);
     zoomW();render();const t=await(await fetch(k+'-streets.json')).json();if(n==seq){tiles=t;streets()}
-  }catch{if(n==seq)toast('الخريطة ما تحملاتش كاملة. التنبيه باقي خدام.')}
+  }catch{if(n==seq)toast('لم تُحمَّل الخريطة كاملة. لا يزال التنبيه يعمل.')}
 }
 const drawCity=()=>{$('city').innerHTML=Object.entries(CT).map(([k,c])=>`<button data-city="${k}" aria-pressed="${k==city}">${c[0]}</button>`).join('')};
 map.on('zoomend',zoomW).on('moveend',streets);
@@ -86,7 +86,7 @@ const inCity=p=>p.lat>34.14?'kenitra':'rabat';
 function show(p){const k=inCity(p);if(k!=city)loadCity(k,true);map.setView([p.lat,p.lng],15)}
 /* GPS works without internet, but the page that hosts the app must allow it */
 const gps=()=>new Promise((y,n)=>navigator.geolocation?navigator.geolocation.getCurrentPosition(g=>y({lat:g.coords.latitude,lng:g.coords.longitude}),n,{enableHighAccuracy:true,timeout:8000,maximumAge:15000}):n());
-$('gps').onclick=async()=>{$('gpst').textContent='كنقلب عليك...';try{const p=await gps();setPos(p,'gps');$('gpst').textContent='لقيناك.';show(p)}catch{if(N)N.loc();$('gpst').textContent=N?'ما لقيناكش. شعل الـGPS وسمح للتطبيق، ولا حدّد البلاصة فالخريطة.':'الـGPS ما خدامش هنا. حدّد البلاصة فالخريطة.';picking=true}render()};
+$('gps').onclick=async()=>{$('gpst').textContent='جارٍ تحديد موقعك...';try{const p=await gps();setPos(p,'gps');$('gpst').textContent='تم تحديد موقعك.';show(p)}catch{if(N)N.loc();$('gpst').textContent=N?'تعذّر تحديد موقعك. شغّل GPS واسمح للتطبيق، أو حدّد الموقع على الخريطة.':'لا يعمل GPS هنا. حدّد الموقع على الخريطة.';picking=true}render()};
 $('setpos').onclick=()=>{picking=!picking;render()};
 
 function drawMap(rs){
@@ -98,7 +98,7 @@ function drawMap(rs){
     let m=pinBy[k];if(!m){m=pinBy[k]=L.marker(p,{interactive:false,keyboard:false});pins.addLayer(m)}m.setLatLng(p);if(m._k!=t){m._k=t;m.setIcon(L.divIcon({className:'',iconSize:[0,0],html:`<div class="who">${esc(t)}</div>`}))}}
   for(const k in pinBy)if(!keep.has(k)){pins.removeLayer(pinBy[k]);delete pinBy[k]}
   if(ok(pos)){meM??=L.marker(pos,{interactive:false,keyboard:false,icon:L.divIcon({className:'me',iconSize:[20,20]})}).addTo(map);meM.setLatLng(pos)}
-  $('hint').hidden=!picking;$('hint').textContent='ورك على الخريطة فين كاين دابا';
+  $('hint').hidden=!picking;$('hint').textContent='اضغط على مكانك الحالي في الخريطة';
 }
 
 /* views */
@@ -107,38 +107,38 @@ $('nav').innerHTML=NAV.map(n=>`<button data-v="${n[0]}">${svg(n[2])}<span>${n[1]
 $('cats').innerHTML=Object.entries(C).filter(([k])=>k!='danger'&&k!='test').map(([k,c])=>`<button data-c="${k}"><span class="ic k${c[1]}">${svg(c[2])}</span>${c[0]}</button>`).join('');
 $('rep').innerHTML=Object.entries(R).map(([k,t])=>`<button data-r="${k}">${t}</button>`).join('');
 const put=(e,h)=>{if(e._h!==h){e._h=h;e.innerHTML=h}};
-const stat=r=>r.kind=='test'?(waiting(r.id)?'تجربة، كتتسنى الريزو':'تجربة'):N&&!NS.code&&!r.ex&&r.open?'ما كايناش شبكة، ما وصل لحتى واحد':waiting(r.id)?'كيتسنى الريزو، باقي ما وصلش':r.open?'باقي فخطر':'سالات، راه بخير';
+const stat=r=>r.kind=='test'?(waiting(r.id)?'تجربة، بانتظار الاتصال':'تجربة'):N&&!NS.code&&!r.ex&&r.open?'لا توجد شبكة، لم يصل إلى أحد':waiting(r.id)?'بانتظار الاتصال، لم يصل بعد':r.open?'لا يزال في خطر':'انتهى الخطر، وهو بخير';
 function render(){
   for(const v of ['home','feed','detail','circle'])$('v-'+v).hidden=v!=view;
   $('nav').querySelectorAll('button').forEach(b=>b.dataset.v==view?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));
   const A=all(),live=A.filter(r=>r.open&&!r.ex&&r.by!=me),fresh=live.find(r=>!seenA.includes(r.id));
   $('cnt').hidden=!live.length;$('cnt').textContent=live.length;document.title=live.length?`(${live.length}) Dayra SOS`:'Dayra SOS';
-  $('alarm').hidden=!fresh||view=='detail'&&cur==fresh.id;put($('alarm'),fresh?`<b>${esc(name(fresh))}: ${cat(fresh.kind)[3]}</b><br>${ok(fresh)?esc(area(fresh)):'البلاصة ما معروفاش'}، ${ago(fresh.at)}<br><button data-o="${esc(fresh.id)}">شوف وجاوب</button>`:'');
-  $('where').textContent=ok(pos)?`البلاصة اللي غتصيفط: ${area(pos)}، تسجلات ${ago(pos.at)}.`:'باقي ما حددتيش البلاصة ديالك. التنبيه غيمشي بلا بيها.';
+  $('alarm').hidden=!fresh||view=='detail'&&cur==fresh.id;put($('alarm'),fresh?`<b>${esc(name(fresh))}: ${cat(fresh.kind)[3]}</b><br>${ok(fresh)?esc(area(fresh)):'الموقع غير معروف'}، ${ago(fresh.at)}<br><button data-o="${esc(fresh.id)}">اعرض وأجب</button>`:'');
+  $('where').textContent=ok(pos)?`الموقع الذي سيُرسل: ${area(pos)}، سُجّل ${ago(pos.at)}.`:'لم تحدد موقعك بعد. سيُرسل التنبيه من دونه.';
   $('setpos').setAttribute('aria-pressed',picking);
   $('cats').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c==kind));
-  $('mode').textContent=N?(!NS.code?'باقي ما كاينة حتى شبكة. دخل لـ«الشبكة» هي الأولى.':NS.online?(NS.web?'متصل مع الشبكة. غيصوني عند اللي محلول عندو التطبيق ولا ntfy.':'متصل مع الشبكة. التلفون ديالهم غيصوني.'):'ما كاينش الاتصال. التنبيه كيتسنى الريزو، صيفط SMS.'):!loaded?'كنتواصلو مع الشبكة...':!navigator.onLine?'ما كاينش الأنترنيت. التنبيه كيتسنى الريزو، صيفط SMS.':shared?'متصل مع الشبكة. التنبيه كيبان عندهم ملي يكون التطبيق محلول.':'الشبكة ما متصلاش هنا. التنبيه ما غيوصل لحتى واحد حتى تصيفطو بواتساب ولا SMS.';
-  $('ex').textContent=showEx?'خبّي الأمثلة':'بيّن الأمثلة';
-  put($('list'),A.map(r=>{const c=cat(r.kind);return `<li class="it"><button data-o="${esc(r.id)}"><span class="ic k${c[1]}">${svg(c[2])}</span><span><b>${esc(name(r))}: ${c[3]}</b><span class="mut">${r.ex?'مثال، ':''}${ok(r)?esc(area(r)):'بلا بلاصة'}، ${ago(r.at)}</span><span class="mut st ${r.open?'pending':'ok'}">${stat(r)}</span></span></button></li>`}).join(''));$('none').hidden=!!A.length;
-  const P=Object.values(S.members).filter(p=>!p.gone);put($('ppl'),P.map(p=>`<li><b>${esc(p.name||'؟')}${p.id==me?' (نتا)':''}</b><span class="mut">${ok(p)?`وصل بخير ${ago(p.at)}`:''}</span></li>`).join(''));
-  $('pnone').textContent=P.length>1?'':N?'ملي يدخل شي واحد بالكود ويكتب سميتو، غيبان هنا.':'باش تزيد العائلة: ورك على زر المشاركة الفوق، صيفط ليهم الدعوة، وعطيهم الحق يكتبو (Editor). من بعد كل واحد يكتب سميتو هنا.';
-  put($('cts'),contacts.map((c,i)=>`<li><span><b>${esc(c.n)}</b><br><span class="mut" dir="ltr">+${esc(c.p)}</span></span><button data-x="${i}">مسح</button></li>`).join(''));
-  if(N){$('nat').hidden=false;$('nocode').hidden=!!NS.code;$('hascode').hidden=!NS.code;$('full').hidden=!NS.full;$('num').textContent=`${P.length} من ${NS.max||10} ديال الناس`;$('code').textContent=NS.code.replace(/(.{4})(?=.)/g,'$1-');
-    put($('fix'),(NS.notif?'':'<div class="box"><b>الإشعارات مسدودة</b><p class="mut">بلا بيها التلفون ما غيصونيش.</p><button class="go" id="fn">حل الإشعارات</button></div>')+(NS.battery?'':'<div class="box"><b>خلي التطبيق خدام ديما</b><p class="mut">باش Android ما يسدوش ملي يكون التلفون مطفي الشاشة.</p><button class="go" id="fb">سمح ليه</button></div>')+(NS.web?webBox():''))}
+  $('mode').textContent=N?(!NS.code?'لا توجد شبكة بعد. افتح «الشبكة» أولاً.':NS.online?(NS.web?'متصل بالشبكة. سيرنّ لدى من يفتح التطبيق أو ثبّت ntfy.':'متصل بالشبكة. سترنّ هواتفهم.'):'لا يوجد اتصال. ينتظر التنبيه عودة الاتصال، فأرسل SMS.'):!loaded?'جارٍ الاتصال بالشبكة...':!navigator.onLine?'لا يوجد إنترنت. ينتظر التنبيه عودة الاتصال، فأرسل SMS.':shared?'متصل بالشبكة. يظهر التنبيه لديهم عندما يكون التطبيق مفتوحاً.':'الشبكة غير متصلة هنا. لن يصل التنبيه إلى أحد حتى ترسله عبر واتساب أو SMS.';
+  $('ex').textContent=showEx?'إخفاء الأمثلة':'عرض الأمثلة';
+  put($('list'),A.map(r=>{const c=cat(r.kind);return `<li class="it"><button data-o="${esc(r.id)}"><span class="ic k${c[1]}">${svg(c[2])}</span><span><b>${esc(name(r))}: ${c[3]}</b><span class="mut">${r.ex?'مثال، ':''}${ok(r)?esc(area(r)):'دون موقع'}، ${ago(r.at)}</span><span class="mut st ${r.open?'pending':'ok'}">${stat(r)}</span></span></button></li>`}).join(''));$('none').hidden=!!A.length;
+  const P=Object.values(S.members).filter(p=>!p.gone);put($('ppl'),P.map(p=>`<li><b>${esc(p.name||'؟')}${p.id==me?' (أنت)':''}</b><span class="mut">${ok(p)?`وصل بسلام ${ago(p.at)}`:''}</span></li>`).join(''));
+  $('pnone').textContent=P.length>1?'':N?'سيظهر هنا كل من ينضم بالرمز ويكتب اسمه.':'لإضافة العائلة: اضغط زر المشاركة في الأعلى، وأرسل إليهم الدعوة مع صلاحية الكتابة (Editor)، ثم يكتب كل واحد اسمه هنا.';
+  put($('cts'),contacts.map((c,i)=>`<li><span><b>${esc(c.n)}</b><br><span class="mut" dir="ltr">+${esc(c.p)}</span></span><button data-x="${i}">حذف</button></li>`).join(''));
+  if(N){$('nat').hidden=false;$('nocode').hidden=!!NS.code;$('hascode').hidden=!NS.code;$('full').hidden=!NS.full;$('num').textContent=`${P.length} من ${NS.max||10} أشخاص`;$('code').textContent=NS.code.replace(/(.{4})(?=.)/g,'$1-');
+    put($('fix'),(NS.notif?'':'<div class="box"><b>الإشعارات متوقفة</b><p class="mut">لن يرنّ الهاتف من دونها.</p><button class="go" id="fn">تفعيل الإشعارات</button></div>')+(NS.battery?'':'<div class="box"><b>أبقِ التطبيق يعمل دائماً</b><p class="mut">حتى لا يوقفه Android عندما تكون الشاشة مطفأة.</p><button class="go" id="fb">السماح</button></div>')+(NS.web?webBox():''))}
   if(view=='detail')detail(A);
   drawMap(A);
 }
-const msg=r=>`${r.by==me&&S.members[me]?.name?S.members[me].name+': ':''}${cat(r.kind)[3]}!${r.note?' '+r.note:''}${ok(r)?` البلاصة: https://www.google.com/maps?q=${r.lat},${r.lng}`:''}`;
+const msg=r=>`${r.by==me&&S.members[me]?.name?S.members[me].name+': ':''}${cat(r.kind)[3]}!${r.note?' '+r.note:''}${ok(r)?` الموقع: https://www.google.com/maps?q=${r.lat},${r.lng}`:''}`;
 function detail(A){
   const r=A.find(x=>x.id==cur);if(!r){view='feed';return render()}
   const c=cat(r.kind),mine=r.by==me&&!r.ex;
-  put($('dbody'),`<div class="row"><span class="ic k${c[1]}">${svg(c[2])}</span><span class="mut">${r.ex?'مثال، ':''}${ok(r)?esc(area(r)):'بلا بلاصة'}، ${ago(r.at)}</span></div><h2 style="margin-top:10px">${esc(name(r))}: ${c[3]}</h2><p class="st ${r.open?'pending':'ok'}">${stat(r)}</p>${r.pat&&r.at-r.pat>6e5?`<p class="mut">البلاصة قديمة، تسجلات ${ago(r.pat)}.</p>`:''}${r.note?`<p style="white-space:pre-wrap;overflow-wrap:anywhere">${esc(r.note)}</p>`:''}${ok(r)?`<p class="row"><a href="https://www.google.com/maps?q=${r.lat},${r.lng}" target="_blank" rel="noopener">الطريق فـGoogle Maps</a></p>`:''}`);
-  put($('own'),mine&&r.open?'<button class="go wide" id="fine">راني بخير دابا</button>':'');
+  put($('dbody'),`<div class="row"><span class="ic k${c[1]}">${svg(c[2])}</span><span class="mut">${r.ex?'مثال، ':''}${ok(r)?esc(area(r)):'دون موقع'}، ${ago(r.at)}</span></div><h2 style="margin-top:10px">${esc(name(r))}: ${c[3]}</h2><p class="st ${r.open?'pending':'ok'}">${stat(r)}</p>${r.pat&&r.at-r.pat>6e5?`<p class="mut">الموقع قديم، سُجّل ${ago(r.pat)}.</p>`:''}${r.note?`<p style="white-space:pre-wrap;overflow-wrap:anywhere">${esc(r.note)}</p>`:''}${ok(r)?`<p class="row"><a href="https://www.google.com/maps?q=${r.lat},${r.lng}" target="_blank" rel="noopener">الطريق في Google Maps</a></p>`:''}`);
+  put($('own'),mine&&r.open?'<button class="go wide" id="fine">أنا بخير الآن</button>':'');
   const t=msg(r),e=encodeURIComponent(t);
-  put($('out'),mine&&r.open?`<div class="box"><b>صيفطها ليهم حتى برا التطبيق</b><p class="mut">كيتحل الميساج واجد، ونتا كتورك على إرسال. SMS كيخدم بلا أنترنيت.</p>${contacts.map(k=>`<div class="row" style="margin-bottom:8px"><span style="flex:1">${esc(k.n)}</span><a href="https://wa.me/${k.p}?text=${e}" target="_blank" rel="noopener">واتساب</a><a href="sms:+${k.p}?body=${e}">SMS</a></div>`).join('')||`<p class="row"><a href="https://wa.me/?text=${e}" target="_blank" rel="noopener">ختار من واتساب</a><button data-v="circle">زيد النمر</button></p>`}<button id="cpm">كوبي الميساج</button></div>`:'');
+  put($('out'),mine&&r.open?`<div class="box"><b>أرسله إليهم خارج التطبيق أيضاً</b><p class="mut">تُفتح الرسالة جاهزة، وما عليك إلا الضغط على إرسال. تعمل رسائل SMS دون إنترنت.</p>${contacts.map(k=>`<div class="row" style="margin-bottom:8px"><span style="flex:1">${esc(k.n)}</span><a href="https://wa.me/${k.p}?text=${e}" target="_blank" rel="noopener">واتساب</a><a href="sms:+${k.p}?body=${e}">SMS</a></div>`).join('')||`<p class="row"><a href="https://wa.me/?text=${e}" target="_blank" rel="noopener">اختر من واتساب</a><button data-v="circle">أضف الأرقام</button></p>`}<button id="cpm">انسخ الرسالة</button></div>`:'');
   $('rep').hidden=mine||!r.open;const my=S.replies[r.id+'_'+me]?.r;$('rep').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.r==my));
   const u=[...(r.ups||[]),...Object.values(S.replies).filter(x=>x.aid==r.id&&Number.isFinite(x.at)).map(x=>({at:x.at,text:name(x)+': '+(Object.hasOwn(R,x.r)?R[x.r]:x.text||'')}))].sort((a,b)=>b.at-a.at);
-  put($('tl'),[...u.map(x=>`<li><time>${ago(x.at)}</time>${esc(x.text)}</li>`),`<li><time>${ago(r.at)}</time>بدا التنبيه</li>`].join(''));
+  put($('tl'),[...u.map(x=>`<li><time>${ago(x.at)}</time>${esc(x.text)}</li>`),`<li><time>${ago(r.at)}</time>بدأ التنبيه</li>`].join(''));
 }
 function go(v){view=v;picking=false;render();$('main').scrollTop=0}
 function openA(id){cur=id;if(!seenA.includes(id)){seenA=[...seenA,id].slice(-200);ls.set('seenA',seenA)}$('up').value='';go('detail');const r=all().find(x=>x.id==id);if(ok(r))show(r)}
@@ -146,31 +146,31 @@ let last=null;
 async function send(k){
   const id=nid(),doc={by:me,kind:k,note:$('de').value.trim(),at:Date.now(),open:true,...(ok(pos)&&k!='test'?{lat:pos.lat,lng:pos.lng,pat:pos.at}:{})};last={id,doc};
   $('de').value='';kind=null;snap();const s=save('alerts',id,doc);if(N)openA(id);const sent=await s;if(!N)openA(id);
-  toast(sent?k=='test'?'تصيفطات التجربة.':'التنبيه خرج للشبكة. صيفط حتى واتساب باش تأكد.':'التنبيه باقي ما وصل لحتى واحد. صيفطو دابا بـSMS ولا واتساب.');
+  toast(sent?k=='test'?'أُرسلت التجربة.':'أُرسل التنبيه إلى الشبكة. أرسله عبر واتساب أيضاً للتأكد.':'لم يصل التنبيه إلى أحد بعد. أرسله الآن عبر SMS أو واتساب.');
 }
 /* panic button: three seconds to cancel, then it sends */
-let pn=0,pi=null;const calm=()=>{clearInterval(pi);pi=null;$('panic').className='';$('pt').textContent='راني فخطر';$('ps').textContent='ورك، وعندك 3 ثواني باش تلغي'};
-const tick=()=>{if(!pn){calm();return guard(()=>send('danger'))}$('pt').textContent='كيتصيفط من هنا '+pn;$('ps').textContent='ورك باش تلغي';pn--};
-$('panic').onclick=()=>{if(pi){calm();toast('تلغى التنبيه.');return}$('panic').className='arm';pn=3;pi=setInterval(tick,1000);tick();const t=Date.now();gps().then(async p=>{setPos(p,'gps');render();if(last&&last.doc.at>=t&&S.alerts[last.id]?.open){last.doc={...last.doc,lat:pos.lat,lng:pos.lng,pat:pos.at};await save('alerts',last.id,last.doc)}}).catch(()=>{})};
+let pn=0,pi=null;const calm=()=>{clearInterval(pi);pi=null;$('panic').className='';$('pt').textContent='أنا في خطر';$('ps').textContent='اضغط، ولديك 3 ثوانٍ للإلغاء'};
+const tick=()=>{if(!pn){calm();return guard(()=>send('danger'))}$('pt').textContent='سيُرسل خلال '+pn;$('ps').textContent='اضغط للإلغاء';pn--};
+$('panic').onclick=()=>{if(pi){calm();toast('أُلغي التنبيه.');return}$('panic').className='arm';pn=3;pi=setInterval(tick,1000);tick();const t=Date.now();gps().then(async p=>{setPos(p,'gps');render();if(last&&last.doc.at>=t&&S.alerts[last.id]?.open){last.doc={...last.doc,lat:pos.lat,lng:pos.lng,pat:pos.at};await save('alerts',last.id,last.doc)}}).catch(()=>{})};
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
   if(d.city)loadCity(d.city,true);else if(d.v)go(d.v);else if(d.o)openA(d.o);else if(d.c){kind=kind==d.c?null:d.c;$('err').textContent='';render();snap()}
   else if(d.x){contacts.splice(+d.x,1);ls.set('contacts',contacts);render()}
-  else if(d.r)guard(async()=>{const r=all().find(x=>x.id==cur);if(r.ex)return toast('هادا غير مثال.');await save('replies',cur+'_'+me,{aid:cur,by:me,r:d.r,at:Date.now()})})
-  else if(b.id=='fine')guard(async()=>{const{id,...x}=all().find(x=>x.id==cur);await save('alerts',id,{...x,open:false});await save('replies',nid(),{aid:id,by:me,text:'راني بخير',at:Date.now()})})
-  else if(b.id=='cpm')navigator.clipboard.writeText(msg(all().find(x=>x.id==cur))).then(()=>b.textContent='تكوبا').catch(()=>b.textContent='ما تكوباش')});
-$('send').onclick=()=>guard(async()=>{if(!kind){$('err').textContent='ختار شنو وقع.';return}await send(kind)});
-$('safe').onclick=()=>guard(async()=>{const o=S.members[me]||{};if(!o.name){go('circle');$('nm').focus();return toast('كتب سميتك هي الأولى.')}const s=await save('members',me,{name:o.name,at:Date.now(),...(ok(pos)?{lat:pos.lat,lng:pos.lng}:{})});toast(s?'الشبكة غتشوف بلي وصلتي بخير.':'تسجلات هنا، باقي ما وصلات للشبكة.')});
-$('nm').oninput=()=>{dirty=true};$('nmgo').onclick=()=>guard(async()=>{const n=$('nm').value.trim();if(!n)return;const{id,...o}=S.members[me]||{};await save('members',me,{...o,name:n});dirty=false;toast('تسجلات السمية.')});
-$('cgo').onclick=()=>{let p=$('cp').value.replace(/[^\d+]/g,'').replace(/^(\+|00)/,'');if(/^0[5-8]\d{8}$/.test(p))p='212'+p.slice(1);const n=$('cn').value.trim();if(!n||!/^[1-9]\d{8,14}$/.test(p)){$('cerr').textContent='كتب السمية ونمرة صحيحة، بحال 06 00 00 00 00.';return}$('cerr').textContent='';contacts.push({n,p});ls.set('contacts',contacts);$('cn').value=$('cp').value='';render()};
-$('upgo').onclick=()=>guard(async()=>{const t=$('up').value.trim();if(!t)return;if(cur.startsWith('ex'))return toast('هادا غير مثال.');await save('replies',nid(),{aid:cur,by:me,text:t,at:Date.now()});$('up').value=''});
+  else if(d.r)guard(async()=>{const r=all().find(x=>x.id==cur);if(r.ex)return toast('هذا مجرد مثال.');await save('replies',cur+'_'+me,{aid:cur,by:me,r:d.r,at:Date.now()})})
+  else if(b.id=='fine')guard(async()=>{const{id,...x}=all().find(x=>x.id==cur);await save('alerts',id,{...x,open:false});await save('replies',nid(),{aid:id,by:me,text:'أنا بخير',at:Date.now()})})
+  else if(b.id=='cpm')navigator.clipboard.writeText(msg(all().find(x=>x.id==cur))).then(()=>b.textContent='تم النسخ').catch(()=>b.textContent='تعذّر النسخ')});
+$('send').onclick=()=>guard(async()=>{if(!kind){$('err').textContent='اختر ما حدث.';return}await send(kind)});
+$('safe').onclick=()=>guard(async()=>{const o=S.members[me]||{};if(!o.name){go('circle');$('nm').focus();return toast('اكتب اسمك أولاً.')}const s=await save('members',me,{name:o.name,at:Date.now(),...(ok(pos)?{lat:pos.lat,lng:pos.lng}:{})});toast(s?'سترى الشبكة أنك وصلت بسلام.':'حُفظ هنا، ولم يصل إلى الشبكة بعد.')});
+$('nm').oninput=()=>{dirty=true};$('nmgo').onclick=()=>guard(async()=>{const n=$('nm').value.trim();if(!n)return;const{id,...o}=S.members[me]||{};await save('members',me,{...o,name:n});dirty=false;toast('تم حفظ الاسم.')});
+$('cgo').onclick=()=>{let p=$('cp').value.replace(/[^\d+]/g,'').replace(/^(\+|00)/,'');if(/^0[5-8]\d{8}$/.test(p))p='212'+p.slice(1);const n=$('cn').value.trim();if(!n||!/^[1-9]\d{8,14}$/.test(p)){$('cerr').textContent='اكتب الاسم ورقماً صحيحاً، مثل 06 00 00 00 00.';return}$('cerr').textContent='';contacts.push({n,p});ls.set('contacts',contacts);$('cn').value=$('cp').value='';render()};
+$('upgo').onclick=()=>guard(async()=>{const t=$('up').value.trim();if(!t)return;if(cur.startsWith('ex'))return toast('هذا مجرد مثال.');await save('replies',nid(),{aid:cur,by:me,text:t,at:Date.now()});$('up').value=''});
 $('ex').onclick=()=>{showEx=!showEx;ls.set('ex',showEx);render()};
 $('sos').onclick=()=>{$('sosloc').textContent=$('where').textContent;$('cploc').hidden=!ok(pos);$('dlg').showModal()};$('dx').onclick=()=>$('dlg').close();
-$('cploc').onclick=()=>navigator.clipboard.writeText(`${area(pos)} ${pos.lat}, ${pos.lng}`).then(()=>$('cploc').textContent='تكوبات').catch(()=>$('cploc').textContent='ما تكوباتش');
+$('cploc').onclick=()=>navigator.clipboard.writeText(`${area(pos)} ${pos.lat}, ${pos.lng}`).then(()=>$('cploc').textContent='تم النسخ').catch(()=>$('cploc').textContent='تعذّر النسخ');
 addEventListener('online',()=>{render();flush()});addEventListener('offline',render);
 
 /* Installed app and browser version */
-const webBox=()=>(dyInstalled()?'':`<div class="box"><b>ثبّت التطبيق</b><p class="mut">${dyInstall()?'كيولي عندك فالشاشة بحال أي تطبيق.':'فـChrome: ورك على ⋮ ومن بعد «إضافة إلى الشاشة الرئيسية». فـiPhone: حلو بـSafari، المشاركة، ومن بعد «إضافة إلى الشاشة الرئيسية».'}</p>${dyInstall()?'<button class="go" id="ins">ثبّت دابا</button>':''}</div>`)
-  +(NS.ring?`<div class="box"><b>باش يصوني والتطبيق مسدود</b><p class="mut">1. ثبّت تطبيق ntfy، راه فابور. 2. ورك «ربط ntfy» وقبل الاشتراك. كيوصلك غير بلي شي واحد محتاج مساعدة، بلا سمية وبلا بلاصة.</p><p class="row"><a href="https://play.google.com/store/apps/details?id=io.heckel.ntfy" target="_blank" rel="noopener">ntfy فـPlay Store</a><a href="ntfy://ntfy.sh/${NS.ring}">ربط ntfy</a></p><p class="mut">ما خدمش الربط؟ زيد هاد السمية بيدك فـntfy:</p><p dir="ltr" style="overflow-wrap:anywhere;user-select:all">${NS.ring}</p><button id="cpr">كوبي السمية</button></div>`:'');
+const webBox=()=>(/Android/.test(navigator.userAgent)?'<div class="box"><b>تطبيق Android</b><p class="mut">حمّل ملف التطبيق، ثم افتحه للتثبيت.</p><p class="row"><a href="DayraSOS.apk" download>تحميل التطبيق</a></p></div>':'')+(dyInstalled()?'':`<div class="box"><b>ثبّت التطبيق</b><p class="mut">${dyInstall()?'سيظهر على شاشتك مثل أي تطبيق.':'في Chrome: اضغط ⋮ ثم «إضافة إلى الشاشة الرئيسية». على iPhone: افتحه في Safari، ثم المشاركة، ثم «إضافة إلى الشاشة الرئيسية».'}</p>${dyInstall()?'<button class="go" id="ins">ثبّت الآن</button>':''}</div>`)
+  +(NS.ring?`<div class="box"><b>ليرنّ الهاتف والتطبيق مغلق</b><p class="mut">1. ثبّت تطبيق ntfy المجاني. 2. اضغط «ربط ntfy» واقبل الاشتراك. يصلك فقط أن شخصاً يحتاج إلى مساعدة، دون اسم أو موقع.</p><p class="row"><a href="https://play.google.com/store/apps/details?id=io.heckel.ntfy" target="_blank" rel="noopener">ntfy في Play Store</a><a href="ntfy://ntfy.sh/${NS.ring}">ربط ntfy</a></p><p class="mut">لم يعمل الربط؟ أضف هذا الاسم يدوياً في ntfy:</p><p dir="ltr" style="overflow-wrap:anywhere;user-select:all">${NS.ring}</p><button id="cpr">انسخ الاسم</button></div>`:'');
 /* Android only */
 let auto=null,first=true;
 function pull(){NS=JSON.parse(N.state());for(const c in S)S[c]={};for(const k in NS.docs){const i=k.indexOf('/');if(S[k.slice(0,i)])S[k.slice(0,i)][k.slice(i+1)]={...NS.docs[k],id:k.slice(i+1)}}render()}
@@ -179,13 +179,13 @@ if(N){
   window.onNativeBack=()=>{if($('dlg').open){$('dlg').close();return true}if(view=='home')return false;go(view=='detail'?'feed':'home');return true};
   // the phone finds its own place and keeps it fresh while the app is open
   window.onNativePerm=()=>{pull();if(auto!=null)navigator.geolocation.clearWatch(auto);auto=navigator.geolocation.watchPosition(g=>{setPos({lat:g.coords.latitude,lng:g.coords.longitude},'gps');if(first&&view!='detail')show(pos);first=false;render()},()=>{},{enableHighAccuracy:true,maximumAge:20000,timeout:30000})};
-  const named=()=>S.members[me]?.name||($('nm').focus(),$('nerr').textContent='كتب سميتك وسجلها هي الأولى.',false);
+  const named=()=>S.members[me]?.name||($('nm').focus(),$('nerr').textContent='اكتب اسمك واحفظه أولاً.',false);
   $('mk').onclick=()=>{if(!named())return;$('nerr').textContent='';N.create();pull()};
-  $('jgo').onclick=()=>{if(!named())return;const k=N.join($('jc').value);$('nerr').textContent=k?'':'هاد الكود ماشي صحيح. فيه 16 حرف.';if(k){$('jc').value='';pull();toast('دخلتي للشبكة.')}};
-  $('shc').onclick=()=>N.share('دخل معايا فـDayra SOS. حل «الشبكة» ودخل هاد الكود: '+$('code').textContent);
+  $('jgo').onclick=()=>{if(!named())return;const k=N.join($('jc').value);$('nerr').textContent=k?'':'هذا الرمز غير صحيح. يتكون من 16 حرفاً.';if(k){$('jc').value='';pull();toast('انضممت إلى الشبكة.')}};
+  $('shc').onclick=()=>N.share('انضم إليّ في Dayra SOS. افتح «الشبكة» وأدخل هذا الرمز: '+$('code').textContent);
   $('test').onclick=()=>guard(()=>send('test'));
-  let sure=0;$('lv').onclick=()=>{if(Date.now()-sure>5000){sure=Date.now();$('lv').textContent='متأكد؟ ورك مرة خرى';setTimeout(()=>$('lv').textContent='خرج من الشبكة',5000);return}sure=0;N.leave();toast('خرجتي من الشبكة.')};
-  document.addEventListener('click',e=>{const i=e.target.closest('button')?.id;if(i=='fn')N.notif();if(i=='fb')N.battery();if(i=='ins')dyInstall()?.prompt();if(i=='cpr')navigator.clipboard.writeText(NS.ring).then(()=>toast('تكوبات.')).catch(()=>{})});
+  let sure=0;$('lv').onclick=()=>{if(Date.now()-sure>5000){sure=Date.now();$('lv').textContent='هل أنت متأكد؟ اضغط مرة أخرى';setTimeout(()=>$('lv').textContent='غادر الشبكة',5000);return}sure=0;N.leave();toast('غادرت الشبكة.')};
+  document.addEventListener('click',e=>{const i=e.target.closest('button')?.id;if(i=='fn')N.notif();if(i=='fb')N.battery();if(i=='ins')dyInstall()?.prompt();if(i=='cpr')navigator.clipboard.writeText(NS.ring).then(()=>toast('تم النسخ.')).catch(()=>{})});
   window.dyToast=toast;
 }
 
@@ -198,7 +198,7 @@ hot?.ready?hot.ready(start):start(hot?.data);
 /* shared data, with a device-only fallback */
 const local=()=>{if(loaded)return;loaded=true;Object.assign(S,ls.get('data',{}));$('nm').value||=S.members[me]?.name||'';render()};
 (async()=>{
-  if(N){loaded=true;shared=true;pull();$('nm').value=S.members[me]?.name||'';const inv=NS.web&&/^#j=([\w-]+)$/.exec(location.hash);if(inv){history.replaceState(null,'',location.pathname);if(inv[1]!=NS.code){$('jc').value=inv[1];go('circle');toast(NS.code?'باش تدخل للدعوة الجديدة، خرج من الشبكة اللي نتا فيها هي الأولى.':'كتب سميتك وسجلها، ومن بعد ورك «دخل».')}}else if(!NS.code)go('circle');return onNativePerm()}
+  if(N){loaded=true;shared=true;pull();$('nm').value=S.members[me]?.name||'';const inv=NS.web&&/^#j=([\w-]+)$/.exec(location.hash);if(inv){history.replaceState(null,'',location.pathname);if(inv[1]!=NS.code){$('jc').value=inv[1];go('circle');toast(NS.code?'للانضمام عبر الدعوة الجديدة، غادر شبكتك الحالية أولاً.':'اكتب اسمك واحفظه، ثم اضغط «انضم».')}}else if(!NS.code)go('circle');return onNativePerm()}
   const c=window.claude;if(!c?.use)return local();
   const slow=setTimeout(()=>{loaded=true;render()},10000);
   const[d,u]=await Promise.all(['db','user'].map(n=>c.use(n).catch(()=>null)));const id=d&&u&&await u.id();
@@ -207,7 +207,7 @@ const local=()=>{if(loaded)return;loaded=true;Object.assign(S,ls.get('data',{}))
   for(const q of queue)if(q.doc.by=='local')q.doc.by=id;
   const early=S.alerts;for(const k in early)if(early[k].by=='local'){const{id:_,...x}=early[k];queue.push({col:'alerts',id:k,doc:{...x,by:id}})}
   me=id;db=d;shared=true;loaded=true;ls.set('queue',queue);
-  for(const col of ['alerts','replies','members'])d.collection(col).onSnapshot(s=>{clearTimeout(slow);const n={};s.docs.forEach(x=>n[x.id]={...x.data(),id:x.id});S[col]=n;if(col=='members'&&!dirty&&!$('nm').value)$('nm').value=n[me]?.name||'';render()},()=>{shared=false;render();toast('تقطع الاتصال مع الشبكة. عاود حل الصفحة.')});
+  for(const col of ['alerts','replies','members'])d.collection(col).onSnapshot(s=>{clearTimeout(slow);const n={};s.docs.forEach(x=>n[x.id]={...x.data(),id:x.id});S[col]=n;if(col=='members'&&!dirty&&!$('nm').value)$('nm').value=n[me]?.name||'';render()},()=>{shared=false;render();toast('انقطع الاتصال بالشبكة. أعد فتح الصفحة.')});
   flush();
 })().catch(()=>{loaded=false;local()});
 setInterval(()=>{if(!document.hidden){render();flush()}},30000);

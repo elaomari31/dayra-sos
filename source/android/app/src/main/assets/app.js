@@ -57,7 +57,7 @@ var _a;
       meM.setLatLng(pos);
     }
     $("hint").hidden = !picking;
-    $("hint").textContent = "ورك على الخريطة فين كاين دابا";
+    $("hint").textContent = "اضغط على مكانك الحالي في الخريطة";
   }, render2 = function() {
     for (const v of ["home", "feed", "detail", "circle"]) $("v-" + v).hidden = v != view;
     $("nav").querySelectorAll("button").forEach((b) => b.dataset.v == view ? b.setAttribute("aria-current", "page") : b.removeAttribute("aria-current"));
@@ -66,29 +66,29 @@ var _a;
     $("cnt").textContent = live.length;
     document.title = live.length ? `(${live.length}) Dayra SOS` : "Dayra SOS";
     $("alarm").hidden = !fresh || view == "detail" && cur == fresh.id;
-    put($("alarm"), fresh ? `<b>${esc(name(fresh))}: ${cat(fresh.kind)[3]}</b><br>${ok(fresh) ? esc(area(fresh)) : "البلاصة ما معروفاش"}، ${ago(fresh.at)}<br><button data-o="${esc(fresh.id)}">شوف وجاوب</button>` : "");
-    $("where").textContent = ok(pos) ? `البلاصة اللي غتصيفط: ${area(pos)}، تسجلات ${ago(pos.at)}.` : "باقي ما حددتيش البلاصة ديالك. التنبيه غيمشي بلا بيها.";
+    put($("alarm"), fresh ? `<b>${esc(name(fresh))}: ${cat(fresh.kind)[3]}</b><br>${ok(fresh) ? esc(area(fresh)) : "الموقع غير معروف"}، ${ago(fresh.at)}<br><button data-o="${esc(fresh.id)}">اعرض وأجب</button>` : "");
+    $("where").textContent = ok(pos) ? `الموقع الذي سيُرسل: ${area(pos)}، سُجّل ${ago(pos.at)}.` : "لم تحدد موقعك بعد. سيُرسل التنبيه من دونه.";
     $("setpos").setAttribute("aria-pressed", picking);
     $("cats").querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.c == kind));
-    $("mode").textContent = N ? !NS.code ? "باقي ما كاينة حتى شبكة. دخل لـ«الشبكة» هي الأولى." : NS.online ? NS.web ? "متصل مع الشبكة. غيصوني عند اللي محلول عندو التطبيق ولا ntfy." : "متصل مع الشبكة. التلفون ديالهم غيصوني." : "ما كاينش الاتصال. التنبيه كيتسنى الريزو، صيفط SMS." : !loaded ? "كنتواصلو مع الشبكة..." : !navigator.onLine ? "ما كاينش الأنترنيت. التنبيه كيتسنى الريزو، صيفط SMS." : shared ? "متصل مع الشبكة. التنبيه كيبان عندهم ملي يكون التطبيق محلول." : "الشبكة ما متصلاش هنا. التنبيه ما غيوصل لحتى واحد حتى تصيفطو بواتساب ولا SMS.";
-    $("ex").textContent = showEx ? "خبّي الأمثلة" : "بيّن الأمثلة";
+    $("mode").textContent = N ? !NS.code ? "لا توجد شبكة بعد. افتح «الشبكة» أولاً." : NS.online ? NS.web ? "متصل بالشبكة. سيرنّ لدى من يفتح التطبيق أو ثبّت ntfy." : "متصل بالشبكة. سترنّ هواتفهم." : "لا يوجد اتصال. ينتظر التنبيه عودة الاتصال، فأرسل SMS." : !loaded ? "جارٍ الاتصال بالشبكة..." : !navigator.onLine ? "لا يوجد إنترنت. ينتظر التنبيه عودة الاتصال، فأرسل SMS." : shared ? "متصل بالشبكة. يظهر التنبيه لديهم عندما يكون التطبيق مفتوحاً." : "الشبكة غير متصلة هنا. لن يصل التنبيه إلى أحد حتى ترسله عبر واتساب أو SMS.";
+    $("ex").textContent = showEx ? "إخفاء الأمثلة" : "عرض الأمثلة";
     put($("list"), A.map((r) => {
       const c = cat(r.kind);
-      return `<li class="it"><button data-o="${esc(r.id)}"><span class="ic k${c[1]}">${svg(c[2])}</span><span><b>${esc(name(r))}: ${c[3]}</b><span class="mut">${r.ex ? "مثال، " : ""}${ok(r) ? esc(area(r)) : "بلا بلاصة"}، ${ago(r.at)}</span><span class="mut st ${r.open ? "pending" : "ok"}">${stat(r)}</span></span></button></li>`;
+      return `<li class="it"><button data-o="${esc(r.id)}"><span class="ic k${c[1]}">${svg(c[2])}</span><span><b>${esc(name(r))}: ${c[3]}</b><span class="mut">${r.ex ? "مثال، " : ""}${ok(r) ? esc(area(r)) : "دون موقع"}، ${ago(r.at)}</span><span class="mut st ${r.open ? "pending" : "ok"}">${stat(r)}</span></span></button></li>`;
     }).join(""));
     $("none").hidden = !!A.length;
     const P = Object.values(S.members).filter((p) => !p.gone);
-    put($("ppl"), P.map((p) => `<li><b>${esc(p.name || "؟")}${p.id == me ? " (نتا)" : ""}</b><span class="mut">${ok(p) ? `وصل بخير ${ago(p.at)}` : ""}</span></li>`).join(""));
-    $("pnone").textContent = P.length > 1 ? "" : N ? "ملي يدخل شي واحد بالكود ويكتب سميتو، غيبان هنا." : "باش تزيد العائلة: ورك على زر المشاركة الفوق، صيفط ليهم الدعوة، وعطيهم الحق يكتبو (Editor). من بعد كل واحد يكتب سميتو هنا.";
-    put($("cts"), contacts.map((c, i) => `<li><span><b>${esc(c.n)}</b><br><span class="mut" dir="ltr">+${esc(c.p)}</span></span><button data-x="${i}">مسح</button></li>`).join(""));
+    put($("ppl"), P.map((p) => `<li><b>${esc(p.name || "؟")}${p.id == me ? " (أنت)" : ""}</b><span class="mut">${ok(p) ? `وصل بسلام ${ago(p.at)}` : ""}</span></li>`).join(""));
+    $("pnone").textContent = P.length > 1 ? "" : N ? "سيظهر هنا كل من ينضم بالرمز ويكتب اسمه." : "لإضافة العائلة: اضغط زر المشاركة في الأعلى، وأرسل إليهم الدعوة مع صلاحية الكتابة (Editor)، ثم يكتب كل واحد اسمه هنا.";
+    put($("cts"), contacts.map((c, i) => `<li><span><b>${esc(c.n)}</b><br><span class="mut" dir="ltr">+${esc(c.p)}</span></span><button data-x="${i}">حذف</button></li>`).join(""));
     if (N) {
       $("nat").hidden = false;
       $("nocode").hidden = !!NS.code;
       $("hascode").hidden = !NS.code;
       $("full").hidden = !NS.full;
-      $("num").textContent = `${P.length} من ${NS.max || 10} ديال الناس`;
+      $("num").textContent = `${P.length} من ${NS.max || 10} أشخاص`;
       $("code").textContent = NS.code.replace(/(.{4})(?=.)/g, "$1-");
-      put($("fix"), (NS.notif ? "" : '<div class="box"><b>الإشعارات مسدودة</b><p class="mut">بلا بيها التلفون ما غيصونيش.</p><button class="go" id="fn">حل الإشعارات</button></div>') + (NS.battery ? "" : '<div class="box"><b>خلي التطبيق خدام ديما</b><p class="mut">باش Android ما يسدوش ملي يكون التلفون مطفي الشاشة.</p><button class="go" id="fb">سمح ليه</button></div>') + (NS.web ? webBox() : ""));
+      put($("fix"), (NS.notif ? "" : '<div class="box"><b>الإشعارات متوقفة</b><p class="mut">لن يرنّ الهاتف من دونها.</p><button class="go" id="fn">تفعيل الإشعارات</button></div>') + (NS.battery ? "" : '<div class="box"><b>أبقِ التطبيق يعمل دائماً</b><p class="mut">حتى لا يوقفه Android عندما تكون الشاشة مطفأة.</p><button class="go" id="fb">السماح</button></div>') + (NS.web ? webBox() : ""));
     }
     if (view == "detail") detail2(A);
     drawMap2(A);
@@ -100,15 +100,15 @@ var _a;
       return render2();
     }
     const c = cat(r.kind), mine = r.by == me && !r.ex;
-    put($("dbody"), `<div class="row"><span class="ic k${c[1]}">${svg(c[2])}</span><span class="mut">${r.ex ? "مثال، " : ""}${ok(r) ? esc(area(r)) : "بلا بلاصة"}، ${ago(r.at)}</span></div><h2 style="margin-top:10px">${esc(name(r))}: ${c[3]}</h2><p class="st ${r.open ? "pending" : "ok"}">${stat(r)}</p>${r.pat && r.at - r.pat > 6e5 ? `<p class="mut">البلاصة قديمة، تسجلات ${ago(r.pat)}.</p>` : ""}${r.note ? `<p style="white-space:pre-wrap;overflow-wrap:anywhere">${esc(r.note)}</p>` : ""}${ok(r) ? `<p class="row"><a href="https://www.google.com/maps?q=${r.lat},${r.lng}" target="_blank" rel="noopener">الطريق فـGoogle Maps</a></p>` : ""}`);
-    put($("own"), mine && r.open ? '<button class="go wide" id="fine">راني بخير دابا</button>' : "");
+    put($("dbody"), `<div class="row"><span class="ic k${c[1]}">${svg(c[2])}</span><span class="mut">${r.ex ? "مثال، " : ""}${ok(r) ? esc(area(r)) : "دون موقع"}، ${ago(r.at)}</span></div><h2 style="margin-top:10px">${esc(name(r))}: ${c[3]}</h2><p class="st ${r.open ? "pending" : "ok"}">${stat(r)}</p>${r.pat && r.at - r.pat > 6e5 ? `<p class="mut">الموقع قديم، سُجّل ${ago(r.pat)}.</p>` : ""}${r.note ? `<p style="white-space:pre-wrap;overflow-wrap:anywhere">${esc(r.note)}</p>` : ""}${ok(r) ? `<p class="row"><a href="https://www.google.com/maps?q=${r.lat},${r.lng}" target="_blank" rel="noopener">الطريق في Google Maps</a></p>` : ""}`);
+    put($("own"), mine && r.open ? '<button class="go wide" id="fine">أنا بخير الآن</button>' : "");
     const t = msg(r), e = encodeURIComponent(t);
-    put($("out"), mine && r.open ? `<div class="box"><b>صيفطها ليهم حتى برا التطبيق</b><p class="mut">كيتحل الميساج واجد، ونتا كتورك على إرسال. SMS كيخدم بلا أنترنيت.</p>${contacts.map((k) => `<div class="row" style="margin-bottom:8px"><span style="flex:1">${esc(k.n)}</span><a href="https://wa.me/${k.p}?text=${e}" target="_blank" rel="noopener">واتساب</a><a href="sms:+${k.p}?body=${e}">SMS</a></div>`).join("") || `<p class="row"><a href="https://wa.me/?text=${e}" target="_blank" rel="noopener">ختار من واتساب</a><button data-v="circle">زيد النمر</button></p>`}<button id="cpm">كوبي الميساج</button></div>` : "");
+    put($("out"), mine && r.open ? `<div class="box"><b>أرسله إليهم خارج التطبيق أيضاً</b><p class="mut">تُفتح الرسالة جاهزة، وما عليك إلا الضغط على إرسال. تعمل رسائل SMS دون إنترنت.</p>${contacts.map((k) => `<div class="row" style="margin-bottom:8px"><span style="flex:1">${esc(k.n)}</span><a href="https://wa.me/${k.p}?text=${e}" target="_blank" rel="noopener">واتساب</a><a href="sms:+${k.p}?body=${e}">SMS</a></div>`).join("") || `<p class="row"><a href="https://wa.me/?text=${e}" target="_blank" rel="noopener">اختر من واتساب</a><button data-v="circle">أضف الأرقام</button></p>`}<button id="cpm">انسخ الرسالة</button></div>` : "");
     $("rep").hidden = mine || !r.open;
     const my = (_a2 = S.replies[r.id + "_" + me]) == null ? void 0 : _a2.r;
     $("rep").querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.r == my));
     const u = [...r.ups || [], ...Object.values(S.replies).filter((x) => x.aid == r.id && Number.isFinite(x.at)).map((x) => ({ at: x.at, text: name(x) + ": " + (Object.hasOwn(R, x.r) ? R[x.r] : x.text || "") }))].sort((a, b) => b.at - a.at);
-    put($("tl"), [...u.map((x) => `<li><time>${ago(x.at)}</time>${esc(x.text)}</li>`), `<li><time>${ago(r.at)}</time>بدا التنبيه</li>`].join(""));
+    put($("tl"), [...u.map((x) => `<li><time>${ago(x.at)}</time>${esc(x.text)}</li>`), `<li><time>${ago(r.at)}</time>بدأ التنبيه</li>`].join(""));
   }, go2 = function(v) {
     view = v;
     picking = false;
@@ -137,20 +137,20 @@ var _a;
   const $ = (i) => document.getElementById(i), esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => "&#" + c.charCodeAt(0) + ";");
   const svg = (p) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
   const C = {
-    danger: ["خطر", 0, '<path d="M12 3 2 20h20zM12 10v5M12 17.500v.1"/>', "راني فخطر"],
-    mug: ["كريساج", 0, '<path d="m4 20 5-5M8 13l3 3M10 14 20 3v6l-7 8z"/>', "تكريسيت"],
-    theft: ["سرقة", 0, '<path d="M5 8h14l1 12H4zM9 8V6a3 3 0 0 1 6 0v2"/>', "تسرقت"],
-    follow: ["تابعني شي واحد", 0, '<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>', "شي واحد تابعني"],
-    crash: ["كسيدة", 1, '<path d="M3 16v-4l2-5h14l2 5v4zM3 12h18M6 16v3M18 16v3"/>', "درت كسيدة"],
-    fire: ["عافية", 1, '<path d="M12 3c1 4 6 6 6 11a6 6 0 0 1-12 0c0-2 1-4 3-5 0 2 1 3 2 3 1-3-1-5 1-9z"/>', "شعلات العافية"],
-    health: ["مريض", 2, '<path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/>', "مريض ومحتاج مساعدة"],
-    lost: ["تلفت", 2, '<path d="M12 21s7-7 7-12a7 7 0 0 0-14 0c0 5 7 12 7 12z"/><circle cx="12" cy="9" r="2.500"/>', "تلفت وما عرفتش فين أنا"],
-    test: ["تجربة", 2, '<path d="m4 12 5 5L20 6"/>', "هادي غير تجربة"],
-    other: ["مشكل آخر", 2, '<path d="M12 6v8M12 18v.1"/><circle cx="12" cy="12" r="10"/>', "عندي مشكل ومحتاج مساعدة"]
+    danger: ["خطر", 0, '<path d="M12 3 2 20h20zM12 10v5M12 17.500v.1"/>', "أنا في خطر"],
+    mug: ["اعتداء", 0, '<path d="m4 20 5-5M8 13l3 3M10 14 20 3v6l-7 8z"/>', "تعرضت لاعتداء وسرقة"],
+    theft: ["سرقة", 0, '<path d="M5 8h14l1 12H4zM9 8V6a3 3 0 0 1 6 0v2"/>', "تعرضت للسرقة"],
+    follow: ["ملاحقة", 0, '<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>', "هناك من يلاحقني"],
+    crash: ["حادث سير", 1, '<path d="M3 16v-4l2-5h14l2 5v4zM3 12h18M6 16v3M18 16v3"/>', "تعرضت لحادث سير"],
+    fire: ["حريق", 1, '<path d="M12 3c1 4 6 6 6 11a6 6 0 0 1-12 0c0-2 1-4 3-5 0 2 1 3 2 3 1-3-1-5 1-9z"/>', "اندلع حريق"],
+    health: ["حالة صحية", 2, '<path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/>', "أنا مريض وأحتاج إلى مساعدة"],
+    lost: ["ضللت الطريق", 2, '<path d="M12 21s7-7 7-12a7 7 0 0 0-14 0c0 5 7 12 7 12z"/><circle cx="12" cy="9" r="2.500"/>', "ضللت الطريق ولا أعرف مكاني"],
+    test: ["تجربة", 2, '<path d="m4 12 5 5L20 6"/>', "هذه مجرد تجربة"],
+    other: ["مشكلة أخرى", 2, '<path d="M12 6v8M12 18v.1"/><circle cx="12" cy="12" r="10"/>', "لدي مشكلة وأحتاج إلى مساعدة"]
   };
   const cat = (k) => Object.hasOwn(C, k) ? C[k] : C.other;
   const CT = { rabat: ["الرباط وسلا", [34.012, -6.832]], kenitra: ["القنيطرة", [34.258, -6.585]] };
-  const R = { come: "جاي عندك", call: "عيّطت للنجدة", saw: "شفتها" };
+  const R = { come: "أنا قادم إليك", call: "اتصلت بالنجدة", saw: "رأيت التنبيه" };
   const ls = { get(k, d) {
     try {
       return JSON.parse(localStorage.getItem("pa_" + k)) ?? d;
@@ -165,8 +165,8 @@ var _a;
   } };
   const T0 = Date.now(), mn = 6e4;
   const EX = [
-    { id: "ex0", ex: 1, who: "سارة", kind: "follow", note: "خارجة من الخدمة، غادية جهة الترام.", lat: 33.9985, lng: -6.8475, at: T0 - 6 * mn, open: true, ups: [{ text: "كريم: جاي عندك", at: T0 - 4 * mn }] },
-    { id: "ex1", ex: 1, who: "كريم", kind: "crash", note: "الطوموبيل تضربات، أنا بخير.", lat: 34.2611, lng: -6.5792, at: T0 - 150 * mn, open: false, ups: [{ text: "كريم: راني بخير", at: T0 - 95 * mn }] }
+    { id: "ex0", ex: 1, who: "سارة", kind: "follow", note: "خرجت من العمل، وأتجه نحو الترام.", lat: 33.9985, lng: -6.8475, at: T0 - 6 * mn, open: true, ups: [{ text: "كريم: أنا قادم إليك", at: T0 - 4 * mn }] },
+    { id: "ex1", ex: 1, who: "كريم", kind: "crash", note: "تضررت السيارة، وأنا بخير.", lat: 34.2611, lng: -6.5792, at: T0 - 150 * mn, open: false, ups: [{ text: "كريم: أنا بخير", at: T0 - 95 * mn }] }
   ];
   const S = { alerts: {}, replies: {}, members: {} };
   const N = window.Native;
@@ -187,18 +187,18 @@ var _a;
         b = x[0];
       }
     }
-    return b ? "قريب من " + b : p.lat.toFixed(4) + ", " + p.lng.toFixed(4);
+    return b ? "بالقرب من " + b : p.lat.toFixed(4) + ", " + p.lng.toFixed(4);
   };
   const ago = (t) => {
     const m = Math.max(0, Math.round((Date.now() - t) / mn));
-    return m < 1 ? "دابا" : m < 60 ? `هادي ${m} دقيقة` : m < 1440 ? `هادي ${Math.floor(m / 60)} س` : new Date(t).toLocaleDateString("ar-MA");
+    return m < 1 ? "الآن" : m < 60 ? `منذ ${m} د` : m < 1440 ? `منذ ${Math.floor(m / 60)} س` : new Date(t).toLocaleDateString("ar-MA");
   };
   const ok = (p) => p && Number.isFinite(p.lat) && Number.isFinite(p.lng);
   const waiting = (id) => N ? NS.pending.includes("alerts/" + id) : queue.some((q) => q.id == id);
   const all = () => [...Object.values(S.alerts), ...queue.filter((q) => q.col == "alerts" && q.doc && !S.alerts[q.id]).map((q) => ({ ...q.doc, id: q.id })), ...showEx ? EX : []].filter((r) => Number.isFinite(r.at)).sort((a, b) => b.at - a.at);
   const name = (r) => {
     var _a2;
-    return r.who || ((_a2 = S.members[r.by]) == null ? void 0 : _a2.name) || (r.by == me ? "أنا" : "شي واحد من الشبكة");
+    return r.who || ((_a2 = S.members[r.by]) == null ? void 0 : _a2.name) || (r.by == me ? "أنا" : "أحد أفراد الشبكة");
   };
   let tt;
   const toast = (m) => {
@@ -248,7 +248,7 @@ var _a;
         queue = queue.filter((x) => x !== q);
         ls.set("queue", queue);
       }
-      toast("رجع الريزو، وتصيفط اللي كان كيتسنى.");
+      toast("عاد الاتصال، وأُرسل ما كان في الانتظار.");
     } catch {
     }
     fl = false;
@@ -260,7 +260,7 @@ var _a;
     try {
       await f();
     } catch {
-      toast("ما خدماتش. عاود جرّب.");
+      toast("لم تنجح العملية. حاول مجدداً.");
     } finally {
       busy = false;
     }
@@ -274,7 +274,7 @@ var _a;
     return c;
   };
   const map = L.map("map", { preferCanvas: true, zoomControl: false, minZoom: 11, maxZoom: 17, maxBoundsViscosity: 0.8 }).setView(CT[city][1], 13);
-  L.control.zoom({ position: "topleft", zoomInTitle: "قرّب", zoomOutTitle: "بعّد" }).addTo(map);
+  L.control.zoom({ position: "topleft", zoomInTitle: "تكبير", zoomOutTitle: "تصغير" }).addTo(map);
   map.attributionControl.setPrefix(false).addAttribution("© OpenStreetMap contributors, Overture Maps");
   const rend = L.canvas({ padding: 0.3 }), dec = (a) => {
     const r = [];
@@ -344,7 +344,7 @@ var _a;
         streets();
       }
     } catch {
-      if (n == seq) toast("الخريطة ما تحملاتش كاملة. التنبيه باقي خدام.");
+      if (n == seq) toast("لم تُحمَّل الخريطة كاملة. لا يزال التنبيه يعمل.");
     }
   }
   const drawCity = () => {
@@ -369,15 +369,15 @@ var _a;
   const inCity = (p) => p.lat > 34.14 ? "kenitra" : "rabat";
   const gps = () => new Promise((y, n) => navigator.geolocation ? navigator.geolocation.getCurrentPosition((g) => y({ lat: g.coords.latitude, lng: g.coords.longitude }), n, { enableHighAccuracy: true, timeout: 8e3, maximumAge: 15e3 }) : n());
   $("gps").onclick = async () => {
-    $("gpst").textContent = "كنقلب عليك...";
+    $("gpst").textContent = "جارٍ تحديد موقعك...";
     try {
       const p = await gps();
       setPos2(p, "gps");
-      $("gpst").textContent = "لقيناك.";
+      $("gpst").textContent = "تم تحديد موقعك.";
       show2(p);
     } catch {
       if (N) N.loc();
-      $("gpst").textContent = N ? "ما لقيناكش. شعل الـGPS وسمح للتطبيق، ولا حدّد البلاصة فالخريطة." : "الـGPS ما خدامش هنا. حدّد البلاصة فالخريطة.";
+      $("gpst").textContent = N ? "تعذّر تحديد موقعك. شغّل GPS واسمح للتطبيق، أو حدّد الموقع على الخريطة." : "لا يعمل GPS هنا. حدّد الموقع على الخريطة.";
       picking = true;
     }
     render2();
@@ -396,10 +396,10 @@ var _a;
       e.innerHTML = h;
     }
   };
-  const stat = (r) => r.kind == "test" ? waiting(r.id) ? "تجربة، كتتسنى الريزو" : "تجربة" : N && !NS.code && !r.ex && r.open ? "ما كايناش شبكة، ما وصل لحتى واحد" : waiting(r.id) ? "كيتسنى الريزو، باقي ما وصلش" : r.open ? "باقي فخطر" : "سالات، راه بخير";
+  const stat = (r) => r.kind == "test" ? waiting(r.id) ? "تجربة، بانتظار الاتصال" : "تجربة" : N && !NS.code && !r.ex && r.open ? "لا توجد شبكة، لم يصل إلى أحد" : waiting(r.id) ? "بانتظار الاتصال، لم يصل بعد" : r.open ? "لا يزال في خطر" : "انتهى الخطر، وهو بخير";
   const msg = (r) => {
     var _a2;
-    return `${r.by == me && ((_a2 = S.members[me]) == null ? void 0 : _a2.name) ? S.members[me].name + ": " : ""}${cat(r.kind)[3]}!${r.note ? " " + r.note : ""}${ok(r) ? ` البلاصة: https://www.google.com/maps?q=${r.lat},${r.lng}` : ""}`;
+    return `${r.by == me && ((_a2 = S.members[me]) == null ? void 0 : _a2.name) ? S.members[me].name + ": " : ""}${cat(r.kind)[3]}!${r.note ? " " + r.note : ""}${ok(r) ? ` الموقع: https://www.google.com/maps?q=${r.lat},${r.lng}` : ""}`;
   };
   let last = null;
   async function send(k) {
@@ -412,29 +412,29 @@ var _a;
     if (N) openA2(id);
     const sent = await s;
     if (!N) openA2(id);
-    toast(sent ? k == "test" ? "تصيفطات التجربة." : "التنبيه خرج للشبكة. صيفط حتى واتساب باش تأكد." : "التنبيه باقي ما وصل لحتى واحد. صيفطو دابا بـSMS ولا واتساب.");
+    toast(sent ? k == "test" ? "أُرسلت التجربة." : "أُرسل التنبيه إلى الشبكة. أرسله عبر واتساب أيضاً للتأكد." : "لم يصل التنبيه إلى أحد بعد. أرسله الآن عبر SMS أو واتساب.");
   }
   let pn = 0, pi = null;
   const calm = () => {
     clearInterval(pi);
     pi = null;
     $("panic").className = "";
-    $("pt").textContent = "راني فخطر";
-    $("ps").textContent = "ورك، وعندك 3 ثواني باش تلغي";
+    $("pt").textContent = "أنا في خطر";
+    $("ps").textContent = "اضغط، ولديك 3 ثوانٍ للإلغاء";
   };
   const tick = () => {
     if (!pn) {
       calm();
       return guard(() => send("danger"));
     }
-    $("pt").textContent = "كيتصيفط من هنا " + pn;
-    $("ps").textContent = "ورك باش تلغي";
+    $("pt").textContent = "سيُرسل خلال " + pn;
+    $("ps").textContent = "اضغط للإلغاء";
     pn--;
   };
   $("panic").onclick = () => {
     if (pi) {
       calm();
-      toast("تلغى التنبيه.");
+      toast("أُلغي التنبيه.");
       return;
     }
     $("panic").className = "arm";
@@ -471,19 +471,19 @@ var _a;
       render2();
     } else if (d.r) guard(async () => {
       const r = all().find((x) => x.id == cur);
-      if (r.ex) return toast("هادا غير مثال.");
+      if (r.ex) return toast("هذا مجرد مثال.");
       await save("replies", cur + "_" + me, { aid: cur, by: me, r: d.r, at: Date.now() });
     });
     else if (b.id == "fine") guard(async () => {
       const { id, ...x } = all().find((x2) => x2.id == cur);
       await save("alerts", id, { ...x, open: false });
-      await save("replies", nid(), { aid: id, by: me, text: "راني بخير", at: Date.now() });
+      await save("replies", nid(), { aid: id, by: me, text: "أنا بخير", at: Date.now() });
     });
-    else if (b.id == "cpm") navigator.clipboard.writeText(msg(all().find((x) => x.id == cur))).then(() => b.textContent = "تكوبا").catch(() => b.textContent = "ما تكوباش");
+    else if (b.id == "cpm") navigator.clipboard.writeText(msg(all().find((x) => x.id == cur))).then(() => b.textContent = "تم النسخ").catch(() => b.textContent = "تعذّر النسخ");
   });
   $("send").onclick = () => guard(async () => {
     if (!kind) {
-      $("err").textContent = "ختار شنو وقع.";
+      $("err").textContent = "اختر ما حدث.";
       return;
     }
     await send(kind);
@@ -493,10 +493,10 @@ var _a;
     if (!o.name) {
       go2("circle");
       $("nm").focus();
-      return toast("كتب سميتك هي الأولى.");
+      return toast("اكتب اسمك أولاً.");
     }
     const s = await save("members", me, { name: o.name, at: Date.now(), ...ok(pos) ? { lat: pos.lat, lng: pos.lng } : {} });
-    toast(s ? "الشبكة غتشوف بلي وصلتي بخير." : "تسجلات هنا، باقي ما وصلات للشبكة.");
+    toast(s ? "سترى الشبكة أنك وصلت بسلام." : "حُفظ هنا، ولم يصل إلى الشبكة بعد.");
   });
   $("nm").oninput = () => {
     dirty = true;
@@ -507,14 +507,14 @@ var _a;
     const { id, ...o } = S.members[me] || {};
     await save("members", me, { ...o, name: n });
     dirty = false;
-    toast("تسجلات السمية.");
+    toast("تم حفظ الاسم.");
   });
   $("cgo").onclick = () => {
     let p = $("cp").value.replace(/[^\d+]/g, "").replace(/^(\+|00)/, "");
     if (/^0[5-8]\d{8}$/.test(p)) p = "212" + p.slice(1);
     const n = $("cn").value.trim();
     if (!n || !/^[1-9]\d{8,14}$/.test(p)) {
-      $("cerr").textContent = "كتب السمية ونمرة صحيحة، بحال 06 00 00 00 00.";
+      $("cerr").textContent = "اكتب الاسم ورقماً صحيحاً، مثل 06 00 00 00 00.";
       return;
     }
     $("cerr").textContent = "";
@@ -526,7 +526,7 @@ var _a;
   $("upgo").onclick = () => guard(async () => {
     const t = $("up").value.trim();
     if (!t) return;
-    if (cur.startsWith("ex")) return toast("هادا غير مثال.");
+    if (cur.startsWith("ex")) return toast("هذا مجرد مثال.");
     await save("replies", nid(), { aid: cur, by: me, text: t, at: Date.now() });
     $("up").value = "";
   });
@@ -541,13 +541,13 @@ var _a;
     $("dlg").showModal();
   };
   $("dx").onclick = () => $("dlg").close();
-  $("cploc").onclick = () => navigator.clipboard.writeText(`${area(pos)} ${pos.lat}, ${pos.lng}`).then(() => $("cploc").textContent = "تكوبات").catch(() => $("cploc").textContent = "ما تكوباتش");
+  $("cploc").onclick = () => navigator.clipboard.writeText(`${area(pos)} ${pos.lat}, ${pos.lng}`).then(() => $("cploc").textContent = "تم النسخ").catch(() => $("cploc").textContent = "تعذّر النسخ");
   addEventListener("online", () => {
     render2();
     flush();
   });
   addEventListener("offline", render2);
-  const webBox = () => (dyInstalled() ? "" : `<div class="box"><b>ثبّت التطبيق</b><p class="mut">${dyInstall() ? "كيولي عندك فالشاشة بحال أي تطبيق." : "فـChrome: ورك على ⋮ ومن بعد «إضافة إلى الشاشة الرئيسية». فـiPhone: حلو بـSafari، المشاركة، ومن بعد «إضافة إلى الشاشة الرئيسية»."}</p>${dyInstall() ? '<button class="go" id="ins">ثبّت دابا</button>' : ""}</div>`) + (NS.ring ? `<div class="box"><b>باش يصوني والتطبيق مسدود</b><p class="mut">1. ثبّت تطبيق ntfy، راه فابور. 2. ورك «ربط ntfy» وقبل الاشتراك. كيوصلك غير بلي شي واحد محتاج مساعدة، بلا سمية وبلا بلاصة.</p><p class="row"><a href="https://play.google.com/store/apps/details?id=io.heckel.ntfy" target="_blank" rel="noopener">ntfy فـPlay Store</a><a href="ntfy://ntfy.sh/${NS.ring}">ربط ntfy</a></p><p class="mut">ما خدمش الربط؟ زيد هاد السمية بيدك فـntfy:</p><p dir="ltr" style="overflow-wrap:anywhere;user-select:all">${NS.ring}</p><button id="cpr">كوبي السمية</button></div>` : "");
+  const webBox = () => (/Android/.test(navigator.userAgent) ? '<div class="box"><b>تطبيق Android</b><p class="mut">حمّل ملف التطبيق، ثم افتحه للتثبيت.</p><p class="row"><a href="DayraSOS.apk" download>تحميل التطبيق</a></p></div>' : "") + (dyInstalled() ? "" : `<div class="box"><b>ثبّت التطبيق</b><p class="mut">${dyInstall() ? "سيظهر على شاشتك مثل أي تطبيق." : "في Chrome: اضغط ⋮ ثم «إضافة إلى الشاشة الرئيسية». على iPhone: افتحه في Safari، ثم المشاركة، ثم «إضافة إلى الشاشة الرئيسية»."}</p>${dyInstall() ? '<button class="go" id="ins">ثبّت الآن</button>' : ""}</div>`) + (NS.ring ? `<div class="box"><b>ليرنّ الهاتف والتطبيق مغلق</b><p class="mut">1. ثبّت تطبيق ntfy المجاني. 2. اضغط «ربط ntfy» واقبل الاشتراك. يصلك فقط أن شخصاً يحتاج إلى مساعدة، دون اسم أو موقع.</p><p class="row"><a href="https://play.google.com/store/apps/details?id=io.heckel.ntfy" target="_blank" rel="noopener">ntfy في Play Store</a><a href="ntfy://ntfy.sh/${NS.ring}">ربط ntfy</a></p><p class="mut">لم يعمل الربط؟ أضف هذا الاسم يدوياً في ntfy:</p><p dir="ltr" style="overflow-wrap:anywhere;user-select:all">${NS.ring}</p><button id="cpr">انسخ الاسم</button></div>` : "");
   let auto = null, first = true;
   if (N) {
     me = NS.uid;
@@ -574,7 +574,7 @@ var _a;
     };
     const named = () => {
       var _a2;
-      return ((_a2 = S.members[me]) == null ? void 0 : _a2.name) || ($("nm").focus(), $("nerr").textContent = "كتب سميتك وسجلها هي الأولى.", false);
+      return ((_a2 = S.members[me]) == null ? void 0 : _a2.name) || ($("nm").focus(), $("nerr").textContent = "اكتب اسمك واحفظه أولاً.", false);
     };
     $("mk").onclick = () => {
       if (!named()) return;
@@ -585,26 +585,26 @@ var _a;
     $("jgo").onclick = () => {
       if (!named()) return;
       const k = N.join($("jc").value);
-      $("nerr").textContent = k ? "" : "هاد الكود ماشي صحيح. فيه 16 حرف.";
+      $("nerr").textContent = k ? "" : "هذا الرمز غير صحيح. يتكون من 16 حرفاً.";
       if (k) {
         $("jc").value = "";
         pull2();
-        toast("دخلتي للشبكة.");
+        toast("انضممت إلى الشبكة.");
       }
     };
-    $("shc").onclick = () => N.share("دخل معايا فـDayra SOS. حل «الشبكة» ودخل هاد الكود: " + $("code").textContent);
+    $("shc").onclick = () => N.share("انضم إليّ في Dayra SOS. افتح «الشبكة» وأدخل هذا الرمز: " + $("code").textContent);
     $("test").onclick = () => guard(() => send("test"));
     let sure = 0;
     $("lv").onclick = () => {
       if (Date.now() - sure > 5e3) {
         sure = Date.now();
-        $("lv").textContent = "متأكد؟ ورك مرة خرى";
-        setTimeout(() => $("lv").textContent = "خرج من الشبكة", 5e3);
+        $("lv").textContent = "هل أنت متأكد؟ اضغط مرة أخرى";
+        setTimeout(() => $("lv").textContent = "غادر الشبكة", 5e3);
         return;
       }
       sure = 0;
       N.leave();
-      toast("خرجتي من الشبكة.");
+      toast("غادرت الشبكة.");
     };
     document.addEventListener("click", (e) => {
       var _a2, _b;
@@ -612,7 +612,7 @@ var _a;
       if (i == "fn") N.notif();
       if (i == "fb") N.battery();
       if (i == "ins") (_b = dyInstall()) == null ? void 0 : _b.prompt();
-      if (i == "cpr") navigator.clipboard.writeText(NS.ring).then(() => toast("تكوبات.")).catch(() => {
+      if (i == "cpr") navigator.clipboard.writeText(NS.ring).then(() => toast("تم النسخ.")).catch(() => {
       });
     });
     window.dyToast = toast;
@@ -651,7 +651,7 @@ var _a;
         if (inv[1] != NS.code) {
           $("jc").value = inv[1];
           go2("circle");
-          toast(NS.code ? "باش تدخل للدعوة الجديدة، خرج من الشبكة اللي نتا فيها هي الأولى." : "كتب سميتك وسجلها، ومن بعد ورك «دخل».");
+          toast(NS.code ? "للانضمام عبر الدعوة الجديدة، غادر شبكتك الحالية أولاً." : "اكتب اسمك واحفظه، ثم اضغط «انضم».");
         }
       } else if (!NS.code) go2("circle");
       return onNativePerm();
@@ -691,7 +691,7 @@ var _a;
     }, () => {
       shared = false;
       render2();
-      toast("تقطع الاتصال مع الشبكة. عاود حل الصفحة.");
+      toast("انقطع الاتصال بالشبكة. أعد فتح الصفحة.");
     });
     flush();
   })().catch(() => {

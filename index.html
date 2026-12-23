@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ar-MA" dir="rtl"><head><meta charset="utf-8">
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Dayra SOS</title>
 <meta name="claude:search" content="Private danger-alert app in Darija for a family or group of friends in Rabat, Salé and Kenitra. One press tells the circle you are in danger, or that a mugging, theft or accident happened, with the place on a real city map; relatives answer that they are coming. Includes ready WhatsApp and SMS messages and Moroccan emergency numbers. Trial, unofficial family safety, SOS and panic-button app.">
@@ -55,32 +55,32 @@ dialog{border:0;border-radius:20px;background:var(--bg);color:var(--ink);width:m
 @media(min-width:680px){body{grid-template:auto minmax(0,1fr) auto/minmax(320px,400px) minmax(0,1fr)}header{grid-column:1/-1}#mapw{grid-area:2/2/4/3}main{grid-area:2/1;border:0}nav{grid-area:3/1}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style></head><body>
-<header><div><h1>Dayra SOS</h1><p>شبكة خاصة ديال العائلة والصحاب</p></div><button id="sos">19 / 15</button></header>
+<header><div><h1>Dayra SOS</h1><p>شبكة خاصة بالعائلة والأصدقاء</p></div><button id="sos">19 / 15</button></header>
 <section id="mapw" aria-label="الخريطة"><div id="map"></div><div id="city" class="row"></div><div id="hint" hidden></div></section>
 <main id="main">
 <div id="alarm" role="alert" hidden></div>
-<section id="v-home"><h2>علّم الشبكة ديالك</h2>
-<button id="panic"><span id="pt">راني فخطر</span><small id="ps">ورك، وعندك 3 ثواني باش تلغي</small></button>
-<div class="loc"><p id="where"></p><div class="row"><button id="gps">لقاني بـGPS</button><button id="setpos">حدّد فالخريطة</button></div><p class="mut" id="gpst" role="status"></p></div>
-<fieldset><legend>ولا ختار شنو وقع</legend><div id="cats"></div></fieldset>
-<label for="de">زيد شي كلمة (اختياري)</label><textarea id="de" rows="2" maxlength="400" placeholder="مثلا: حدا الفرماصيان، لابس كحل"></textarea>
-<p id="err" role="alert"></p><button class="go wide" id="send">صيفط التنبيه</button>
-<button class="wide" id="safe" style="margin-top:8px">وصلت بخير</button><p class="mut" id="mode" style="margin-top:12px"></p></section>
-<section id="v-feed" hidden><h2>التنبيهات</h2><ul id="list"></ul><p id="none" hidden>ما كاين حتى تنبيه. كلشي بخير.</p><p class="mut" style="margin-top:14px">اللي مكتوب عليهم «مثال» مخترعين غير للتجربة. <button id="ex"></button></p></section>
+<section id="v-home"><h2>نبّه شبكتك</h2>
+<button id="panic"><span id="pt">أنا في خطر</span><small id="ps">اضغط، ولديك 3 ثوانٍ للإلغاء</small></button>
+<div class="loc"><p id="where"></p><div class="row"><button id="gps">حدّد موقعي عبر GPS</button><button id="setpos">حدّد على الخريطة</button></div><p class="mut" id="gpst" role="status"></p></div>
+<fieldset><legend>أو اختر ما حدث</legend><div id="cats"></div></fieldset>
+<label for="de">أضف ملاحظة (اختياري)</label><textarea id="de" rows="2" maxlength="400" placeholder="مثال: قرب الصيدلية، يرتدي ملابس سوداء"></textarea>
+<p id="err" role="alert"></p><button class="go wide" id="send">أرسل التنبيه</button>
+<button class="wide" id="safe" style="margin-top:8px">وصلت بسلام</button><p class="mut" id="mode" style="margin-top:12px"></p></section>
+<section id="v-feed" hidden><h2>التنبيهات</h2><ul id="list"></ul><p id="none" hidden>لا توجد تنبيهات. كل شيء بخير.</p><p class="mut" style="margin-top:14px">التنبيهات المكتوب عليها «مثال» غير حقيقية، وهي للتوضيح فقط. <button id="ex"></button></p></section>
 <section id="v-detail" hidden><button data-v="feed">رجوع</button><div id="dbody" style="margin-top:12px"></div><div id="own"></div><div id="out"></div>
-<div id="dact"><div class="big" id="rep"></div><h3>شنو طرا من بعد</h3><ol class="tl" id="tl"></ol><label for="up">كتب ليهم</label><textarea id="up" rows="2" maxlength="300"></textarea><button class="go" id="upgo" style="margin-top:8px">صيفط</button></div></section>
-<section id="v-circle" hidden><h2>الشبكة ديالي</h2>
-<div id="nat" hidden><div id="nocode"><p id="full" role="alert" style="color:var(--red)" hidden>هاد الشبكة عامرة، فيها 10 ديال الناس. دير شبكة ديالك ولا طلب منهم بلاصة.</p><p>واحد فيكم يدير شبكة جديدة ويصيفط الكود. لاخر يدخل نفس الكود.</p><button class="go wide" id="mk">دير شبكة جديدة</button><label for="jc">ولا دخل الكود اللي عطاوك</label><div class="row nw"><input type="text" id="jc" dir="ltr" maxlength="24" autocomplete="off" autocapitalize="characters"><button class="go" id="jgo">دخل</button></div></div>
-<div id="hascode" class="box"><b>الكود ديال الشبكة</b><p id="code" dir="ltr"></p><p id="num"></p><p class="mut">غير اللي عندو هاد الكود كيشوف التنبيهات ديالكم. ما تعطيه غير للي كتيق فيه.</p><div class="row"><button class="go" id="shc">صيفط الكود</button><button id="test">صيفط تجربة</button><button id="lv">خرج من الشبكة</button></div></div>
-<div id="fix"></div><p id="nerr" role="alert" style="color:var(--red)"></p></div><label for="nm">السمية اللي غيشوفو</label><div class="row nw"><input type="text" id="nm" maxlength="30" autocomplete="off" placeholder="مثلا: يوسف"><button class="go" id="nmgo">سجل</button></div>
-<h3>اللي داخلين للتطبيق</h3><ul class="pp" id="ppl"></ul><p class="mut" id="pnone"></p>
-<h3>نمر ديال العائلة والصحاب</h3><p class="mut">باش توجد ليهم ميساج واتساب ولا SMS. النمر كيبقاو غير فهاد الجهاز.</p><ul class="pp" id="cts"></ul>
-<label for="cn">السمية</label><input type="text" id="cn" maxlength="30" autocomplete="off"><label for="cp">النمرة</label><input type="tel" id="cp" maxlength="20" dir="ltr" autocomplete="off" placeholder="06 00 00 00 00"><p id="cerr" role="alert"></p><button class="go" id="cgo">زيد النمرة</button></section>
+<div id="dact"><div class="big" id="rep"></div><h3>ماذا حدث بعد ذلك</h3><ol class="tl" id="tl"></ol><label for="up">اكتب لهم</label><textarea id="up" rows="2" maxlength="300"></textarea><button class="go" id="upgo" style="margin-top:8px">أرسل</button></div></section>
+<section id="v-circle" hidden><h2>شبكتي</h2>
+<div id="nat" hidden><div id="nocode"><p id="full" role="alert" style="color:var(--red)" hidden>هذه الشبكة ممتلئة، ففيها 10 أشخاص. أنشئ شبكتك الخاصة أو اطلب منهم إفساح مكان لك.</p><p>ينشئ أحدكم شبكة جديدة ويرسل الرمز، ثم يُدخل الآخرون الرمز نفسه.</p><button class="go wide" id="mk">أنشئ شبكة جديدة</button><label for="jc">أو أدخل الرمز الذي وصلك</label><div class="row nw"><input type="text" id="jc" dir="ltr" maxlength="24" autocomplete="off" autocapitalize="characters"><button class="go" id="jgo">انضم</button></div></div>
+<div id="hascode" class="box"><b>رمز الشبكة</b><p id="code" dir="ltr"></p><p id="num"></p><p class="mut">لا يرى تنبيهاتكم إلا من لديه هذا الرمز. لا تعطه إلا لمن تثق به.</p><div class="row"><button class="go" id="shc">أرسل الرمز</button><button id="test">أرسل تجربة</button><button id="lv">غادر الشبكة</button></div></div>
+<div id="fix"></div><p id="nerr" role="alert" style="color:var(--red)"></p></div><label for="nm">الاسم الذي سيظهر لهم</label><div class="row nw"><input type="text" id="nm" maxlength="30" autocomplete="off" placeholder="مثال: يوسف"><button class="go" id="nmgo">احفظ</button></div>
+<h3>أعضاء الشبكة</h3><ul class="pp" id="ppl"></ul><p class="mut" id="pnone"></p>
+<h3>أرقام العائلة والأصدقاء</h3><p class="mut">لتجهيز رسالة واتساب أو SMS إليهم. تبقى الأرقام على هذا الجهاز فقط.</p><ul class="pp" id="cts"></ul>
+<label for="cn">الاسم</label><input type="text" id="cn" maxlength="30" autocomplete="off"><label for="cp">الرقم</label><input type="tel" id="cp" maxlength="20" dir="ltr" autocomplete="off" placeholder="06 00 00 00 00"><p id="cerr" role="alert"></p><button class="go" id="cgo">أضف الرقم</button></section>
 </main>
 <nav id="nav"></nav>
-<dialog id="dlg" aria-labelledby="dt"><h2 id="dt">حالة مستعجلة</h2><p>هاد التطبيق ما كيوصلش للبوليس. عيّط نتا، وقول البلاصة هي الأولى.</p>
-<a class="call" href="tel:19"><span>البوليس (المدينة)</span><b>19</b></a><a class="call" href="tel:177"><span>الدرك الملكي (خارج المدينة)</span><b>177</b></a><a class="call" href="tel:15"><span>الإسعاف والوقاية المدنية</span><b>15</b></a>
-<p class="mut" id="sosloc"></p><div class="row"><button id="cploc">كوبي البلاصة</button><button id="dx">سد</button></div></dialog>
+<dialog id="dlg" aria-labelledby="dt"><h2 id="dt">حالة طارئة</h2><p>هذا التطبيق لا يتصل بالشرطة. اتصل بنفسك، واذكر مكانك أولاً.</p>
+<a class="call" href="tel:19"><span>الشرطة (داخل المدينة)</span><b>19</b></a><a class="call" href="tel:177"><span>الدرك الملكي (خارج المدينة)</span><b>177</b></a><a class="call" href="tel:15"><span>الإسعاف والوقاية المدنية</span><b>15</b></a>
+<p class="mut" id="sosloc"></p><div class="row"><button id="cploc">انسخ الموقع</button><button id="dx">إغلاق</button></div></dialog>
 <div id="toast" role="status" hidden></div>
 <script src="leaflet.js"></script>
 <script src="pwa.js"></script>

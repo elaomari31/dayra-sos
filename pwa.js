@@ -1,7 +1,7 @@
 {
   let alarm2 = function(j) {
     var _a, _b, _c;
-    const who = ((_a = docs["members/" + j.by]) == null ? void 0 : _a.name) || "شي واحد من الشبكة";
+    const who = ((_a = docs["members/" + j.by]) == null ? void 0 : _a.name) || "أحد أفراد الشبكة";
     let n = 0;
     quiet();
     loop = setInterval(() => {
@@ -19,7 +19,7 @@
         o.stop(ac.currentTime + 0.7);
       }
     }, 1e3);
-    if (document.hidden && ((_b = window.Notification) == null ? void 0 : _b.permission) == "granted") (_c = navigator.serviceWorker) == null ? void 0 : _c.ready.then((r) => r.showNotification(who + (j.kind == "test" ? ": تجربة" : ": محتاج مساعدة"), { body: "ورك باش تشوف البلاصة", icon: "icon-192.png", tag: "alert", requireInteraction: true })).catch(() => {
+    if (document.hidden && ((_b = window.Notification) == null ? void 0 : _b.permission) == "granted") (_c = navigator.serviceWorker) == null ? void 0 : _c.ready.then((r) => r.showNotification(who + (j.kind == "test" ? ": تجربة" : ": يحتاج إلى مساعدة"), { body: "اضغط لرؤية الموقع", icon: "icon-192.png", tag: "alert", requireInteraction: true })).catch(() => {
     });
   };
   var alarm = alarm2;
@@ -84,7 +84,7 @@
     const i = k.indexOf("/");
     return (await timed(BASE + "/" + await topic(c), { method: "POST", headers: { Firebase: "no" }, body: await seal(c, ["1", conf.uid, k.slice(0, i), k.slice(i + 1), JSON.stringify(j)].join("\n")) })).ok;
   };
-  const ring = async (c, test) => (await timed(BASE + "/", { method: "POST", body: JSON.stringify({ topic: await ringOf(c), title: test ? "Dayra SOS: تجربة" : "Dayra SOS: شي واحد فخطر", message: test ? "هادي غير تجربة. التلفون ديالك كيصوني." : "حل Dayra SOS دابا وشوف شكون وفين.", priority: 5, tags: ["rotating_light"], click: location.origin + location.pathname }) })).ok;
+  const ring = async (c, test) => (await timed(BASE + "/", { method: "POST", body: JSON.stringify({ topic: await ringOf(c), title: test ? "Dayra SOS: تجربة" : "Dayra SOS: شخص في خطر", message: test ? "هذه مجرد تجربة. هاتفك يرنّ بشكل صحيح." : "افتح Dayra SOS الآن لترى من هو وأين.", priority: 5, tags: ["rotating_light"], click: location.origin + location.pathname }) })).ok;
   const put = (k, j) => {
     docs[k] = j;
     store("docs", docs);
@@ -288,7 +288,7 @@
       const x = t + "\n" + location.origin + location.pathname + "#j=" + conf.code;
       (navigator.share ? navigator.share({ text: x }) : navigator.clipboard.writeText(x).then(() => {
         var _a;
-        (_a = window.dyToast) == null ? void 0 : _a.call(window, "تكوبات الدعوة. لصقها فواتساب.");
+        (_a = window.dyToast) == null ? void 0 : _a.call(window, "تم نسخ الدعوة. الصقها في واتساب.");
       })).catch(() => {
       });
     },

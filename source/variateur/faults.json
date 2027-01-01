@@ -3204,6 +3204,158 @@
    ]
   },
   {
+   "marque": "Fuji Electric",
+   "serie": "FRENIC-Lift (guide 2006)",
+   "ascenseur": true,
+   "type": "variateur",
+   "complet": true,
+   "verifie": "manuel",
+   "source": {
+    "titre": "FRENIC-Lift Hızlı Devreye Alma Kılavuzu 04/09/06 (TR)",
+    "url": "https://www.mrlift.com.tr/frenic_lift_starting_guide_tr.pdf"
+   },
+   "codes": [
+    {
+     "code": "OC1",
+     "nom": "Surintensité en accélération",
+     "famille": "OC",
+     "note": "قد يكون السبب أن الفرامل لم تفتح، أو انقطاع سلسلة الأمان أو قفل باب أثناء الحركة."
+    },
+    {
+     "code": "OC2",
+     "nom": "Surintensité en décélération",
+     "famille": "OC",
+     "note": "قد يكون السبب أن الفرامل لم تفتح، أو انقطاع سلسلة الأمان أو قفل باب أثناء الحركة."
+    },
+    {
+     "code": "OC3",
+     "nom": "Surintensité à vitesse constante",
+     "famille": "OC",
+     "note": "قد يكون السبب أن الفرامل لم تفتح، أو انقطاع سلسلة الأمان أو قفل باب أثناء الحركة."
+    },
+    {
+     "code": "OU1",
+     "nom": "Surtension en accélération",
+     "famille": "OV",
+     "note": "تحقق أيضاً من ثقل الموازنة."
+    },
+    {
+     "code": "OU2",
+     "nom": "Surtension en décélération",
+     "famille": "OV",
+     "note": "تحقق أيضاً من ثقل الموازنة."
+    },
+    {
+     "code": "OU3",
+     "nom": "Surtension à vitesse constante",
+     "famille": "OV",
+     "note": "تحقق أيضاً من ثقل الموازنة."
+    },
+    {
+     "code": "LU",
+     "nom": "Sous-tension",
+     "famille": "UV"
+    },
+    {
+     "code": "Lin",
+     "nom": "Perte de phase d'entrée",
+     "famille": "IPH"
+    },
+    {
+     "code": "OH1",
+     "nom": "Surchauffe radiateur",
+     "famille": "OH"
+    },
+    {
+     "code": "OH2",
+     "nom": "Alarme externe (THR)",
+     "famille": "EXT"
+    },
+    {
+     "code": "OH3",
+     "nom": "Surchauffe interne",
+     "famille": "OH"
+    },
+    {
+     "code": "OH4",
+     "nom": "Surchauffe moteur (PTC)",
+     "famille": "MOT",
+     "note": "الإعداد H26."
+    },
+    {
+     "code": "PG",
+     "nom": "Défaut codeur",
+     "famille": "ENC",
+     "note": "قد تكون الفرامل مغلقة أو المحرك محجوزاً."
+    },
+    {
+     "code": "ErE",
+     "nom": "Écart de vitesse",
+     "famille": "DEV",
+     "note": "الإعدادات L90 وL91 وL92 ودقة الإنكودر L02."
+    },
+    {
+     "code": "OL1",
+     "nom": "Surcharge moteur 1",
+     "famille": "OLM",
+     "note": "الإعدادات F10 إلى F12."
+    },
+    {
+     "code": "OLU",
+     "nom": "Surcharge variateur",
+     "famille": "OLI",
+     "note": "الإعدادان F09 وF26."
+    },
+    {
+     "code": "Er1",
+     "nom": "Mémoire",
+     "famille": "MEM"
+    },
+    {
+     "code": "Er2",
+     "nom": "Communication console",
+     "famille": "KEY"
+    },
+    {
+     "code": "Er3",
+     "nom": "CPU",
+     "famille": "INT"
+    },
+    {
+     "code": "Er4",
+     "nom": "Communication carte option",
+     "famille": "OPT"
+    },
+    {
+     "code": "Er5",
+     "nom": "Carte option",
+     "famille": "OPT"
+    },
+    {
+     "code": "Er6",
+     "nom": "Erreur d'opération",
+     "famille": "MBR",
+     "note": "راجع سرعات L11 إلى L18، وإشارة الفرامل BRKE والزمن L84."
+    },
+    {
+     "code": "Er7",
+     "nom": "Auto-réglage",
+     "famille": "TUN"
+    },
+    {
+     "code": "Er8",
+     "nom": "Communication RS485",
+     "famille": "COM"
+    },
+    {
+     "code": "OS",
+     "nom": "Survitesse",
+     "famille": "OS",
+     "note": "السرعة تجاوزت 1.2 مرة F03. راجع P01 وL02."
+    }
+   ]
+  },
+  {
    "marque": "INVT",
    "serie": "Goodrive20",
    "ascenseur": false,

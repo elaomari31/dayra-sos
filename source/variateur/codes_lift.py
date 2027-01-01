@@ -461,3 +461,32 @@ add("STEP", "iAStar-S3", "iAStar-S3 Teknik Dökümanı (TR)", "https://www.mrlif
 14|Vitesse inverse pendant la marche|ENC|ترتيب أطوار المحرك لا يوافق الإنكودر.
 15|Vitesse détectée sans ordre de marche|MBR|الفرامل مرتخية والمصعد ينزلق، أو اهتزاز في الإنكودر.
 """)
+
+# The guide prints "OC n" / "OU n" with n = 1 acceleration, 2 deceleration, 3 constant speed.
+add("Fuji Electric", "FRENIC-Lift (guide 2006)", "FRENIC-Lift Hızlı Devreye Alma Kılavuzu 04/09/06 (TR)", "https://www.mrlift.com.tr/frenic_lift_starting_guide_tr.pdf", "mr_frenic_lift_starting_guide_tr", """
+OC1|Surintensité en accélération|OC|قد يكون السبب أن الفرامل لم تفتح، أو انقطاع سلسلة الأمان أو قفل باب أثناء الحركة.
+OC2|Surintensité en décélération|OC|قد يكون السبب أن الفرامل لم تفتح، أو انقطاع سلسلة الأمان أو قفل باب أثناء الحركة.
+OC3|Surintensité à vitesse constante|OC|قد يكون السبب أن الفرامل لم تفتح، أو انقطاع سلسلة الأمان أو قفل باب أثناء الحركة.
+OU1|Surtension en accélération|OV|تحقق أيضاً من ثقل الموازنة.
+OU2|Surtension en décélération|OV|تحقق أيضاً من ثقل الموازنة.
+OU3|Surtension à vitesse constante|OV|تحقق أيضاً من ثقل الموازنة.
+LU|Sous-tension|UV
+Lin|Perte de phase d'entrée|IPH
+OH1|Surchauffe radiateur|OH
+OH2|Alarme externe (THR)|EXT
+OH3|Surchauffe interne|OH
+OH4|Surchauffe moteur (PTC)|MOT|الإعداد H26.
+PG|Défaut codeur|ENC|قد تكون الفرامل مغلقة أو المحرك محجوزاً.
+ErE|Écart de vitesse|DEV|الإعدادات L90 وL91 وL92 ودقة الإنكودر L02.
+OL1|Surcharge moteur 1|OLM|الإعدادات F10 إلى F12.
+OLU|Surcharge variateur|OLI|الإعدادان F09 وF26.
+Er1|Mémoire|MEM
+Er2|Communication console|KEY
+Er3|CPU|INT
+Er4|Communication carte option|OPT
+Er5|Carte option|OPT
+Er6|Erreur d'opération|MBR|راجع سرعات L11 إلى L18، وإشارة الفرامل BRKE والزمن L84.
+Er7|Auto-réglage|TUN
+Er8|Communication RS485|COM
+OS|Survitesse|OS|السرعة تجاوزت 1.2 مرة F03. راجع P01 وL02.
+""", probe={**{f"OC{n}": "OC n" for n in (1, 2, 3)}, **{f"OU{n}": "OU n" for n in (1, 2, 3)}})

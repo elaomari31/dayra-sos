@@ -1,0 +1,7 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+  <path android:fillColor="#1F3A3D" android:pathData="M26,18h56a8,8 0 0 1 8,8v56a8,8 0 0 1 -8,8h-56a8,8 0 0 1 -8,-8v-56a8,8 0 0 1 8,-8z"/>
+  <path android:fillColor="#0C1614" android:pathData="M31,33h46a4,4 0 0 1 4,4v34a4,4 0 0 1 -4,4h-46a4,4 0 0 1 -4,-4v-34a4,4 0 0 1 4,-4z"/>
+  <!-- seven-segment "E" and a warning mark -->
+  <path android:fillColor="#FFB22E" android:pathData="M37,41h16v5h-16zM37,51.5h13v5h-13zM37,62h16v5h-16zM35,42h5v24h-5z"/>
+  <path android:fillColor="#FFB22E" android:pathData="M62,41h7v16h-7zM62,61h7v6h-7z"/>
+</vector>

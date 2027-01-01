@@ -107,5 +107,5 @@ function route() {
   if (p[0] === 'm') brand(p[1] === 'a' ? 'a' : 'v', p[2]); else if (s) serie(s); else if (r) fault(...r); else home(p[0] === 'a' ? 'a' : 'v');
   view.focus({ preventScroll: true }); scrollTo(0, back && !r ? seen[h] : 0);
 }
-fetch('faults.json').then(r => r.json()).then(d => { D = d; addEventListener('hashchange', route); route(); })
+(window.FAULTS ? Promise.resolve(window.FAULTS) : fetch('faults.json').then(r => r.json())).then(d => { D = d; addEventListener('hashchange', route); route(); })
   .catch(() => view.replaceChildren(el('p', { class: 'note stop' }, "Les données n'ont pas pu être chargées. Fermez l'application et rouvrez-la.")));

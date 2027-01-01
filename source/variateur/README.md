@@ -23,6 +23,7 @@ Konel Revo-LC and Delta VFD-EL were read by eye from page images, so `--check` s
 ## App
 
 - `app/`: the pages. `search.js` reports an exact code and a look-alike separately, and never guesses.
+- `page.py OUT.html`: the whole app as one page, for a browser.
 - `android/`: a small WebView shell. `ANDROID_HOME=... android/build.sh` writes `CodeDefaut.apk`, signed with a local trial key that is not in git.
 
 ## Tests

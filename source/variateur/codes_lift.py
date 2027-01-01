@@ -4,38 +4,38 @@ def add(brand, series, title, url, src, text, **k):
     S.append(dict(brand=brand, series=series, doc=title, url=url, src=src, text=text, lift=True, **k))
 
 add("Yaskawa", "L1000V", "L1000V Quick Start Guide TOWP C710606 50B (TR)", "https://www.yaskawa.de/_downloads/download_d5260", "f11", """
-bb|Blocage de sortie (Base Block)|INFO|مدخل رقمي أوقف خرج المغيّر. تحقق من وظائف المداخل ومن تتابع خزانة التحكم.
-CF|Défaut de contrôle|LIM|بلغ حد العزم مدة طويلة أثناء التباطؤ. راجع الحمل وL7-01 إلى L7-04 وبيانات المحرك.
+bb|Blocage de sortie (Base Block)|INFO|Une entrée logique a coupé la sortie du variateur. Vérifier les fonctions des entrées et la séquence de l'armoire.
+CF|Défaut de contrôle|LIM|Limite de couple atteinte trop longtemps pendant la décélération. Revoir la charge, L7-01 à L7-04 et les données du moteur.
 CPF02|Défaut circuit de commande (CPF02 à CPF24)|INT
-CrST|Réarmement impossible|CMD|أُعطي أمر التصفير وأمر الصعود أو النزول ما زال فعالاً. أزل الأمر ثم صفّر.
-dEv|Écart de vitesse|DEV|الإعدادان F1-10 وF1-11.
-EF|Erreur commande montée/descente|CMD|أمرا الصعود والنزول جاءا معاً أكثر من 500 ms.
+CrST|Réarmement impossible|CMD|Réarmement demandé alors que l'ordre de montée ou de descente est encore présent. Retirer l'ordre, puis réarmer.
+dEv|Écart de vitesse|DEV|Réglages F1-10 et F1-11.
+EF|Erreur commande montée/descente|CMD|Ordres de montée et de descente présents ensemble pendant plus de 500 ms.
 EF03|Défaut externe (EF03 à EF07, entrées S3 à S7)|EXT
-FrL|Référence de vitesse absente|CMD|أمر الصعود أو النزول جاء قبل اختيار السرعة.
-GF|Défaut de terre|GF|التسرب تجاوز 50% من التيار الاسمي.
-Hbb|Safe Disable ouvert|STO|المدخل H1-HC مفتوح. تحقق من سلسلة الأمان.
+FrL|Référence de vitesse absente|CMD|L'ordre de montée ou de descente est arrivé avant la sélection de vitesse.
+GF|Défaut de terre|GF|Le courant de fuite a dépassé 50 % du courant nominal.
+Hbb|Safe Disable ouvert|STO|L'entrée H1-HC est ouverte. Vérifier la chaîne de sécurité.
 HbbF|Safe Disable : un seul canal|STO
 LF|Perte de phase de sortie|OPH
-oC|Surintensité|OC|قد يحدث أيضاً إذا فتح كونتاكتور المحرك أثناء العمل.
+oC|Surintensité|OC|Peut aussi apparaître si le contacteur moteur s'ouvre en marche.
 oH|Surchauffe radiateur (alarme)|OH
 oH1|Surchauffe radiateur|OH
 oL1|Surcharge moteur|OLM
 oL2|Surcharge variateur|OLI
 ov|Surtension DC|OV
-oS|Survitesse|OS|الإعدادات F1-08 وF1-09 وC5.
+oS|Survitesse|OS|Réglages F1-08, F1-09 et C5.
 PF|Perte de phase d'entrée|IPH
-PGo|Codeur déconnecté|ENC|تأكد أيضاً أن الفرامل تفتح قبل التسارع (F1-14).
+PGo|Codeur déconnecté|ENC|Vérifier aussi que le frein s'ouvre avant l'accélération (F1-14).
 rr|Transistor de freinage|BRK
-SE1|Retour contacteur moteur|CON|لم تصل إشارة الكونتاكتور في الزمن S1-10.
-SE2|Courant de démarrage insuffisant|CON|التيار عند الانطلاق أقل من 25% من تيار اللاحمل.
-SE3|Courant de sortie insuffisant|CON|التيار أثناء الحركة أقل من 25% من تيار اللاحمل.
+SE1|Retour contacteur moteur|CON|Le signal du contacteur n'est pas arrivé dans le temps S1-10.
+SE2|Courant de démarrage insuffisant|CON|Courant au démarrage inférieur à 25 % du courant à vide.
+SE3|Courant de sortie insuffisant|CON|Courant en marche inférieur à 25 % du courant à vide.
 SE4|Retour frein|MBR
-Uv1|Sous-tension DC|UV|الحد مضبوط في L2-05.
+Uv1|Sous-tension DC|UV|Le seuil se règle dans L2-05.
 Uv2|Sous-tension alimentation de commande|PSU
 Uv3|Circuit de précharge|CHG
-oPE01|Capacité variateur incorrecte|PAR|صحّح o2-04.
+oPE01|Capacité variateur incorrecte|PAR|Corriger o2-04.
 oPE02|Paramètre hors plage|PAR
-oPE03|Entrées multifonctions incompatibles|PAR|راجع H1-03 إلى H1-08.
+oPE03|Entrées multifonctions incompatibles|PAR|Revoir H1-03 à H1-08.
 oPE08|Fonction incompatible avec le mode de contrôle|PAR
 oPE10|Courbe V/f incorrecte|PAR
 Er-01|Auto-réglage : données moteur|TUN
@@ -44,9 +44,9 @@ Er-03|Auto-réglage interrompu (STOP)|TUN
 Er-04|Auto-réglage : résistance|TUN
 Er-05|Auto-réglage : courant à vide|TUN
 Er-08|Auto-réglage : glissement|TUN
-Er-09|Auto-réglage : accélération|TUN|زد C1-01 وتحقق من L7-01 وL7-02.
+Er-09|Auto-réglage : accélération|TUN|Augmenter C1-01 et vérifier L7-01 et L7-02.
 Er-11|Auto-réglage : vitesse moteur|TUN
-Er-12|Auto-réglage : détection courant|TUN|تأكد من إغلاق كونتاكتور المحرك أثناء العملية.
+Er-12|Auto-réglage : détection courant|TUN|Vérifier que le contacteur moteur est fermé pendant l'opération.
 End1|Alerte réglage V/f|TUN
 End2|Alerte saturation noyau|TUN
 End3|Alerte courant nominal|TUN
@@ -56,54 +56,54 @@ End6|Alerte inductance de fuite|TUN
 End7|Alerte courant à vide|TUN
 """)
 add("Yaskawa", "L1000A", "L1000A Technical Manual Addendum TOEPC710616134G", "https://www.yaskawa.eu.com/_downloads/download_d18929", "f10", """
-dEv|Écart de vitesse|DEV|الإعدادان F1-10 وF1-11. تأكد من فتح الفرامل.
-dv3|Détection d'inversion|ENC|راجع E5-11 وF1-05 وترتيب أطوار المحرك.
+dEv|Écart de vitesse|DEV|Réglages F1-10 et F1-11. Vérifier l'ouverture du frein.
+dv3|Détection d'inversion|ENC|Revoir E5-11, F1-05 et l'ordre des phases du moteur.
 TCF|TDCC : durée de vie câbles atteinte|ROPE
 TCE|TDCC : erreur EEPROM|MEM
-TCA|TDCC : alarme câbles|ROPE|يجب تبديل الحبال قريباً.
+TCA|TDCC : alarme câbles|ROPE|Les câbles sont à remplacer prochainement.
 TCS|TDCC : à configurer|PAR
 """, partial=True)
 add("KEB", "COMBIVERT F5 Elevator", "F5 Elevator Reference Manual v3.34", "https://www.kebamerica.com/wp-content/uploads/2023/08/00F5LUB-K334-Combivert-F5-Reference-v3.34.pdf", "kebf5", """
-EOP|Error Over Voltage (1)|OV|الحد 840VDC لمغيّر 460V و400VDC لمغيّر 230V. افحص مقاومة الفرملة وترانزستورها.
-EUP|Error Under Voltage (2)|UV|الحد 240VDC لمغيّر 460V و216VDC لمغيّر 230V.
-EOC|Error Over Current (4)|OC|إذا ظهر عند كل انطلاق: تسرب أرضي أو كونتاكتور محرك تالف أو ترانزستور فيه قصر.
+EOP|Error Over Voltage (1)|OV|Seuil : 840 VDC pour un variateur 460 V, 400 VDC pour un 230 V. Contrôler la résistance et le transistor de freinage.
+EUP|Error Under Voltage (2)|UV|Seuil : 240 VDC pour un variateur 460 V, 216 VDC pour un 230 V.
+EOC|Error Over Current (4)|OC|S'il apparaît à chaque démarrage : défaut de terre, contacteur moteur usé ou transistor en court-circuit.
 EOHI|Surchauffe interne (6)|OH
 EnOHI|Surchauffe interne terminée (7)|INFO
 EOH|Surchauffe module de puissance (8)|OH
-EOL|Surcharge (16)|OLI|تأكد من فتح الفرامل ومن بيانات المحرك والإنكودر.
+EOL|Surcharge (16)|OLI|Vérifier l'ouverture du frein et les données du moteur et du codeur.
 EnOH|Surchauffe module terminée (36)|INFO
-EdOH|Error Motor Overheat (9)|MOT|المجس على T1 وT2.
+EdOH|Error Motor Overheat (9)|MOT|Sonde raccordée sur T1 et T2.
 nEdOH|Moteur refroidi, réarmement possible (11)|INFO
-EPU|Error Power Unit (12)|INT|يحتاج فحصاً وإصلاحاً من الصانع.
-no_PU|Power Unit Not Ready (13)|INT|تحقق من الكابل الشريطي بين بطاقة التحكم والقدرة.
+EPU|Error Power Unit (12)|INT|Contrôle et réparation par le fabricant.
+no_PU|Power Unit Not Ready (13)|INT|Vérifier la nappe entre la carte de commande et la puissance.
 ELSF|Error Charge Relay (15)|CHG
-nEOL|Surcharge terminée (17)|INFO|يمكن التصفير الآن.
-EBus|Error HSP5 Serial Com. (18)|KEY|تحقق من تركيب لوحة العرض وموصل X6C.
-EOL2|Surcharge basse vitesse (19)|OLI|راجع بيانات المحرك والإنكودر LE02 وLE03 وLE06.
+nEOL|Surcharge terminée (17)|INFO|Le réarmement est maintenant possible.
+EBus|Error HSP5 Serial Com. (18)|KEY|Vérifier la console et le connecteur X6C.
+EOL2|Surcharge basse vitesse (19)|OLI|Revoir les données du moteur et du codeur LE02, LE03 et LE06.
 nEOL2|Surcharge basse vitesse terminée (20)|INFO
-EOH2|Protection électronique moteur (30)|OLM|راجع LM08 وLM09 وLM11.
+EOH2|Protection électronique moteur (30)|OLM|Revoir LM08, LM09 et LM11.
 EEF|Défaut externe (31)|EXT
 EEnC1|Error Encoder 1 (32)|ENC
-EENCC|Error Encoder Interface (35)|ENC|راجع LE12 لمعرفة التفاصيل.
+EENCC|Error Encoder Interface (35)|ENC|Voir LE12 pour le détail.
 EPuci|Unité de puissance invalide (49)|INT
-EPuch|Unité de puissance changée (50)|INFO|تزول تلقائياً.
-EHyb|Carte codeur invalide (52)|ENC|تحقق من بطاقة الإنكودر ودبابيسها.
-Ebr|Courant moteur faible (56)|CON|افحص كونتاكتور المحرك وأسلاك المحرك وملفاته.
-EInI|Initialisation MFC (57)|INT|بدّل بطاقة التحكم.
-EOS|Survitesse (58)|OS|الحد 110%. راجع LN01 إلى LN03.
-EHybC|Carte codeur changée (59)|INFO|إن لم تختف فأعد إدخال LE01.
-ECdd|Calcul données moteur (60)|TUN|راجع LM01 إلى LM07 وإغلاق كونتاكتور المحرك.
-bbL|Base Block (76)|INFO|نُزع أمر التمكين I7 والتيار ما زال خارجاً.
+EPuch|Unité de puissance changée (50)|INFO|Disparaît automatiquement.
+EHyb|Carte codeur invalide (52)|ENC|Vérifier la carte codeur et ses broches.
+Ebr|Courant moteur faible (56)|CON|Contrôler le contacteur moteur, les fils et les enroulements du moteur.
+EInI|Initialisation MFC (57)|INT|Remplacer la carte de commande.
+EOS|Survitesse (58)|OS|Seuil 110 %. Revoir LN01 à LN03.
+EHybC|Carte codeur changée (59)|INFO|Si elle ne disparaît pas, ressaisir LE01.
+ECdd|Calcul données moteur (60)|TUN|Revoir LM01 à LM07 et la fermeture du contacteur moteur.
+bbL|Base Block (76)|INFO|La validation I7 a été retirée alors que le courant sortait encore.
 150|Main Contact Failure|CON
 151|Brake Switch Failure|MBR
-152|Speed Following Error|DEV|راجع LX14 وحد العزم.
+152|Speed Following Error|DEV|Revoir LX14 et la limite de couple.
 153|Speed Selection Error|CMD
-154|ETS Input Failure|CMD|مدخل التباطؤ الطرفي الاضطراري غائب.
-157|Analog Signal Failure|CMD|أمر السرعة التماثلي غائب عند الانطلاق.
-158|Unintended Movement|MBR|حركة غير مقصودة بعد التوقف: أوقف المصعد حتى تفحص الفرامل.
-160|ESD Input Failure|CMD|مدخل التباطؤ الاضطراري غائب.
-161|Direction Selection Failure|CMD|الصعود I5 والنزول I6 جاءا معاً.
-162|Drive Enable Switched Off|CMD|نُزع I7 أثناء الحركة. تحقق من سلسلة الأمان وأقفال الأبواب.
+154|ETS Input Failure|CMD|L'entrée de ralentissement d'extrémité d'urgence est absente.
+157|Analog Signal Failure|CMD|Consigne de vitesse analogique absente au démarrage.
+158|Unintended Movement|MBR|Mouvement incontrôlé après l'arrêt : arrêter l'ascenseur jusqu'au contrôle du frein.
+160|ESD Input Failure|CMD|L'entrée de ralentissement d'urgence est absente.
+161|Direction Selection Failure|CMD|Montée I5 et descente I6 présentes ensemble.
+162|Drive Enable Switched Off|CMD|I7 a été retirée en marche. Vérifier la chaîne de sécurité et les serrures de porte.
 166|Serial Command Speed Error|CMD
 168|Rotor Learn Deviation|ENC
 169|Rotor Learn COM|ENC
@@ -112,13 +112,13 @@ add("Gefran / WEG", "ADL300", "ADL300 Fast installation and commissioning 1S9FNE
 1 OV|Overvoltage|OV
 2 UV|Undervoltage|UV
 3 GNDF|Ground fault|GF
-4 OC|Overcurrent|OC|راجع القائمة 17 (منظم التيار).
-5 DES|Desaturation IGBT|SC|افحص أيضاً عزل مقاومة الفرملة.
-6 MUV|MultiUndervolt|UV|تكرر انخفاض الجهد أكثر من العدد المسموح.
-7 MOC|MultiOvercurr|OC|تكرر زيادة التيار خلال 30 ثانية.
+4 OC|Overcurrent|OC|Voir le menu 17 (régulateur de courant).
+5 DES|Desaturation IGBT|SC|Contrôler aussi l'isolement de la résistance de freinage.
+6 MUV|MultiUndervolt|UV|Trop de sous-tensions répétées par rapport au nombre permis.
+7 MOC|MultiOvercurr|OC|Surintensités répétées en moins de 30 secondes.
 8 MDES|MultiDesat|SC
 9 HOT|Heatsink OT|OH
-10 HSOT|HeatsinkS OTUT|OH|حرارة IGBT مرتفعة أو منخفضة جداً.
+10 HSOT|HeatsinkS OTUT|OH|Température IGBT trop élevée ou trop basse.
 11 IOT|Intake air OT|OH
 12 MOT|Motor OT|MOT
 13 DOL|Drive overload|OLI
@@ -129,17 +129,17 @@ add("Gefran / WEG", "ADL300", "ADL300 Fast installation and commissioning 1S9FNE
 18 OPT1|Opt 1 IO fault|OPT
 19 OPT2|Opt 2 IO fault|OPT
 20 OPTE|Opt Enc fault|OPT
-21 EF|External fault|EXT|المدخل المبرمج لا يصله 24V.
+21 EF|External fault|EXT|L'entrée programmée ne reçoit pas le 24 V.
 22 SFL|Speed fbk loss|ENC
 23 OS|Overspeed|OS
-24 SRL|Speed ref loss|DEV|الفرق أكثر من 100 rpm.
-26 PRR|Power down|UV|أُعطي أمر التمكين وجهة القدرة بدون تغذية.
+24 SRL|Speed ref loss|DEV|Écart supérieur à 100 rpm.
+26 PRR|Power down|UV|Validation donnée alors que la puissance n'est pas alimentée.
 27 PHLO|Phaseloss out|OPH
 28 OVSF|OV safety|STO
 29 SF|Safety failure|STO
 30 MOTL|Mot phase loss|OPH
 31 ROPC|Rope change|ROPE
-33 PLC1|Plc1 à Plc8 fault (33 à 40)|PAR|المعنى يتعلق بتطبيق المصعد؛ راجع دليل Lift Alarms.
+33 PLC1|Plc1 à Plc8 fault (33 à 40)|PAR|La signification dépend de l'application ascenseur ; voir le manuel Lift Alarms.
 41 WDT|Watchdog|INT
 42 TRAP|Trap error|INT
 43 SYS|System error|INT
@@ -186,7 +186,7 @@ dEu|Écart de vitesse|DEV
 STo|Désynchronisation|STL
 LL|Sous-charge|UL
 ENC1O|Codeur déconnecté|ENC
-ENC1D|Codeur sens inverse|ENC|اعكس إشارتي A وB أو غيّر اتجاه الإنكودر في الإعدادات.
+ENC1D|Codeur sens inverse|ENC|Inverser les signaux A et B ou changer le sens du codeur dans les réglages.
 ENC1Z|Impulsion Z absente|ENC
 ENC1U|Signal U du codeur absent|ENC
 OT|Surchauffe moteur|MOT
@@ -194,7 +194,7 @@ BAE|Retour frein|MBR
 CONE|Retour contacteur|CON
 """)
 add("Fuji Electric", "FRENIC-Lift LM3", "FRENIC-Lift (LM3) common specifications", "https://www.fujielectric.com/products/drives_inverters/ac_drives_lv/product_series/frenic-liftlm3_common.html", "fujilm3", """
-0C1|Surintensité en accélération|OC|قد يظهر أيضاً عند قصر أو تسرب أرضي في الخرج.
+0C1|Surintensité en accélération|OC|Peut aussi apparaître avec un court-circuit ou un défaut de terre en sortie.
 0C2|Surintensité en décélération|OC
 0C3|Surintensité à vitesse constante|OC
 0U1|Surtension en accélération|OV
@@ -212,16 +212,16 @@ Er1|Mémoire|MEM
 Er3|CPU|INT
 Er4|Communication bornier|OPT
 Er5|Combinaison F42 / L01|PAR
-Er6|Erreur d'opération|MBR|إشارة الفرامل BRKE لا توافق BRKS، أو سرعتان متطابقتان في L11 إلى L18.
+Er6|Erreur d'opération|MBR|Le signal de frein BRKE ne correspond pas à BRKS, ou deux vitesses identiques dans L11 à L18.
 Er7|Auto-réglage|TUN
 Er8|Communication RS485|COM
 ErF|Sauvegarde en sous-tension|MEM
 ErH|Matériel interne|INT
 ECF|Circuit STO (EN1, EN2)|STO
-P9|Rupture câble codeur (PG)|ENC|يظهر على الشاشة قريباً من Pg.
+P9|Rupture câble codeur (PG)|ENC|S'affiche presque comme Pg sur l'écran.
 ErE|Écart de vitesse|DEV
 PbF|Circuit de charge|CHG
-OT|Surcouple|LIM|الإعدادان E34 وE35.
+OT|Surcouple|LIM|Réglages E34 et E35.
 dbA|Transistor de freinage|BRK
 """)
 add("Invertek", "Optidrive Elevator Core", "Elevator Core Reference Guide – Fault Code Messages", "https://support.invertekdrives.com/elevator-core/en/fault-code-messages.html", "f5", """
@@ -234,8 +234,8 @@ AtF-03|Auto-réglage : voie Z absente (42)|TUN
 AtF-05|Auto-réglage non convergent (44)|TUN
 AtF-06|Offset codeur non mesuré (45)|ENC
 Atf-nA|Méthode d'auto-réglage incorrecte (109)|TUN
-bF-Err|Surveillance ouverture frein (46)|MBR|الزمن مضبوط في P5-05.
-bF-Loc|Frein : blocage (47)|MBR|تجاوز عدد محاولات P5-06. التصفير لتقني مؤهل فقط.
+bF-Err|Surveillance ouverture frein (46)|MBR|Le temps se règle dans P5-05.
+bF-Loc|Frein : blocage (47)|MBR|Nombre d'essais P5-06 dépassé. Réarmement par un technicien qualifié seulement.
 bUS-01|Liaison module option (60)|OPT
 bUS-02|Module option (61)|OPT
 bUS-03|Communication interne (62 à 68)|INT
@@ -253,11 +253,11 @@ Ed-6|EnDat : surintensité alimentation (30.82)|ENC
 Ed-7|EnDat : pile à remplacer (30.83)|ENC
 Ed-dAt|EnDat : perte de données (30.70)|ENC
 Ed-LoS|EnDat : communication (30.72)|ENC
-Ed-Pd|Câble codeur trop long (30.71)|ENC|الحد 100 متر.
-Enc-CF8|Type de codeur non choisi (111)|PAR|راجع P6-04 وP6-05.
+Ed-Pd|Câble codeur trop long (30.71)|ENC|Maximum 100 mètres.
+Enc-CF8|Type de codeur non choisi (111)|PAR|Revoir P6-04 et P6-05.
 Enc-CL|Module codeur absent (32)|OPT
 Enc-Er|Retour codeur (30)|ENC
-Enc-PP|Nombre d'impulsions à 0 (99)|PAR|أدخل عدد النبضات في P6-03.
+Enc-PP|Nombre d'impulsions à 0 (99)|PAR|Entrer le nombre d'impulsions dans P6-03.
 E-trip|Défaut externe (11)|EXT
 FaN-F|Ventilateur (22)|FAN
 Flt-dc|Ondulation DC excessive (13)|IPH
@@ -269,7 +269,7 @@ It-trp|Surcharge (04)|OLI
 L1-LoS|Phase L1 absente (92)|IPH
 L2-LoS|Phase L2 absente (93)|IPH
 L3-LoS|Phase L3 absente (94)|IPH
-Odr-Er|Ordre de marche incorrect (55)|CMD|يجب أن يصل STO والاتجاه قبل أمر السرعة.
+Odr-Er|Ordre de marche incorrect (55)|CMD|STO et le sens de marche doivent arriver avant la consigne de vitesse.
 O-heat|Température ambiante élevée (23)|OH
 O-I|Surintensité (03)|OC
 OI-2|Courant de terre (84)|GF
@@ -284,7 +284,7 @@ O-t|Surchauffe radiateur (08)|OH
 Ot-br|Surchauffe résistance freinage (58)|BRK
 Out-F|Défaut de sortie (26)|OPH
 Out-PH|Perte de phase de sortie (49)|OPH
-O-Volt|Surtension DC (06)|OV|تحقق أيضاً من توازن الكابينة مع الثقل المعاكس.
+O-Volt|Surtension DC (06)|OV|Vérifier aussi l'équilibrage cabine / contrepoids.
 P-ASY|Déséquilibre des phases (95)|IPH
 P-def|Paramètres usine chargés (10)|PAR
 P-LOss|Perte de phase entrée (14)|IPH
@@ -297,13 +297,13 @@ Sc-F04|Carte E/S (53)|OPT
 SC-th|Court-circuit thermistance moteur (27)|MOT
 Shos|Survitesse moteur (30.01)|OS
 Sp-Err|Erreur de vitesse (31)|DEV
-Sto-F|Circuit STO (29)|STO|الجهد على STO1 وSTO2 يجب أن يكون أكبر من 18V والفرق بينهما أقل من 100 ms.
+Sto-F|Circuit STO (29)|STO|La tension sur STO1 et STO2 doit dépasser 18 V, avec moins de 100 ms d'écart entre les deux.
 Sto-L|STO ouvert en marche (101)|STO
-Sto-S|État STO (39)|STO|راجع P11-24.
+Sto-S|État STO (39)|STO|Revoir P11-24.
 th-FLt|Thermistance radiateur (16)|INT
-UPS-L|Surcharge UPS (110)|OLI|في وضع الإنقاذ؛ راجع P7-04.
+UPS-L|Surcharge UPS (110)|OLI|En mode secours ; voir P7-04.
 U-t|Sous-température (09)|UT
-U-Volt|Sous-tension DC (07)|UV|عادي إذا ظهر عند قطع الكهرباء فقط.
+U-Volt|Sous-tension DC (07)|UV|Normal s'il n'apparaît qu'à la coupure du courant.
 """)
 add("ABB", "ACL30 (Elevator)", "ACL30 elevator drive User's Manual (B)", "https://library.e.abb.com/public/7c5247ce991b433ab5352a5af8bd70c4/EN_ACL30_elevatordrive_UM_B_A3.pdf", "acl30", """
 0001|Overcurrent|OC
@@ -319,7 +319,7 @@ add("ABB", "ACL30 (Elevator)", "ACL30 elevator drive User's Manual (B)", "https:
 0011|BC overheat|BRK
 0012|BR overheat|BRK
 0013|Curr meas gain|INT
-0014|Cable cross con|GF|أسلاك الدخل وكابل المحرك معكوسان، أو تسرب أرضي.
+0014|Cable cross con|GF|Câbles d'entrée et de moteur inversés, ou défaut de terre.
 0015|Supply phase|IPH
 0016|Motor phase|OPH
 0017|ID-run fault|TUN
@@ -350,55 +350,55 @@ add("ABB", "ACL30 (Elevator)", "ACL30 elevator drive User's Manual (B)", "https:
 0067|FPGA error 1|INT
 0068|FPGA error 2|INT
 0069|ADC error|INT
-0210|JMU missing|MEM|تأكد من تركيب وحدة الذاكرة JMU.
+0210|JMU missing|MEM|Vérifier que le module mémoire JMU est en place.
 0309|Appl loading|INT
 0310|Userset load|PAR
-2405|Brake slip (alarme)|MBR|الفرامل تنزلق: أوقف المصعد وافحص الفرامل.
+2405|Brake slip (alarme)|MBR|Le frein glisse : arrêter l'ascenseur et contrôler le frein.
 2406|LVL time over (alarme)|CMD
 """)
 
 # The display shows Turkish text and no number. The printed manual hyphenates "Topraklama Ko-ruma".
 add("Hedefsan", "HD Driver", "HD Driver User Manual (TR/EN)", "https://hedefsan.net/assets/dokumanlar/HD-Driver-User-Manual-EN.pdf", "HD-Driver-User-Manual-EN.pdf", """
-Aşırı Akım|Surintensité (OverCurrent)|OC|قد يكون السبب أيضاً نقص طور في الخرج أو إنكودر تالف.
+Aşırı Akım|Surintensité (OverCurrent)|OC|Peut aussi venir d'une phase manquante en sortie ou d'un codeur défectueux.
 Akım Sensörü|Capteur de courant (Current Sensor)|INT
 Yüksek Isı|Surchauffe variateur (High Temperature)|OH
 Frenleme Ünitesi|Unité de freinage (BrakeUnit)|BRK
-Yüksek Tork|Couple trop élevé (HighTorque)|OLM|محرك محجوز أو جهد دخل ضعيف أو إنكودر أو طور خرج مرتخٍ.
-Hız Sapması|Écart de vitesse (SpeedDeflection)|DEV|زمن التسارع قصير أو الحمل ثقيل أو تيار اللاحمل منخفض في الإعدادات.
+Yüksek Tork|Couple trop élevé (HighTorque)|OLM|Moteur bloqué, tension d'entrée faible, codeur, ou phase de sortie desserrée.
+Hız Sapması|Écart de vitesse (SpeedDeflection)|DEV|Accélération trop courte, charge trop lourde ou courant à vide réglé trop bas.
 Yüksek DC Bara|Surtension bus DC (High DC Bara)|OV
 Düşük DC Bara|Sous-tension bus DC (Low DC Bara)|UV
-Motor Yok|Moteur absent (No Motor)|OPH|أو أن قدرة المحرك أقل من 1/20 من قدرة المغيّر.
-D.Hız Yüksek Akım|Surintensité à basse vitesse|OC|راجع جهد الشبكة وبيانات المحرك وزمن التباطؤ.
+Motor Yok|Moteur absent (No Motor)|OPH|Ou puissance du moteur inférieure à 1/20 de celle du variateur.
+D.Hız Yüksek Akım|Surintensité à basse vitesse|OC|Revoir la tension réseau, les données du moteur et le temps de décélération.
 Enkoder Hatası|Défaut codeur (Encoder Error)|ENC
-Dururken A.Akım|Courant présent à l'arrêt (Stationary Over-Current)|CMD|مع محرك متزامن: خفّض زمن إنزال التيار عند التوقف.
-Çalışır.Ters Yön|Rotation inverse pendant la marche|ENC|ترتيب أطوار الإنكودر لا يوافق المحرك، أو حد التيار منخفض.
-Dururken Hız Ters|Vitesse détectée à l'arrêt|MBR|الفرامل مرتخية والكابينة تنزلق: أوقف المصعد وافحص الفرامل.
-Yanlış.Mot.Fazı|Ordre des phases moteur incorrect (Wrong Motor Phase)|PAR|صحّح توصيل كابل المحرك أو الإعدادات.
-Aynı Yön. Aşırı Hız|Survitesse, même sens|OS|أعد التعرف الآلي (auto-apprentissage) إن كان المحرك متزامناً.
-T.Yönde A.Hız|Survitesse, sens inverse|OS|أعد التعرف الآلي (auto-apprentissage) إن كان المحرك متزامناً.
+Dururken A.Akım|Courant présent à l'arrêt (Stationary Over-Current)|CMD|Avec un moteur synchrone : réduire le temps de descente du courant à l'arrêt.
+Çalışır.Ters Yön|Rotation inverse pendant la marche|ENC|L'ordre des phases du codeur ne correspond pas au moteur, ou limite de courant trop basse.
+Dururken Hız Ters|Vitesse détectée à l'arrêt|MBR|Frein desserré, la cabine glisse : arrêter l'ascenseur et contrôler le frein.
+Yanlış.Mot.Fazı|Ordre des phases moteur incorrect (Wrong Motor Phase)|PAR|Corriger le raccordement du câble moteur ou les réglages.
+Aynı Yön. Aşırı Hız|Survitesse, même sens|OS|Refaire l'auto-apprentissage si le moteur est synchrone.
+T.Yönde A.Hız|Survitesse, sens inverse|OS|Refaire l'auto-apprentissage si le moteur est synchrone.
 Motor Yönü Ters|Sens moteur inversé (Motor Direction Reverse)|ENC
-Enkoder Hab. Hata|Communication codeur|ENC|أعد التعرف الآلي للإنكودر بعد فحص الأسلاك.
+Enkoder Hab. Hata|Communication codeur|ENC|Refaire l'auto-apprentissage du codeur après contrôle du câblage.
 Motor Kısa Devre|Court-circuit moteur (Motor Short Circuit)|SC
 RST Yüks.Voltaj|Tension réseau trop élevée (RST High Voltage)|OV
 Enkoder Yok|Codeur absent (No Encoder)|ENC
-Hatali Enkoder|Codeur : angle non appris (Faulty Encoder)|TUN|قم بالتعرف الآلي للإنكودر.
+Hatali Enkoder|Codeur : angle non appris (Faulty Encoder)|TUN|Faire l'auto-apprentissage du codeur.
 Motor Asırı Akım|Surcharge / surintensité moteur (Motor Over Current)|OLM
 SinCos Enk.Hata|Codeur SinCos|ENC
 Giriş Faz Kaybı|Perte de phase d'entrée (Input Phase Missing)|IPH
 Aşırı Hız Koruma|Protection survitesse (OverSpeed Protection)|OS
-Yüksek H.A.Akım|Surintensité à haute vitesse|OC|راجع جهد الشبكة وبيانات المحرك والإنكودر.
+Yüksek H.A.Akım|Surintensité à haute vitesse|OC|Revoir la tension réseau, les données du moteur et le codeur.
 Topraklama Koruma|Défaut de terre (Ground Protection)|GF
 Dengesiz Çıkış|Sortie déséquilibrée (Unbalance Out)|OPH
 Akım Sensörü Arız|Capteur de courant défectueux (Current Sensor Broken)|INT
 FrenDirencKDevre|Court-circuit résistance de freinage|BRK
-Anlık Aşırı Akım|Surintensité instantanée à l'arrêt (Sudden Over Current)|INT|تيار عالٍ في الخرج والمغيّر متوقف: الدليل يطلب فحصاً من مختص.
-Giriş Faz Hatası|Chute de tension d'entrée en marche (Input Phase Error)|CHG|التغذية ضعيفة أو ريليه الشحن تالف.
+Anlık Aşırı Akım|Surintensité instantanée à l'arrêt (Sudden Over Current)|INT|Courant élevé en sortie variateur arrêté : le manuel demande le contrôle d'un spécialiste.
+Giriş Faz Hatası|Chute de tension d'entrée en marche (Input Phase Error)|CHG|Alimentation faible ou relais de précharge défectueux.
 """, probe={"Topraklama Koruma": "Topraklama Ko-"})
 
 add("LCM", "iLift (inverter)", "iLift Inverter Hata Kodları (TR)", "https://www.lcmlift.com/upload/dsy_Ilift.Inverter.Hata.Kodlari_1590731793.pdf", "lcm", """
-1|Communication (console / clavier)|KEY|كابل لوحة العرض قد يكون مفصولاً. أطفئ المغيّر ثم شغّله.
-2|Communication (console / clavier)|KEY|كابل لوحة العرض قد يكون مفصولاً. أطفئ المغيّر ثم شغّله.
-3|Communication (console / clavier)|KEY|كابل لوحة العرض قد يكون مفصولاً. أطفئ المغيّر ثم شغّله.
+1|Communication (console / clavier)|KEY|Le câble de la console est peut-être débranché. Éteindre puis rallumer le variateur.
+2|Communication (console / clavier)|KEY|Le câble de la console est peut-être débranché. Éteindre puis rallumer le variateur.
+3|Communication (console / clavier)|KEY|Le câble de la console est peut-être débranché. Éteindre puis rallumer le variateur.
 20|Surintensité module|OC
 21|Défaut ADC|INT
 22|Surchauffe|OH
@@ -413,18 +413,18 @@ add("LCM", "iLift (inverter)", "iLift Inverter Hata Kodları (TR)", "https://www
 31|Défaut codeur|ENC
 32|Courant présent après l'arrêt|CMD
 33|Vitesse inverse pendant la marche|ENC
-34|Vitesse non nulle à l'arrêt|MBR|تحقق من الفرامل أولاً.
-35|Ordre des phases moteur incorrect|PAR|صحّح توصيل كابل المحرك أو الإعدادات.
+34|Vitesse non nulle à l'arrêt|MBR|Vérifier d'abord le frein.
+35|Ordre des phases moteur incorrect|PAR|Corriger le raccordement du câble moteur ou les réglages.
 36|Survitesse, même sens|OS
 37|Survitesse, sens inverse|OS
 38|Ordre des phases du codeur UVW|ENC
 39|Communication codeur|ENC
-40|Surintensité abc (instantanée)|OC|قد يكون طور من المحرك متصلاً بالأرض.
+40|Surintensité abc (instantanée)|OC|Une phase du moteur est peut-être à la terre.
 41|Détection du frein|MBR
 42|Surtension d'entrée|OV
 43|Fil du codeur UVW coupé|ENC
 44|Attente (Standby)|INFO
-45|Codeur : auto-apprentissage non fait|TUN|قم بالتعرف الآلي للإنكودر.
+45|Codeur : auto-apprentissage non fait|TUN|Faire l'auto-apprentissage du codeur.
 46|Surintensité de sortie (efficace)|OLM
 47|Codeur SinCos|ENC
 48|Perte de phase d'entrée|IPH
@@ -439,13 +439,13 @@ add("LCM", "iLift (inverter)", "iLift Inverter Hata Kodları (TR)", "https://www
 57|Court-circuit résistance de freinage|BRK
 58|Courant instantané trop élevé à l'arrêt|INT
 61|Court-circuit IGBT|SC
-63|Chute de tension pendant la marche|CHG|التغذية ضعيفة أو ريليه الشحن تالف.
-64|Surintensité|OC|الدليل يحيل على خطوات الأعطال 40 إلى 46.
-65|Surintensité|OC|الدليل يحيل على خطوات الأعطال 40 إلى 46.
+63|Chute de tension pendant la marche|CHG|Alimentation faible ou relais de précharge défectueux.
+64|Surintensité|OC|Le manuel renvoie aux étapes des défauts 40 à 46.
+65|Surintensité|OC|Le manuel renvoie aux étapes des défauts 40 à 46.
 """)
 
 add("STEP", "iAStar-S3", "iAStar-S3 Teknik Dökümanı (TR)", "https://www.mrlift.com.tr/iAStar-S3.pdf", "mr_iAStar-S3", """
-1|Module de puissance|SC|قصر في الخرج أو تغذية الوحدة أو حرارة المحيط.
+1|Module de puissance|SC|Court-circuit en sortie, alimentation du module ou température ambiante.
 2|Défaut DSP|INT
 3|Surchauffe radiateur|OH
 4|Unité ou résistance de freinage|BRK
@@ -454,39 +454,39 @@ add("STEP", "iAStar-S3", "iAStar-S3 Teknik Dökümanı (TR)", "https://www.mrlif
 7|Écart de vitesse|DEV
 8|Surtension|OV
 9|Sous-tension|UV
-10|Perte de phase de sortie|OPH|يظهر أيضاً إذا كانت قدرة المحرك أقل من 1/20 من قدرة المغيّر.
-11|Surintensité / surcharge moteur|OLM|تيار المحرك تجاوز 150% لمدة دقيقة.
+10|Perte de phase de sortie|OPH|Apparaît aussi si la puissance du moteur est inférieure à 1/20 de celle du variateur.
+11|Surintensité / surcharge moteur|OLM|Le courant du moteur a dépassé 150 % pendant une minute.
 12|Défaut codeur (pas de retour)|ENC
 13|Courant détecté à l'arrêt|CMD
-14|Vitesse inverse pendant la marche|ENC|ترتيب أطوار المحرك لا يوافق الإنكودر.
-15|Vitesse détectée sans ordre de marche|MBR|الفرامل مرتخية والمصعد ينزلق، أو اهتزاز في الإنكودر.
+14|Vitesse inverse pendant la marche|ENC|L'ordre des phases du moteur ne correspond pas au codeur.
+15|Vitesse détectée sans ordre de marche|MBR|Frein desserré et ascenseur qui glisse, ou vibration du codeur.
 """)
 
 # The guide prints "OC n" / "OU n" with n = 1 acceleration, 2 deceleration, 3 constant speed.
 add("Fuji Electric", "FRENIC-Lift (guide 2006)", "FRENIC-Lift Hızlı Devreye Alma Kılavuzu 04/09/06 (TR)", "https://www.mrlift.com.tr/frenic_lift_starting_guide_tr.pdf", "mr_frenic_lift_starting_guide_tr", """
-OC1|Surintensité en accélération|OC|قد يكون السبب أن الفرامل لم تفتح، أو انقطاع سلسلة الأمان أو قفل باب أثناء الحركة.
-OC2|Surintensité en décélération|OC|قد يكون السبب أن الفرامل لم تفتح، أو انقطاع سلسلة الأمان أو قفل باب أثناء الحركة.
-OC3|Surintensité à vitesse constante|OC|قد يكون السبب أن الفرامل لم تفتح، أو انقطاع سلسلة الأمان أو قفل باب أثناء الحركة.
-OU1|Surtension en accélération|OV|تحقق أيضاً من ثقل الموازنة.
-OU2|Surtension en décélération|OV|تحقق أيضاً من ثقل الموازنة.
-OU3|Surtension à vitesse constante|OV|تحقق أيضاً من ثقل الموازنة.
+OC1|Surintensité en accélération|OC|Possible aussi : frein resté fermé, ou chaîne de sécurité ou serrure coupée en marche.
+OC2|Surintensité en décélération|OC|Possible aussi : frein resté fermé, ou chaîne de sécurité ou serrure coupée en marche.
+OC3|Surintensité à vitesse constante|OC|Possible aussi : frein resté fermé, ou chaîne de sécurité ou serrure coupée en marche.
+OU1|Surtension en accélération|OV|Vérifier aussi la masse du contrepoids.
+OU2|Surtension en décélération|OV|Vérifier aussi la masse du contrepoids.
+OU3|Surtension à vitesse constante|OV|Vérifier aussi la masse du contrepoids.
 LU|Sous-tension|UV
 Lin|Perte de phase d'entrée|IPH
 OH1|Surchauffe radiateur|OH
 OH2|Alarme externe (THR)|EXT
 OH3|Surchauffe interne|OH
-OH4|Surchauffe moteur (PTC)|MOT|الإعداد H26.
-PG|Défaut codeur|ENC|قد تكون الفرامل مغلقة أو المحرك محجوزاً.
-ErE|Écart de vitesse|DEV|الإعدادات L90 وL91 وL92 ودقة الإنكودر L02.
-OL1|Surcharge moteur 1|OLM|الإعدادات F10 إلى F12.
-OLU|Surcharge variateur|OLI|الإعدادان F09 وF26.
+OH4|Surchauffe moteur (PTC)|MOT|Réglage H26.
+PG|Défaut codeur|ENC|Le frein est peut-être fermé ou le moteur bloqué.
+ErE|Écart de vitesse|DEV|Réglages L90, L91, L92 et résolution du codeur L02.
+OL1|Surcharge moteur 1|OLM|Réglages F10 à F12.
+OLU|Surcharge variateur|OLI|Réglages F09 et F26.
 Er1|Mémoire|MEM
 Er2|Communication console|KEY
 Er3|CPU|INT
 Er4|Communication carte option|OPT
 Er5|Carte option|OPT
-Er6|Erreur d'opération|MBR|راجع سرعات L11 إلى L18، وإشارة الفرامل BRKE والزمن L84.
+Er6|Erreur d'opération|MBR|Revoir les vitesses L11 à L18, le signal de frein BRKE et le temps L84.
 Er7|Auto-réglage|TUN
 Er8|Communication RS485|COM
-OS|Survitesse|OS|السرعة تجاوزت 1.2 مرة F03. راجع P01 وL02.
+OS|Survitesse|OS|La vitesse a dépassé 1,2 fois F03. Revoir P01 et L02.
 """, probe={**{f"OC{n}": "OC n" for n in (1, 2, 3)}, **{f"OU{n}": "OU n" for n in (1, 2, 3)}})

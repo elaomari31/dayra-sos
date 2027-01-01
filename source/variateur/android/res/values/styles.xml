@@ -1,0 +1,4 @@
+<resources>
+  <color name="body">#1F3A3D</color><color name="page">#EDF0F0</color><color name="icon">#1F3A3D</color>
+  <style name="App" parent="@android:style/Theme.DeviceDefault.Light.NoActionBar"><item name="android:statusBarColor">@color/body</item><item name="android:navigationBarColor">@color/body</item><item name="android:windowBackground">@color/page</item><item name="android:windowLightStatusBar">false</item></style>
+</resources>

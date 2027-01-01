@@ -1,782 +1,783 @@
 {
  "familles": {
   "OC": {
-   "nom": "زيادة التيار (Surintensité)",
+   "nom": "Surintensité",
    "causes": [
-    "زمن التسارع أو التباطؤ قصير جداً",
-    "قصر في كابل المحرك أو في المحرك",
-    "حمل ثقيل أو عائق ميكانيكي، أو فرامل لم تفتح",
-    "بيانات المحرك خاطئة في الإعدادات"
+    "Rampe d'accélération ou de décélération trop courte",
+    "Court-circuit dans le câble moteur ou dans le moteur",
+    "Charge trop lourde, blocage mécanique ou frein resté fermé",
+    "Données moteur mal réglées"
    ],
    "solutions": [
-    "افصل المحرك عن المغيّر وجرّب: إن بقي العطل فالخلل في المغيّر",
-    "قِس عزل المحرك والكابل وهما مفصولان عن المغيّر",
-    "تحقق من الحمل والفرامل",
-    "زد زمن التسارع والتباطؤ",
-    "راجع بيانات لوحة المحرك"
+    "Débrancher le moteur hors tension puis essayer : si le défaut reste, le variateur est en cause",
+    "Mesurer l'isolement du moteur et du câble, débranchés du variateur",
+    "Vérifier la charge et l'ouverture du frein",
+    "Allonger les rampes d'accélération et de décélération",
+    "Comparer les données moteur réglées avec la plaque"
    ]
   },
   "SC": {
-   "nom": "قصر في الخرج (Court-circuit)",
+   "nom": "Court-circuit en sortie",
    "causes": [
-    "قصر بين طورين في المحرك أو الكابل",
-    "تلف وحدة IGBT"
+    "Court-circuit entre deux phases dans le moteur ou le câble",
+    "Module IGBT endommagé"
    ],
    "solutions": [
-    "افصل كابل المحرك وقِس المقاومة بين الأطوار ومع الأرض",
-    "إن بقي العطل والمحرك مفصول فوحدة القدرة تالفة: تحتاج إصلاحاً أو تبديلاً"
+    "Débrancher le câble moteur, mesurer la résistance entre phases et par rapport à la terre",
+    "Si le défaut reste moteur débranché, l'étage de puissance est endommagé : réparation ou remplacement"
    ]
   },
   "GF": {
-   "nom": "تسرب إلى الأرض (Défaut de terre)",
+   "nom": "Défaut de terre",
    "causes": [
-    "عزل المحرك أو الكابل تالف",
-    "رطوبة أو ماء في علبة توصيل المحرك"
+    "Isolement du moteur ou du câble dégradé",
+    "Humidité ou eau dans la boîte à bornes du moteur"
    ],
    "solutions": [
-    "افصل المحرك وقِس العزل مع الأرض",
-    "بدّل الكابل أو أصلح المحرك",
-    "إن بقي العطل والمحرك مفصول فالخلل في المغيّر"
+    "Débrancher le moteur et mesurer son isolement à la terre",
+    "Remplacer le câble ou réparer le moteur",
+    "Si le défaut reste moteur débranché, le variateur est en cause"
    ]
   },
   "OV": {
-   "nom": "ارتفاع جهد DC (Surtension)",
+   "nom": "Surtension du bus DC",
    "causes": [
-    "زمن التباطؤ قصير",
-    "الحمل يدفع المحرك فيُرجع الطاقة",
-    "مقاومة الفرملة غير موجودة أو مقطوعة",
-    "جهد الشبكة مرتفع"
+    "Rampe de décélération trop courte",
+    "La charge entraîne le moteur et renvoie de l'énergie",
+    "Résistance de freinage absente ou coupée",
+    "Tension du réseau trop élevée"
    ],
    "solutions": [
-    "زد زمن التباطؤ",
-    "قِس مقاومة الفرملة وتحقق من توصيلها",
-    "قِس جهد التغذية"
+    "Allonger la décélération",
+    "Mesurer la résistance de freinage et vérifier son raccordement",
+    "Mesurer la tension d'alimentation"
    ]
   },
   "UV": {
-   "nom": "انخفاض جهد DC (Sous-tension)",
+   "nom": "Sous-tension du bus DC",
    "causes": [
-    "جهد الشبكة ضعيف أو انقطع",
-    "طور ناقص أو فيوز محروق",
-    "كونتاكتور التغذية أو التوصيلات رديئة"
+    "Tension réseau trop faible ou coupure",
+    "Phase manquante ou fusible fondu",
+    "Contacteur d'alimentation ou connexions en mauvais état"
    ],
    "solutions": [
-    "قِس الجهد بين أطوار الدخل الثلاثة",
-    "تحقق من الفيوزات والكونتاكتور",
-    "شدّ براغي التوصيل بعد قطع الكهرباء"
+    "Mesurer la tension entre les trois phases d'entrée",
+    "Vérifier les fusibles et le contacteur",
+    "Resserrer les bornes, hors tension"
    ]
   },
   "IPH": {
-   "nom": "نقص طور في الدخل (Perte de phase réseau)",
+   "nom": "Perte de phase réseau",
    "causes": [
-    "فيوز محروق أو سلك مرتخٍ",
-    "عدم توازن بين أطوار الشبكة"
+    "Fusible fondu ou fil desserré",
+    "Déséquilibre entre les phases du réseau"
    ],
    "solutions": [
-    "قِس الأطوار الثلاثة عند مدخل المغيّر",
-    "تحقق من الفيوزات والقاطع والكونتاكتور"
+    "Mesurer les trois phases à l'entrée du variateur",
+    "Vérifier les fusibles, le disjoncteur et le contacteur"
    ]
   },
   "OPH": {
-   "nom": "نقص طور في الخرج (Perte de phase moteur)",
+   "nom": "Perte de phase moteur",
    "causes": [
-    "سلك محرك مقطوع أو مرتخٍ",
-    "كونتاكتور المحرك لا يغلق جيداً",
-    "ملف المحرك مقطوع"
+    "Fil moteur coupé ou desserré",
+    "Contacteur moteur qui ferme mal",
+    "Enroulement du moteur coupé"
    ],
    "solutions": [
-    "تحقق من توصيل U وV وW من الجهتين",
-    "افحص نقاط تلامس كونتاكتور المحرك",
-    "قِس مقاومة ملفات المحرك"
+    "Vérifier U, V et W des deux côtés du câble",
+    "Contrôler les contacts du contacteur moteur",
+    "Mesurer la résistance des enroulements"
    ]
   },
   "OH": {
-   "nom": "سخونة المغيّر (Surchauffe variateur)",
+   "nom": "Surchauffe du variateur",
    "causes": [
-    "المروحة متوقفة أو مسدودة",
-    "المبرّد متسخ",
-    "حرارة الخزانة مرتفعة",
-    "حمل زائد لمدة طويلة"
+    "Ventilateur arrêté ou obstrué",
+    "Radiateur encrassé",
+    "Température trop élevée dans l'armoire",
+    "Surcharge prolongée"
    ],
    "solutions": [
-    "تحقق من دوران المروحة وبدّلها إن لزم",
-    "نظّف المبرّد وفتحات التهوية",
-    "حسّن تهوية الخزانة",
-    "خفّض الحمل"
+    "Vérifier que le ventilateur tourne, le remplacer si besoin",
+    "Nettoyer le radiateur et les ouïes d'aération",
+    "Améliorer la ventilation de l'armoire",
+    "Réduire la charge"
    ]
   },
   "FAN": {
-   "nom": "عطل المروحة (Défaut ventilateur)",
+   "nom": "Défaut du ventilateur",
    "causes": [
-    "المروحة عالقة أو تالفة",
-    "موصل المروحة مفصول"
+    "Ventilateur bloqué ou usé",
+    "Connecteur du ventilateur débranché"
    ],
    "solutions": [
-    "اقطع الكهرباء ونظّف المروحة وتحقق من موصلها",
-    "بدّل المروحة"
+    "Hors tension, nettoyer le ventilateur et vérifier son connecteur",
+    "Remplacer le ventilateur"
    ]
   },
   "UT": {
-   "nom": "حرارة منخفضة (Température basse)",
+   "nom": "Température trop basse",
    "causes": [
-    "حرارة المحيط أقل من الحد المسموح",
-    "مجس الحرارة مفصول"
+    "Température ambiante sous la limite permise",
+    "Sonde de température débranchée"
    ],
    "solutions": [
-    "دفّئ الخزانة",
-    "تحقق من مجس الحرارة"
+    "Chauffer l'armoire",
+    "Vérifier la sonde de température"
    ]
   },
   "MOT": {
-   "nom": "سخونة المحرك (Surchauffe moteur)",
+   "nom": "Surchauffe du moteur",
    "causes": [
-    "حمل زائد",
-    "سرعة منخفضة لمدة طويلة وتبريد ضعيف",
-    "المجس PTC مفصول"
+    "Surcharge",
+    "Marche prolongée à basse vitesse avec un refroidissement faible",
+    "Sonde PTC débranchée"
    ],
    "solutions": [
-    "اترك المحرك يبرد",
-    "تحقق من الحمل ومن مروحة المحرك",
-    "افحص المجس وتوصيله"
+    "Laisser refroidir le moteur",
+    "Vérifier la charge et le ventilateur du moteur",
+    "Contrôler la sonde et son câblage"
    ]
   },
   "OLM": {
-   "nom": "حمل زائد على المحرك (Surcharge moteur)",
+   "nom": "Surcharge du moteur",
    "causes": [
-    "حمل ثقيل أو عائق ميكانيكي",
-    "تيار المحرك الاسمي خاطئ في الإعدادات"
+    "Charge trop lourde ou blocage mécanique",
+    "Courant nominal du moteur mal réglé"
    ],
    "solutions": [
-    "قِس تيار المحرك وقارنه بلوحته",
-    "تحقق من الميكانيك والفرامل",
-    "صحّح التيار الاسمي في الإعدادات"
+    "Mesurer le courant du moteur et le comparer à la plaque",
+    "Vérifier la mécanique et le frein",
+    "Corriger le réglage du courant nominal"
    ]
   },
   "OLI": {
-   "nom": "حمل زائد على المغيّر (Surcharge variateur)",
+   "nom": "Surcharge du variateur",
    "causes": [
-    "الحمل أكبر من قدرة المغيّر",
-    "تسارع سريع",
-    "عزم كبير عند سرعة منخفضة"
+    "Charge supérieure à la capacité du variateur",
+    "Accélération trop rapide",
+    "Couple élevé à basse vitesse"
    ],
    "solutions": [
-    "خفّض الحمل أو زد زمن التسارع",
-    "تحقق من الفرامل والميكانيك",
-    "إن كان المغيّر أصغر من المطلوب فاستعمل قدرة أكبر"
+    "Réduire la charge ou allonger l'accélération",
+    "Vérifier le frein et la mécanique",
+    "Si le variateur est sous-dimensionné, choisir un calibre supérieur"
    ]
   },
   "BRK": {
-   "nom": "دائرة مقاومة الفرملة (Freinage / hacheur)",
+   "nom": "Circuit de freinage (résistance / hacheur)",
    "causes": [
-    "مقاومة الفرملة مقطوعة أو فيها قصر أو قيمتها غير مناسبة",
-    "ترانزستور الفرملة تالف",
-    "فرملة متكررة أكثر من اللازم"
+    "Résistance de freinage coupée, en court-circuit ou de valeur inadaptée",
+    "Transistor de freinage endommagé",
+    "Freinages trop fréquents"
    ],
    "solutions": [
-    "اقطع الكهرباء وانتظر التفريغ ثم قِس مقاومة الفرملة",
-    "تحقق من الأسلاك والقيمة الدنيا المسموحة",
-    "زد زمن التباطؤ",
-    "إن كان الترانزستور تالفاً فبدّل المغيّر"
+    "Couper l'alimentation, attendre la décharge, puis mesurer la résistance",
+    "Vérifier les fils et la valeur minimale admise",
+    "Allonger la décélération",
+    "Si le transistor est endommagé, réparer ou remplacer le variateur"
    ]
   },
   "MBR": {
-   "nom": "الفرامل الميكانيكية (Frein mécanique)",
+   "nom": "Frein mécanique",
    "causes": [
-    "الفرامل لا تفتح أو لا تغلق",
-    "ميكروسويتش الفرامل مختل أو سلكه مقطوع",
-    "زمن فتح الفرامل غير مناسب"
+    "Le frein ne s'ouvre pas ou ne se ferme pas",
+    "Microcontact de frein défectueux ou fil coupé",
+    "Temporisation du frein mal réglée"
    ],
    "solutions": [
-    "تحقق من تغذية ملف الفرامل وحركتها",
-    "افحص ميكروسويتش الفرامل وتوصيله",
-    "راجع إعداد أزمنة الفرامل",
-    "لا تُرجع المصعد إلى الخدمة قبل التأكد من الفرامل"
+    "Vérifier l'alimentation de la bobine et le mouvement du frein",
+    "Contrôler le microcontact et son câblage",
+    "Revoir les temporisations du frein",
+    "Ne pas remettre en service avant d'avoir contrôlé le frein"
    ]
   },
   "CON": {
-   "nom": "كونتاكتور المحرك (Contacteur moteur)",
+   "nom": "Contacteur moteur",
    "causes": [
-    "الكونتاكتور لا يغلق أو يغلق متأخراً",
-    "نقطة الرجوع (feedback) مختلة"
+    "Le contacteur ne ferme pas ou ferme trop tard",
+    "Contact de retour (feedback) défectueux"
    ],
    "solutions": [
-    "افحص ملف الكونتاكتور ونقاط تلامسه",
-    "تحقق من سلك إشارة الرجوع",
-    "راجع أزمنة التتابع"
+    "Contrôler la bobine et les contacts du contacteur",
+    "Vérifier le fil du signal de retour",
+    "Revoir les temporisations de la séquence"
    ]
   },
   "ENC": {
-   "nom": "عطل الإنكودر (Codeur)",
+   "nom": "Défaut du codeur",
    "causes": [
-    "كابل الإنكودر مقطوع أو معكوس",
-    "الإنكودر غير مغذّى أو تالف",
-    "تشويش كهربائي",
-    "نوع الإنكودر أو عدد نبضاته خاطئ في الإعدادات"
+    "Câble du codeur coupé ou inversé",
+    "Codeur non alimenté ou défectueux",
+    "Parasites électriques",
+    "Type de codeur ou nombre d'impulsions mal réglé"
    ],
    "solutions": [
-    "افحص الكابل والموصل وتغذية الإنكودر",
-    "اربط غلاف الكابل بالأرض",
-    "راجع نوع الإنكودر وعدد النبضات",
-    "بدّل الإنكودر أو بطاقته إن بقي العطل"
+    "Contrôler le câble, le connecteur et l'alimentation du codeur",
+    "Relier le blindage du câble à la terre",
+    "Vérifier le type de codeur et le nombre d'impulsions",
+    "Si le défaut reste, remplacer le codeur ou sa carte"
    ]
   },
   "DEV": {
-   "nom": "فرق السرعة (Écart de vitesse)",
+   "nom": "Écart de vitesse",
    "causes": [
-    "حمل ثقيل أو محرك محجوز",
-    "الفرامل لم تفتح",
-    "حد العزم منخفض أو ضبط السرعة غير مناسب"
+    "Charge trop lourde ou moteur bloqué",
+    "Frein resté fermé",
+    "Limite de couple trop basse ou régulation de vitesse mal réglée"
    ],
    "solutions": [
-    "تأكد من فتح الفرامل وحرية الميكانيك",
-    "تحقق من الإنكودر",
-    "راجع حد العزم وإعدادات الانحراف"
+    "Vérifier l'ouverture du frein et la liberté de la mécanique",
+    "Contrôler le codeur",
+    "Revoir la limite de couple et les réglages d'écart"
    ]
   },
   "OS": {
-   "nom": "تجاوز السرعة (Survitesse)",
+   "nom": "Survitesse",
    "causes": [
-    "حمل يسحب المحرك",
-    "بيانات المحرك أو الإنكودر خاطئة",
-    "ضبط منظم السرعة غير مناسب"
+    "La charge entraîne le moteur",
+    "Données du moteur ou du codeur erronées",
+    "Régulateur de vitesse mal réglé"
    ],
    "solutions": [
-    "راجع بيانات المحرك والإنكودر والحدود القصوى",
-    "تحقق من الفرامل والتوازن",
-    "في المصعد: لا تُرجعه إلى الخدمة قبل معرفة السبب"
+    "Vérifier les données du moteur, du codeur et les limites maximales",
+    "Contrôler le frein et l'équilibrage",
+    "Sur un ascenseur, ne pas remettre en service avant d'avoir trouvé la cause"
    ]
   },
   "STL": {
-   "nom": "توقف المحرك تحت الحمل (Calage moteur)",
+   "nom": "Calage du moteur",
    "causes": [
-    "محرك محجوز أو حمل زائد",
-    "عزم غير كافٍ",
-    "فقدان التزامن في محرك PM"
+    "Moteur bloqué ou surchargé",
+    "Couple insuffisant",
+    "Perte de synchronisme d'un moteur à aimants permanents"
    ],
    "solutions": [
-    "تحقق من الميكانيك والفرامل",
-    "خفّض الحمل وزد زمن التسارع",
-    "راجع بيانات المحرك"
+    "Vérifier la mécanique et le frein",
+    "Réduire la charge et allonger l'accélération",
+    "Revoir les données du moteur"
    ]
   },
   "TUN": {
-   "nom": "فشل التعرف على المحرك (Auto-réglage)",
+   "nom": "Échec de l'auto-réglage",
    "causes": [
-    "بيانات لوحة المحرك خاطئة",
-    "المحرك غير موصول أو الكونتاكتور مفتوح",
-    "قدرة المحرك لا تناسب المغيّر"
+    "Données de la plaque moteur erronées",
+    "Moteur non raccordé ou contacteur ouvert",
+    "Puissance du moteur inadaptée au variateur"
    ],
    "solutions": [
-    "أعد إدخال بيانات اللوحة",
-    "تأكد من توصيل المحرك وإغلاق الكونتاكتور",
-    "أعد العملية والمحرك بارد وبدون حمل"
+    "Ressaisir les données de la plaque",
+    "Vérifier le raccordement du moteur et la fermeture du contacteur",
+    "Recommencer moteur froid et sans charge"
    ]
   },
   "EXT": {
-   "nom": "عطل خارجي (Défaut externe)",
+   "nom": "Défaut externe",
    "causes": [
-    "جهاز خارجي أرسل إشارة عطل إلى مدخل رقمي",
-    "سلك المدخل مقطوع"
+    "Un appareil externe a envoyé un défaut sur une entrée logique",
+    "Fil de l'entrée coupé"
    ],
    "solutions": [
-    "اعرف أي مدخل أعطى العطل وافحص الجهاز الموصول به",
-    "تحقق من السلك ومن برمجة المدخل"
+    "Repérer l'entrée concernée et contrôler l'appareil raccordé",
+    "Vérifier le fil et l'affectation de l'entrée"
    ]
   },
   "STO": {
-   "nom": "دائرة الأمان STO (Sécurité)",
+   "nom": "Circuit de sécurité STO",
    "causes": [
-    "دائرة الأمان مفتوحة",
-    "سلك STO مرتخٍ أو إحدى القناتين مفقودة"
+    "Circuit de sécurité ouvert",
+    "Fil STO desserré ou un des deux canaux absent"
    ],
    "solutions": [
-    "تحقق من سلسلة الأمان ومن جهد 24V على مداخل STO",
-    "لا تعمل شنطاً على دائرة الأمان لتشغيل الآلة",
-    "إن كانت الدائرة سليمة وبقي العطل فالخلل داخلي"
+    "Vérifier la chaîne de sécurité et le 24 V aux entrées STO",
+    "Ne jamais ponter le circuit de sécurité pour faire marcher la machine",
+    "Si le circuit est sain et que le défaut reste, la panne est interne"
    ]
   },
   "COM": {
-   "nom": "انقطاع الاتصال (Communication)",
+   "nom": "Défaut de communication",
    "causes": [
-    "كابل الشبكة مقطوع أو فيه تشويش",
-    "العنوان أو السرعة (baudrate) خاطئان",
-    "الجهاز الرئيسي (PLC) متوقف"
+    "Câble de liaison coupé ou parasité",
+    "Adresse ou vitesse (baudrate) erronée",
+    "Automate (maître) à l'arrêt"
    ],
    "solutions": [
-    "تحقق من الكابل ومقاومات نهاية الخط",
-    "راجع العنوان والسرعة",
-    "تحقق من حالة PLC"
+    "Vérifier le câble et les résistances de fin de ligne",
+    "Contrôler l'adresse et la vitesse",
+    "Vérifier l'état de l'automate"
    ]
   },
   "KEY": {
-   "nom": "لوحة العرض (Console / clavier)",
+   "nom": "Console / clavier",
    "causes": [
-    "كابل لوحة العرض مفصول أو طويل",
-    "تشويش أو لوحة تالفة"
+    "Câble de la console débranché ou trop long",
+    "Parasites ou console défectueuse"
    ],
    "solutions": [
-    "أعد تركيب اللوحة وكابلها",
-    "جرّب لوحة أخرى"
+    "Remettre en place la console et son câble",
+    "Essayer une autre console"
    ]
   },
   "OPT": {
-   "nom": "بطاقة إضافية (Carte option)",
+   "nom": "Carte option",
    "causes": [
-    "البطاقة غير مركبة جيداً أو غير متوافقة"
+    "Carte mal insérée ou incompatible"
    ],
    "solutions": [
-    "اقطع الكهرباء وأعد تركيب البطاقة",
-    "تحقق من توافقها مع المغيّر",
-    "بدّل البطاقة"
+    "Hors tension, remettre la carte en place",
+    "Vérifier sa compatibilité avec le variateur",
+    "Remplacer la carte"
    ]
   },
   "AI": {
-   "nom": "إشارة تماثلية مفقودة (Entrée analogique)",
+   "nom": "Signal analogique absent",
    "causes": [
-    "سلك إشارة 4-20 mA مقطوع",
-    "المجس بدون تغذية",
-    "إعداد المدخل خاطئ"
+    "Fil du signal 4-20 mA coupé",
+    "Capteur non alimenté",
+    "Entrée mal configurée"
    ],
    "solutions": [
-    "قِس الإشارة عند المدخل",
-    "تحقق من السلك وتغذية المجس",
-    "راجع إعداد المدخل"
+    "Mesurer le signal à l'entrée",
+    "Vérifier le fil et l'alimentation du capteur",
+    "Revoir la configuration de l'entrée"
    ]
   },
   "PAR": {
-   "nom": "إعدادات خاطئة (Paramétrage)",
+   "nom": "Erreur de paramétrage",
    "causes": [
-    "قيمة خارج المجال أو وظيفتان متعارضتان",
-    "تم استرجاع إعدادات المصنع"
+    "Valeur hors plage ou deux fonctions incompatibles",
+    "Retour aux réglages d'usine"
    ],
    "solutions": [
-    "راجع آخر الإعدادات التي تغيّرت",
-    "احفظ نسخة ثم أعد ضبط الإعدادات"
+    "Revoir les derniers paramètres modifiés",
+    "Sauvegarder, puis refaire le paramétrage"
    ]
   },
   "MEM": {
-   "nom": "عطل الذاكرة (EEPROM / mémoire)",
+   "nom": "Défaut mémoire (EEPROM)",
    "causes": [
-    "خطأ في قراءة أو كتابة الإعدادات",
-    "ذاكرة بطاقة التحكم تالفة"
+    "Erreur de lecture ou d'écriture des paramètres",
+    "Mémoire de la carte de commande endommagée"
    ],
    "solutions": [
-    "اقطع الكهرباء حتى تنطفئ الشاشة ثم أعد التشغيل",
-    "ارجع إلى إعدادات المصنع وأعد البرمجة",
-    "إن بقي العطل فبدّل بطاقة التحكم"
+    "Couper l'alimentation jusqu'à extinction de l'afficheur, puis remettre sous tension",
+    "Noter les réglages, revenir aux réglages d'usine et reparamétrer",
+    "Si le défaut reste, remplacer la carte de commande"
    ]
   },
   "INT": {
-   "nom": "عطل داخلي (Défaut interne)",
+   "nom": "Défaut interne",
    "causes": [
-    "خلل في بطاقة التحكم أو القدرة",
-    "تشويش كهربائي قوي"
+    "Panne de la carte de commande ou de puissance",
+    "Forts parasites électriques"
    ],
    "solutions": [
-    "اقطع الكهرباء وانتظر ثم أعد التشغيل",
-    "تحقق من التأريض ومن أغلفة الكابلات",
-    "إن تكرر العطل فاتصل بالصانع أو بدّل المغيّر"
+    "Couper l'alimentation, attendre, puis remettre sous tension",
+    "Vérifier la mise à la terre et les blindages des câbles",
+    "Si le défaut revient, contacter le fabricant ou remplacer le variateur"
    ]
   },
   "CHG": {
-   "nom": "دائرة الشحن (Précharge)",
+   "nom": "Circuit de précharge",
    "causes": [
-    "ريليه أو مقاومة الشحن تالفة",
-    "تشغيل وإطفاء متكرر"
+    "Relais ou résistance de précharge défectueux",
+    "Mises sous tension trop rapprochées"
    ],
    "solutions": [
-    "انتظر بضع دقائق قبل إعادة التشغيل",
-    "قِس جهد الدخل",
-    "إن بقي العطل فالمغيّر يحتاج إصلاحاً"
+    "Attendre quelques minutes avant de remettre sous tension",
+    "Mesurer la tension d'entrée",
+    "Si le défaut reste, le variateur est à réparer"
    ]
   },
   "PID": {
-   "nom": "رجوع PID (Retour PID)",
+   "nom": "Retour PID",
    "causes": [
-    "مجس الضغط أو التدفق مقطوع",
-    "القيمة خارج الحدود المضبوطة"
+    "Capteur de pression ou de débit coupé",
+    "Valeur hors des limites réglées"
    ],
    "solutions": [
-    "تحقق من المجس وسلكه",
-    "راجع حدود PID"
+    "Vérifier le capteur et son câble",
+    "Revoir les limites du PID"
    ]
   },
   "UL": {
-   "nom": "حمل أقل من العادي (Sous-charge)",
+   "nom": "Sous-charge",
    "causes": [
-    "حزام مقطوع أو مضخة تعمل بدون ماء",
-    "حد الحمل الأدنى غير مناسب"
+    "Courroie cassée ou pompe qui tourne à sec",
+    "Seuil de sous-charge mal réglé"
    ],
    "solutions": [
-    "تحقق من الحزام أو المضخة",
-    "راجع حد الحمل الأدنى"
+    "Vérifier la courroie ou la pompe",
+    "Revoir le seuil de sous-charge"
    ]
   },
   "LIM": {
-   "nom": "بلوغ حد مضبوط (Limite atteinte)",
+   "nom": "Limite atteinte",
    "causes": [
-    "التيار أو العزم أو السرعة أو الجهد وصل إلى حده"
+    "Le courant, le couple, la vitesse ou la tension a atteint sa limite"
    ],
    "solutions": [
-    "تحقق من الحمل",
-    "راجع الحدود في الإعدادات"
+    "Vérifier la charge",
+    "Revoir les limites réglées"
    ]
   },
   "CMD": {
-   "nom": "خطأ في تتابع الأوامر (Séquence de commande)",
+   "nom": "Séquence de commande",
    "causes": [
-    "أمر التشغيل أو الاتجاه أو السرعة غائب أو جاء متأخراً",
-    "أمران متعارضان في الوقت نفسه"
+    "Ordre de marche, de sens ou de vitesse absent ou en retard",
+    "Deux ordres contradictoires en même temps"
    ],
    "solutions": [
-    "راقب حالة المداخل لحظة العطل",
-    "تحقق من الأسلاك والريليهات القادمة من خزانة التحكم",
-    "راجع أزمنة التتابع"
+    "Observer l'état des entrées au moment du défaut",
+    "Vérifier les fils et les relais venant de l'armoire de commande",
+    "Revoir les temporisations de la séquence"
    ]
   },
   "ROPE": {
-   "nom": "حبال المصعد (Câbles / courroies)",
+   "nom": "Câbles / courroies de traction",
    "causes": [
-    "عدّاد عمر الحبال وصل إلى الحد"
+    "Le compteur de durée de vie des câbles a atteint sa limite"
    ],
    "solutions": [
-    "افحص الحبال وبدّلها من طرف تقني مختص",
-    "لا تُصفّر العدّاد قبل التبديل"
+    "Faire contrôler et remplacer les câbles par un technicien qualifié",
+    "Ne pas remettre le compteur à zéro avant le remplacement"
    ]
   },
   "PSU": {
-   "nom": "تغذية التحكم (Alimentation interne)",
+   "nom": "Alimentation de commande",
    "causes": [
-    "تغذية 24V أو 10V محمّلة أكثر من اللازم أو فيها قصر"
+    "Alimentation 24 V ou 10 V surchargée ou en court-circuit"
    ],
    "solutions": [
-    "افصل أسلاك التحكم وجرّب",
-    "إن رجعت التغذية فابحث عن القصر في الأسلاك",
-    "إن بقي العطل فالخلل داخلي"
+    "Débrancher les fils de commande et essayer",
+    "Si l'alimentation revient, chercher le court-circuit dans le câblage",
+    "Si le défaut reste, la panne est interne"
    ]
   },
   "INFO": {
-   "nom": "رسالة حالة وليست عطلاً (État)",
+   "nom": "Message d'état, pas un défaut",
    "causes": [],
    "solutions": [
-    "لا تحتاج إصلاحاً في العادة؛ اقرأ الملاحظة"
+    "En général, aucune réparation n'est nécessaire",
+    "Lire la remarque s'il y en a une"
    ]
   },
   "SRV": {
-   "nom": "حالة صيانة (Entretien)",
+   "nom": "Entretien à prévoir",
    "causes": [
-    "انتهت مدة تشغيل مضبوطة أو قطعة تحتاج تبديلاً"
+    "Durée de fonctionnement réglée atteinte ou pièce à remplacer"
    ],
    "solutions": [
-    "قم بالصيانة المطلوبة ثم صفّر العدّاد"
+    "Faire l'entretien demandé, puis remettre le compteur à zéro"
    ]
   },
   "CHAIN": {
-   "nom": "سلسلة الأمان مقطوعة (Chaîne de sécurité / STOP)",
+   "nom": "Chaîne de sécurité coupée",
    "causes": [
-    "زر STOP مضغوط في الحفرة أو سقف الكابينة أو الخزانة",
-    "اشتغل كونتاكت محدد السرعة أو الباراشوت أو ارتخاء الحبال",
-    "نهاية المشوار القصوى (fin de course) مفتوحة",
-    "سلك مقطوع أو موصل مرتخٍ"
+    "Bouton STOP enfoncé en cuvette, sur le toit de cabine ou dans l'armoire",
+    "Contact du limiteur de vitesse, du parachute ou de mou de câble déclenché",
+    "Fin de course extrême ouvert",
+    "Fil coupé ou connecteur desserré"
    ],
    "solutions": [
-    "تتبّع الجهد على السلسلة نقطة بعد نقطة حتى تجد الكونتاكت المفتوح",
-    "إن اشتغل محدد السرعة أو الباراشوت فابحث عن السبب قبل إرجاعه",
-    "ممنوع عمل شنط على سلسلة الأمان لتشغيل المصعد"
+    "Suivre la tension point par point le long de la chaîne jusqu'au contact ouvert",
+    "Si le limiteur ou le parachute a déclenché, trouver la cause avant de réarmer",
+    "Ne jamais ponter la chaîne de sécurité pour faire marcher l'ascenseur"
    ]
   },
   "DLOCK": {
-   "nom": "كونتاكت الباب أو القفل انقطع (Contact de porte / serrure)",
+   "nom": "Contact de porte ou serrure coupé",
    "causes": [
-    "قفل باب طابق أو كونتاكت باب الكابينة غير مضبوط",
-    "كامة باب الكابينة تلمس بكرة القفل أثناء المرور",
-    "نقاط التلامس متسخة أو سلك مرتخٍ"
+    "Serrure palière ou contact de porte cabine mal réglé",
+    "La came de la porte cabine touche le galet de serrure au passage",
+    "Contacts sales ou fil desserré"
    ],
    "solutions": [
-    "إن تكرر العطل في الطابق نفسه فابدأ بقفل ذلك الطابق",
-    "نظّف نقاط التلامس وبدّل القفل التالف",
-    "تحقق من المسافة بين الكامة وبكرات الأقفال",
-    "ممنوع عمل شنط على أقفال الأبواب"
+    "Si le défaut revient au même étage, commencer par la serrure de cet étage",
+    "Nettoyer les contacts et remplacer la serrure usée",
+    "Vérifier le jeu entre la came et les galets de serrure",
+    "Ne jamais ponter les serrures de porte"
    ]
   },
   "DOPEN": {
-   "nom": "الباب لا يفتح (Porte ne s'ouvre pas)",
+   "nom": "La porte ne s'ouvre pas",
    "causes": [
-    "محرك الباب أو ريليه الفتح معطل",
-    "عائق ميكانيكي في الباب",
-    "زمن فتح الباب قصير في الإعدادات",
-    "كونتاكت الباب بقي مغلقاً أو عليه شنط"
+    "Moteur de porte ou relais d'ouverture en panne",
+    "Obstacle mécanique sur la porte",
+    "Temps d'ouverture trop court",
+    "Contact de porte resté fermé ou ponté"
    ],
    "solutions": [
-    "تحقق من وصول أمر الفتح إلى جهاز الباب",
-    "حرّك الباب باليد والكهرباء مقطوعة وابحث عن العائق",
-    "تحقق من أن كونتاكت الباب يفتح فعلاً",
-    "راجع زمن فتح الباب"
+    "Vérifier que l'ordre d'ouverture arrive à l'opérateur de porte",
+    "Hors tension, bouger la porte à la main et chercher le point dur",
+    "Vérifier que le contact de porte s'ouvre réellement",
+    "Revoir le temps d'ouverture"
    ]
   },
   "DCLOSE": {
-   "nom": "الباب لا يغلق أو لا يقفل (Porte ne se ferme pas)",
+   "nom": "La porte ne se ferme pas ou ne verrouille pas",
    "causes": [
-    "شيء في عتبة الباب",
-    "الفوتوسيل متسخ أو محجوب",
-    "القفل أو كونتاكت الباب لا يغلق",
-    "زمن غلق الباب قصير في الإعدادات"
+    "Objet dans le seuil de porte",
+    "Cellule photoélectrique sale ou masquée",
+    "Serrure ou contact de porte qui ne ferme pas",
+    "Temps de fermeture trop court"
    ],
    "solutions": [
-    "نظّف العتبة والفوتوسيل",
-    "تحقق من أمر الغلق ومن جهاز الباب",
-    "اضبط القفل وكونتاكت الباب",
-    "راجع زمن الغلق"
+    "Nettoyer le seuil et la cellule",
+    "Vérifier l'ordre de fermeture et l'opérateur de porte",
+    "Régler la serrure et le contact de porte",
+    "Revoir le temps de fermeture"
    ]
   },
   "LIMSW": {
-   "nom": "قواطع التخفيف 817 / 818 أو نهاية المشوار (Fins de course)",
+   "nom": "Contacts de ralentissement 817 / 818 ou fin de course",
    "causes": [
-    "مغناطيس سقط أو تحرك من مكانه",
-    "القاطع عالق أو تالف",
-    "سلك مقطوع أو معكوس"
+    "Aimant tombé ou déplacé",
+    "Contact bloqué ou défectueux",
+    "Fil coupé ou inversé"
    ],
    "solutions": [
-    "راقب المدخلين على شاشة البطاقة أثناء حركة الصيانة",
-    "تحقق من مكان المغناطيس والقاطع وبدّل التالف",
-    "بعد تغيير مكان المغناطيس أعد تعريف البئر إن كانت البطاقة تستعمل الإنكودر"
+    "Observer les deux entrées sur l'écran de la carte pendant une marche en inspection",
+    "Vérifier la position de l'aimant et du contact, remplacer la pièce défectueuse",
+    "Si un aimant a été déplacé, refaire l'apprentissage de la gaine quand la carte utilise un codeur"
    ]
   },
   "MAG": {
-   "nom": "إشارة الطابق ML1 / ML2 أو العدّاد (Sélecteur d'étage)",
+   "nom": "Signal d'étage ML1 / ML2 ou comptage",
    "causes": [
-    "مغناطيس الطابق سقط أو تحرك",
-    "القاطع المغناطيسي تالف أو بعيد",
-    "سلكا ML1 وML2 معكوسان أو بينهما قصر"
+    "Aimant d'étage tombé ou déplacé",
+    "Contact magnétique défectueux ou trop éloigné",
+    "Fils ML1 et ML2 inversés ou en court-circuit"
    ],
    "solutions": [
-    "راقب ML1 وML2 على شاشة البطاقة أثناء حركة الصيانة",
-    "تحقق من المغناطيس في الطابق الذي يظهر فيه العطل",
-    "تحقق من ترتيب القاطعين والأسلاك",
-    "أعد تعريف البئر إن لزم"
+    "Observer ML1 et ML2 sur l'écran de la carte pendant une marche en inspection",
+    "Contrôler l'aimant de l'étage où le défaut apparaît",
+    "Vérifier l'ordre des deux contacts et le câblage",
+    "Refaire l'apprentissage de la gaine si besoin"
    ]
   },
   "TRAVEL": {
-   "nom": "تجاوز زمن الحركة (Temps de course dépassé)",
+   "nom": "Temps de course dépassé",
    "causes": [
-    "المصعد لا يتحرك رغم وجود الأمر، أو الحبال تنزلق",
-    "الفرامل لم تفتح",
-    "إشارة الطابق لم تصل",
-    "الزمن المضبوط قصير"
+    "L'ascenseur ne bouge pas malgré l'ordre, ou les câbles glissent",
+    "Frein resté fermé",
+    "Signal d'étage non reçu",
+    "Temps réglé trop court"
    ],
    "solutions": [
-    "انظر هل تحركت الكابينة فعلاً",
-    "إن لم تتحرك فافحص المغيّر والكونتاكتور والفرامل",
-    "إن تحركت فافحص مغناطيس الطابق والعدّاد",
-    "لا تزد الزمن قبل استبعاد انزلاق الحبال"
+    "Regarder si la cabine a réellement bougé",
+    "Si elle n'a pas bougé, contrôler le variateur, le contacteur et le frein",
+    "Si elle a bougé, contrôler les aimants d'étage et le comptage",
+    "Ne pas augmenter le temps avant d'avoir écarté un glissement des câbles"
    ]
   },
   "UCM": {
-   "nom": "حركة غير مقصودة للكابينة (UCM / mouvement incontrôlé)",
+   "nom": "Mouvement incontrôlé de la cabine (UCM)",
    "causes": [
-    "الفرامل ضعيفة أو لا تمسك",
-    "انزلاق الحبال على البكرة",
-    "إشارة منطقة الباب مفقودة",
-    "جهاز منع الحركة غير المقصودة معطل"
+    "Frein faible ou qui ne tient pas",
+    "Glissement des câbles sur la poulie",
+    "Signal de zone de porte perdu",
+    "Dispositif anti-mouvement incontrôlé en panne"
    ],
    "solutions": [
-    "عطل خطير: أوقف المصعد وتأكد أن الكابينة فارغة",
-    "افحص الفرامل وإمساكها والحبال والبكرة",
-    "افحص ML1 وML2 ومنطقة الباب",
-    "لا تصفّر العطل قبل أن يفحص تقني مصاعد مختص السبب"
+    "Défaut grave : arrêter l'ascenseur et s'assurer que la cabine est vide",
+    "Contrôler le frein et sa tenue, les câbles et la poulie",
+    "Contrôler ML1, ML2 et la zone de porte",
+    "Ne pas effacer le défaut avant le contrôle d'un technicien ascensoriste qualifié"
    ]
   },
   "GOV": {
-   "nom": "محدد السرعة وبوبينته (Limiteur de vitesse)",
+   "nom": "Limiteur de vitesse et sa bobine",
    "causes": [
-    "البوبينة لا تجذب أو لا ترجع",
-    "كونتاكت المراقبة تالف أو سلكه مقطوع"
+    "La bobine ne colle pas ou ne revient pas",
+    "Contact de surveillance défectueux ou fil coupé"
    ],
    "solutions": [
-    "تحقق من تغذية البوبينة ومن حركتها",
-    "افحص كونتاكت المراقبة وسلكه",
-    "لا تُرجع المصعد إلى الخدمة قبل أن يعمل محدد السرعة"
+    "Vérifier l'alimentation et le mouvement de la bobine",
+    "Contrôler le contact de surveillance et son fil",
+    "Ne pas remettre en service tant que le limiteur ne fonctionne pas"
    ]
   },
   "BRIDGE": {
-   "nom": "بطاقة فتح الباب المبكر / شنط الأبواب (Pontage de portes)",
+   "nom": "Carte de pontage de porte (ouverture anticipée)",
    "causes": [
-    "كونتاكت باب عليه شنط أو بقي مغلقاً والباب مفتوح",
-    "ريليه بطاقة الأمان ملتصق أو لا يجذب",
-    "ML1 أو ML2 مفقود في منطقة الباب"
+    "Contact de porte ponté ou resté fermé porte ouverte",
+    "Relais de la carte de sécurité collé ou qui ne colle pas",
+    "ML1 ou ML2 absent en zone de porte"
    ],
    "solutions": [
-    "تأكد أنه لا يوجد أي شنط على كونتاكتات الأبواب",
-    "افحص كل باب: يجب أن ينقطع الكونتاكت عند الفتح",
-    "تحقق من ML1 وML2 ومن تغذية البطاقة",
-    "إن بقي العطل فبدّل بطاقة الأمان"
+    "S'assurer qu'aucun pont ne reste sur les contacts de porte",
+    "Contrôler chaque porte : son contact doit se couper à l'ouverture",
+    "Vérifier ML1, ML2 et l'alimentation de la carte",
+    "Si le défaut reste, remplacer la carte de sécurité"
    ]
   },
   "LCOM": {
-   "nom": "اتصال بطاقات المصعد (CAN / liaison série)",
+   "nom": "Communication entre cartes (CAN / série)",
    "causes": [
-    "كابل CAN مقطوع أو معكوس في الكابل المرن",
-    "مقاومة نهاية الخط ناقصة",
-    "بطاقة الكابينة أو الطابق بدون تغذية",
-    "رقم المصعد مكرر في المجموعة"
+    "Câble CAN coupé ou inversé dans le câble pendentif",
+    "Résistance de fin de ligne absente",
+    "Carte de cabine ou d'étage non alimentée",
+    "Numéro d'ascenseur en double dans le groupe"
    ],
    "solutions": [
-    "تحقق من CANH وCANL ومن تغذية 24V في البطاقة البعيدة",
-    "تحقق من مقاومات نهاية الخط",
-    "افصل البطاقات واحدة بعد الأخرى لمعرفة المعطلة",
-    "راجع أرقام المصاعد والمنافذ"
+    "Vérifier CANH, CANL et le 24 V sur la carte distante",
+    "Vérifier les résistances de fin de ligne",
+    "Débrancher les cartes une par une pour trouver celle en panne",
+    "Contrôler les numéros d'ascenseur et les adresses"
    ]
   },
   "PHSEQ": {
-   "nom": "ترتيب الأطوار خاطئ (Ordre des phases)",
+   "nom": "Ordre des phases incorrect",
    "causes": [
-    "تبديل طورين بعد أشغال في الشبكة أو اللوحة"
+    "Deux phases inversées après des travaux sur le réseau ou l'armoire"
    ],
    "solutions": [
-    "اقطع الكهرباء ثم بدّل طورين عند مدخل الخزانة",
-    "تأكد من اتجاه الحركة في وضع الصيانة قبل الخدمة"
+    "Hors tension, inverser deux phases à l'entrée de l'armoire",
+    "Vérifier le sens de marche en inspection avant la remise en service"
    ]
   },
   "PHNET": {
-   "nom": "طور ناقص من الشبكة (Phase réseau absente)",
+   "nom": "Phase réseau absente",
    "causes": [
-    "فيوز أو قاطع مفتوح",
-    "طور مقطوع من الشبكة أو برغي مرتخٍ"
+    "Fusible ou disjoncteur ouvert",
+    "Phase coupée côté réseau ou vis desserrée"
    ],
    "solutions": [
-    "قِس الأطوار الثلاثة عند مدخل الخزانة",
-    "تحقق من القاطع والفيوزات"
+    "Mesurer les trois phases à l'entrée de l'armoire",
+    "Vérifier le disjoncteur et les fusibles"
    ]
   },
   "V24": {
-   "nom": "تغذية 24V ضعيفة (Alimentation 24V)",
+   "nom": "Alimentation 24 V trop faible",
    "causes": [
-    "قصر في أسلاك الإشارة أو الأزرار",
-    "المحوّل أو المقوّم أو الفيوز معطل"
+    "Court-circuit dans les fils de signalisation ou de boutons",
+    "Transformateur, redresseur ou fusible en panne"
    ],
    "solutions": [
-    "قِس 24V بين 100 و1000",
-    "افصل دوائر الإشارة واحدة بعد الأخرى لإيجاد القصر",
-    "تحقق من الفيوز والمحوّل"
+    "Mesurer le 24 V entre 100 et 1000",
+    "Débrancher les circuits de signalisation un par un pour trouver le court-circuit",
+    "Vérifier le fusible et le transformateur"
    ]
   },
   "OVLOAD": {
-   "nom": "حمولة زائدة في الكابينة (Surcharge cabine)",
+   "nom": "Surcharge de la cabine",
    "causes": [
-    "الحمولة أكبر من المسموح",
-    "مجس الوزن غير مضبوط أو معطل"
+    "Charge supérieure au maximum permis",
+    "Pèse-charge déréglé ou en panne"
    ],
    "solutions": [
-    "خفّف الحمولة",
-    "إن كانت الكابينة فارغة فافحص مجس الوزن واضبطه"
+    "Alléger la cabine",
+    "Si la cabine est vide, contrôler et régler le pèse-charge"
    ]
   },
   "EMERG": {
-   "nom": "وضع حريق أو زلزال (Incendie / séisme)",
+   "nom": "Mode incendie ou séisme",
    "causes": [
-    "وصلت إشارة من نظام الحريق أو مجس الزلزال",
-    "سلك المدخل مقطوع أو منطقه معكوس في الإعدادات"
+    "Signal reçu du système incendie ou du détecteur de séisme",
+    "Fil de l'entrée coupé ou logique inversée dans les réglages"
    ],
    "solutions": [
-    "تأكد أولاً أنه لا يوجد خطر حقيقي",
-    "إن كان إنذاراً خاطئاً فافحص سلك المدخل وإعداده",
-    "بعد زلزال حقيقي: يفحص تقني المصعد قبل إرجاعه إلى الخدمة"
+    "S'assurer d'abord qu'il n'y a pas de danger réel",
+    "En cas de fausse alerte, contrôler le fil et le réglage de l'entrée",
+    "Après un vrai séisme, faire contrôler l'ascenseur avant la remise en service"
    ]
   },
   "RESC": {
-   "nom": "الإنقاذ عند انقطاع الكهرباء (UPS / secours)",
+   "nom": "Secours en cas de coupure (batterie / UPS)",
    "causes": [
-    "البطارية ضعيفة أو قديمة",
-    "جهاز UPS أو الإنفرتر لا يشتغل",
-    "زمن الإنقاذ قصير في الإعدادات"
+    "Batterie faible ou trop vieille",
+    "Onduleur ou UPS qui ne démarre pas",
+    "Temps de secours trop court"
    ],
    "solutions": [
-    "قِس البطاريات تحت الحمل وبدّلها إن لزم",
-    "تحقق من UPS وتوصيله",
-    "راجع زمن الإنقاذ"
+    "Mesurer les batteries en charge et les remplacer si besoin",
+    "Vérifier l'UPS et son câblage",
+    "Revoir le temps de secours"
    ]
   },
   "HYD": {
-   "nom": "الصمامات الهيدروليكية (Groupe hydraulique)",
+   "nom": "Vannes hydrauliques",
    "causes": [
-    "الصمام لا يتحرك أو بوبينته مقطوعة",
-    "إشارات جهاز الصمامات لا تصل",
-    "زيت متسخ أو مستواه ناقص"
+    "Vanne bloquée ou bobine coupée",
+    "Signaux du bloc de vannes absents",
+    "Huile sale ou niveau trop bas"
    ],
    "solutions": [
-    "تحقق من تغذية البوبينة وأسلاك إشارات الجهاز",
-    "افحص الصمام ميكانيكياً من طرف تقني مختص",
-    "لا تُرجع المصعد إلى الخدمة إن فشل اختبار الصمام"
+    "Vérifier l'alimentation de la bobine et les fils de signal",
+    "Faire contrôler la vanne par un technicien qualifié",
+    "Ne pas remettre en service si le test de la vanne échoue"
    ]
   },
   "MROOM": {
-   "nom": "حرارة غرفة الآلات (Température local machine)",
+   "nom": "Température du local machine",
    "causes": [
-    "التهوية متوقفة أو الحرارة خارج الحدود",
-    "الترموستات مفصول أو غير مضبوط"
+    "Ventilation arrêtée ou température hors limites",
+    "Thermostat débranché ou mal réglé"
    ],
    "solutions": [
-    "تحقق من تهوية الغرفة",
-    "افحص الترموستات وإعداد الحدود"
+    "Vérifier la ventilation du local",
+    "Contrôler le thermostat et les limites réglées"
    ]
   },
   "WELL": {
-   "nom": "تعريف البئر / بيانات الطوابق (Apprentissage gaine)",
+   "nom": "Apprentissage de la gaine / données d'étages",
    "causes": [
-    "لم يتم تعريف البئر أو فشل",
-    "عدد الطوابق خاطئ",
-    "مغناطيس أو قاطع 817 / 818 لم يُقرأ أثناء التعريف"
+    "Apprentissage non fait ou échoué",
+    "Nombre d'étages erroné",
+    "Aimant ou contact 817 / 818 non lu pendant l'apprentissage"
    ],
    "solutions": [
-    "راجع عدد الطوابق وبيانات الإنكودر",
-    "تحقق من المغناطيسات و817 / 818",
-    "أعد عملية تعريف البئر"
+    "Vérifier le nombre d'étages et les données du codeur",
+    "Contrôler les aimants et 817 / 818",
+    "Refaire l'apprentissage de la gaine"
    ]
   },
   "VFDF": {
-   "nom": "البطاقة استقبلت عطلاً من المغيّر (Défaut variateur)",
+   "nom": "Défaut reçu du variateur",
    "causes": [
-    "المغيّر (أو الوحدة الهيدروليكية) في حالة عطل",
-    "سلك إشارة العطل مقطوع"
+    "Le variateur (ou le groupe hydraulique) est en défaut",
+    "Fil du signal de défaut coupé"
    ],
    "solutions": [
-    "اقرأ كود العطل على شاشة المغيّر وابحث عنه في قسم المغيّرات",
-    "إن كان المغيّر بدون عطل فافحص سلك الإشارة وبرمجة المدخل"
+    "Lire le code sur l'afficheur du variateur et le chercher dans cette application",
+    "Si le variateur n'affiche aucun défaut, contrôler le fil et l'affectation de l'entrée"
    ]
   },
   "CPU": {
-   "nom": "عطل بطاقة التحكم (Carte de commande)",
+   "nom": "Défaut de la carte de commande",
    "causes": [
-    "خلل في البطاقة أو تشويش كهربائي قوي"
+    "Panne de la carte ou forts parasites électriques"
    ],
    "solutions": [
-    "اقطع الكهرباء ثم أعد التشغيل",
-    "تحقق من التأريض ومن مكثفات/RC على بوبينات الكونتاكتورات",
-    "إن تكرر العطل فاتصل بالصانع أو بدّل البطاقة"
+    "Couper l'alimentation puis remettre sous tension",
+    "Vérifier la mise à la terre et les filtres RC sur les bobines des contacteurs",
+    "Si le défaut revient, contacter le fabricant ou remplacer la carte"
    ]
   },
   "PIT": {
-   "nom": "حماية الحفرة والبئر (Accès gaine / cuvette)",
+   "nom": "Protection de la cuvette et de la gaine",
    "causes": [
-    "باب طابق فُتح يدوياً والكابينة في طابق آخر",
-    "مفتاح التفتيش في الحفرة لم يُصفّر",
-    "كونتاكت الحماية غير مضبوط"
+    "Porte palière ouverte à la main alors que la cabine est à un autre étage",
+    "Réarmement d'inspection en cuvette non fait",
+    "Contact de protection mal réglé"
    ],
    "solutions": [
-    "تأكد أنه لا يوجد أي شخص في البئر أو الحفرة",
-    "أغلق جميع الأبواب ثم استعمل مفتاح التصفير المخصص",
-    "افحص كونتاكت الحماية وسلكه"
+    "S'assurer que personne ne se trouve dans la gaine ou la cuvette",
+    "Fermer toutes les portes, puis utiliser la clé de réarmement prévue",
+    "Contrôler le contact de protection et son fil"
    ]
   },
   "BTN": {
-   "nom": "زر عالق (Bouton bloqué)",
+   "nom": "Bouton bloqué",
    "causes": [
-    "زر طابق أو كابينة بقي مضغوطاً",
-    "قصر في سلك الزر"
+    "Bouton palier ou cabine resté enfoncé",
+    "Court-circuit dans le fil du bouton"
    ],
    "solutions": [
-    "ابحث عن الزر العالق وحرره أو بدّله",
-    "افحص سلكه"
+    "Chercher le bouton bloqué, le libérer ou le remplacer",
+    "Contrôler son câblage"
    ]
   }
  },
@@ -797,13 +798,13 @@
      "code": "bb",
      "nom": "Blocage de sortie (Base Block)",
      "famille": "INFO",
-     "note": "مدخل رقمي أوقف خرج المغيّر. تحقق من وظائف المداخل ومن تتابع خزانة التحكم."
+     "note": "Une entrée logique a coupé la sortie du variateur. Vérifier les fonctions des entrées et la séquence de l'armoire."
     },
     {
      "code": "CF",
      "nom": "Défaut de contrôle",
      "famille": "LIM",
-     "note": "بلغ حد العزم مدة طويلة أثناء التباطؤ. راجع الحمل وL7-01 إلى L7-04 وبيانات المحرك."
+     "note": "Limite de couple atteinte trop longtemps pendant la décélération. Revoir la charge, L7-01 à L7-04 et les données du moteur."
     },
     {
      "code": "CPF02",
@@ -814,19 +815,19 @@
      "code": "CrST",
      "nom": "Réarmement impossible",
      "famille": "CMD",
-     "note": "أُعطي أمر التصفير وأمر الصعود أو النزول ما زال فعالاً. أزل الأمر ثم صفّر."
+     "note": "Réarmement demandé alors que l'ordre de montée ou de descente est encore présent. Retirer l'ordre, puis réarmer."
     },
     {
      "code": "dEv",
      "nom": "Écart de vitesse",
      "famille": "DEV",
-     "note": "الإعدادان F1-10 وF1-11."
+     "note": "Réglages F1-10 et F1-11."
     },
     {
      "code": "EF",
      "nom": "Erreur commande montée/descente",
      "famille": "CMD",
-     "note": "أمرا الصعود والنزول جاءا معاً أكثر من 500 ms."
+     "note": "Ordres de montée et de descente présents ensemble pendant plus de 500 ms."
     },
     {
      "code": "EF03",
@@ -837,19 +838,19 @@
      "code": "FrL",
      "nom": "Référence de vitesse absente",
      "famille": "CMD",
-     "note": "أمر الصعود أو النزول جاء قبل اختيار السرعة."
+     "note": "L'ordre de montée ou de descente est arrivé avant la sélection de vitesse."
     },
     {
      "code": "GF",
      "nom": "Défaut de terre",
      "famille": "GF",
-     "note": "التسرب تجاوز 50% من التيار الاسمي."
+     "note": "Le courant de fuite a dépassé 50 % du courant nominal."
     },
     {
      "code": "Hbb",
      "nom": "Safe Disable ouvert",
      "famille": "STO",
-     "note": "المدخل H1-HC مفتوح. تحقق من سلسلة الأمان."
+     "note": "L'entrée H1-HC est ouverte. Vérifier la chaîne de sécurité."
     },
     {
      "code": "HbbF",
@@ -865,7 +866,7 @@
      "code": "oC",
      "nom": "Surintensité",
      "famille": "OC",
-     "note": "قد يحدث أيضاً إذا فتح كونتاكتور المحرك أثناء العمل."
+     "note": "Peut aussi apparaître si le contacteur moteur s'ouvre en marche."
     },
     {
      "code": "oH",
@@ -896,7 +897,7 @@
      "code": "oS",
      "nom": "Survitesse",
      "famille": "OS",
-     "note": "الإعدادات F1-08 وF1-09 وC5."
+     "note": "Réglages F1-08, F1-09 et C5."
     },
     {
      "code": "PF",
@@ -907,7 +908,7 @@
      "code": "PGo",
      "nom": "Codeur déconnecté",
      "famille": "ENC",
-     "note": "تأكد أيضاً أن الفرامل تفتح قبل التسارع (F1-14)."
+     "note": "Vérifier aussi que le frein s'ouvre avant l'accélération (F1-14)."
     },
     {
      "code": "rr",
@@ -918,19 +919,19 @@
      "code": "SE1",
      "nom": "Retour contacteur moteur",
      "famille": "CON",
-     "note": "لم تصل إشارة الكونتاكتور في الزمن S1-10."
+     "note": "Le signal du contacteur n'est pas arrivé dans le temps S1-10."
     },
     {
      "code": "SE2",
      "nom": "Courant de démarrage insuffisant",
      "famille": "CON",
-     "note": "التيار عند الانطلاق أقل من 25% من تيار اللاحمل."
+     "note": "Courant au démarrage inférieur à 25 % du courant à vide."
     },
     {
      "code": "SE3",
      "nom": "Courant de sortie insuffisant",
      "famille": "CON",
-     "note": "التيار أثناء الحركة أقل من 25% من تيار اللاحمل."
+     "note": "Courant en marche inférieur à 25 % du courant à vide."
     },
     {
      "code": "SE4",
@@ -941,7 +942,7 @@
      "code": "Uv1",
      "nom": "Sous-tension DC",
      "famille": "UV",
-     "note": "الحد مضبوط في L2-05."
+     "note": "Le seuil se règle dans L2-05."
     },
     {
      "code": "Uv2",
@@ -957,7 +958,7 @@
      "code": "oPE01",
      "nom": "Capacité variateur incorrecte",
      "famille": "PAR",
-     "note": "صحّح o2-04."
+     "note": "Corriger o2-04."
     },
     {
      "code": "oPE02",
@@ -968,7 +969,7 @@
      "code": "oPE03",
      "nom": "Entrées multifonctions incompatibles",
      "famille": "PAR",
-     "note": "راجع H1-03 إلى H1-08."
+     "note": "Revoir H1-03 à H1-08."
     },
     {
      "code": "oPE08",
@@ -1014,7 +1015,7 @@
      "code": "Er-09",
      "nom": "Auto-réglage : accélération",
      "famille": "TUN",
-     "note": "زد C1-01 وتحقق من L7-01 وL7-02."
+     "note": "Augmenter C1-01 et vérifier L7-01 et L7-02."
     },
     {
      "code": "Er-11",
@@ -1025,7 +1026,7 @@
      "code": "Er-12",
      "nom": "Auto-réglage : détection courant",
      "famille": "TUN",
-     "note": "تأكد من إغلاق كونتاكتور المحرك أثناء العملية."
+     "note": "Vérifier que le contacteur moteur est fermé pendant l'opération."
     },
     {
      "code": "End1",
@@ -1080,13 +1081,13 @@
      "code": "dEv",
      "nom": "Écart de vitesse",
      "famille": "DEV",
-     "note": "الإعدادان F1-10 وF1-11. تأكد من فتح الفرامل."
+     "note": "Réglages F1-10 et F1-11. Vérifier l'ouverture du frein."
     },
     {
      "code": "dv3",
      "nom": "Détection d'inversion",
      "famille": "ENC",
-     "note": "راجع E5-11 وF1-05 وترتيب أطوار المحرك."
+     "note": "Revoir E5-11, F1-05 et l'ordre des phases du moteur."
     },
     {
      "code": "TCF",
@@ -1102,7 +1103,7 @@
      "code": "TCA",
      "nom": "TDCC : alarme câbles",
      "famille": "ROPE",
-     "note": "يجب تبديل الحبال قريباً."
+     "note": "Les câbles sont à remplacer prochainement."
     },
     {
      "code": "TCS",
@@ -1125,21 +1126,24 @@
    "codes": [
     {
      "code": "EOP",
-     "nom": "Error Over Voltage (1)",
+     "nom": "Surtension (1)",
      "famille": "OV",
-     "note": "الحد 840VDC لمغيّر 460V و400VDC لمغيّر 230V. افحص مقاومة الفرملة وترانزستورها."
+     "affiche": "Error Over Voltage",
+     "note": "Seuil : 840 VDC pour un variateur 460 V, 400 VDC pour un 230 V. Contrôler la résistance et le transistor de freinage."
     },
     {
      "code": "EUP",
-     "nom": "Error Under Voltage (2)",
+     "nom": "Sous-tension (2)",
      "famille": "UV",
-     "note": "الحد 240VDC لمغيّر 460V و216VDC لمغيّر 230V."
+     "affiche": "Error Under Voltage",
+     "note": "Seuil : 240 VDC pour un variateur 460 V, 216 VDC pour un 230 V."
     },
     {
      "code": "EOC",
-     "nom": "Error Over Current (4)",
+     "nom": "Surintensité (4)",
      "famille": "OC",
-     "note": "إذا ظهر عند كل انطلاق: تسرب أرضي أو كونتاكتور محرك تالف أو ترانزستور فيه قصر."
+     "affiche": "Error Over Current",
+     "note": "S'il apparaît à chaque démarrage : défaut de terre, contacteur moteur usé ou transistor en court-circuit."
     },
     {
      "code": "EOHI",
@@ -1160,7 +1164,7 @@
      "code": "EOL",
      "nom": "Surcharge (16)",
      "famille": "OLI",
-     "note": "تأكد من فتح الفرامل ومن بيانات المحرك والإنكودر."
+     "note": "Vérifier l'ouverture du frein et les données du moteur et du codeur."
     },
     {
      "code": "EnOH",
@@ -1169,9 +1173,10 @@
     },
     {
      "code": "EdOH",
-     "nom": "Error Motor Overheat (9)",
+     "nom": "Surchauffe moteur (9)",
      "famille": "MOT",
-     "note": "المجس على T1 وT2."
+     "affiche": "Error Motor Overheat",
+     "note": "Sonde raccordée sur T1 et T2."
     },
     {
      "code": "nEdOH",
@@ -1180,38 +1185,42 @@
     },
     {
      "code": "EPU",
-     "nom": "Error Power Unit (12)",
+     "nom": "Défaut de l'unité de puissance (12)",
      "famille": "INT",
-     "note": "يحتاج فحصاً وإصلاحاً من الصانع."
+     "affiche": "Error Power Unit",
+     "note": "Contrôle et réparation par le fabricant."
     },
     {
      "code": "no_PU",
-     "nom": "Power Unit Not Ready (13)",
+     "nom": "Unité de puissance non prête (13)",
      "famille": "INT",
-     "note": "تحقق من الكابل الشريطي بين بطاقة التحكم والقدرة."
+     "affiche": "Power Unit Not Ready",
+     "note": "Vérifier la nappe entre la carte de commande et la puissance."
     },
     {
      "code": "ELSF",
-     "nom": "Error Charge Relay (15)",
-     "famille": "CHG"
+     "nom": "Relais de précharge (15)",
+     "famille": "CHG",
+     "affiche": "Error Charge Relay"
     },
     {
      "code": "nEOL",
      "nom": "Surcharge terminée (17)",
      "famille": "INFO",
-     "note": "يمكن التصفير الآن."
+     "note": "Le réarmement est maintenant possible."
     },
     {
      "code": "EBus",
-     "nom": "Error HSP5 Serial Com. (18)",
+     "nom": "Liaison série HSP5 (18)",
      "famille": "KEY",
-     "note": "تحقق من تركيب لوحة العرض وموصل X6C."
+     "affiche": "Error HSP5 Serial Com.",
+     "note": "Vérifier la console et le connecteur X6C."
     },
     {
      "code": "EOL2",
      "nom": "Surcharge basse vitesse (19)",
      "famille": "OLI",
-     "note": "راجع بيانات المحرك والإنكودر LE02 وLE03 وLE06."
+     "note": "Revoir les données du moteur et du codeur LE02, LE03 et LE06."
     },
     {
      "code": "nEOL2",
@@ -1222,7 +1231,7 @@
      "code": "EOH2",
      "nom": "Protection électronique moteur (30)",
      "famille": "OLM",
-     "note": "راجع LM08 وLM09 وLM11."
+     "note": "Revoir LM08, LM09 et LM11."
     },
     {
      "code": "EEF",
@@ -1231,14 +1240,16 @@
     },
     {
      "code": "EEnC1",
-     "nom": "Error Encoder 1 (32)",
-     "famille": "ENC"
+     "nom": "Défaut du codeur 1 (32)",
+     "famille": "ENC",
+     "affiche": "Error Encoder 1"
     },
     {
      "code": "EENCC",
-     "nom": "Error Encoder Interface (35)",
+     "nom": "Défaut de l'interface codeur (35)",
      "famille": "ENC",
-     "note": "راجع LE12 لمعرفة التفاصيل."
+     "affiche": "Error Encoder Interface",
+     "note": "Voir LE12 pour le détail."
     },
     {
      "code": "EPuci",
@@ -1249,121 +1260,135 @@
      "code": "EPuch",
      "nom": "Unité de puissance changée (50)",
      "famille": "INFO",
-     "note": "تزول تلقائياً."
+     "note": "Disparaît automatiquement."
     },
     {
      "code": "EHyb",
      "nom": "Carte codeur invalide (52)",
      "famille": "ENC",
-     "note": "تحقق من بطاقة الإنكودر ودبابيسها."
+     "note": "Vérifier la carte codeur et ses broches."
     },
     {
      "code": "Ebr",
      "nom": "Courant moteur faible (56)",
      "famille": "CON",
-     "note": "افحص كونتاكتور المحرك وأسلاك المحرك وملفاته."
+     "note": "Contrôler le contacteur moteur, les fils et les enroulements du moteur."
     },
     {
      "code": "EInI",
      "nom": "Initialisation MFC (57)",
      "famille": "INT",
-     "note": "بدّل بطاقة التحكم."
+     "note": "Remplacer la carte de commande."
     },
     {
      "code": "EOS",
      "nom": "Survitesse (58)",
      "famille": "OS",
-     "note": "الحد 110%. راجع LN01 إلى LN03."
+     "note": "Seuil 110 %. Revoir LN01 à LN03."
     },
     {
      "code": "EHybC",
      "nom": "Carte codeur changée (59)",
      "famille": "INFO",
-     "note": "إن لم تختف فأعد إدخال LE01."
+     "note": "Si elle ne disparaît pas, ressaisir LE01."
     },
     {
      "code": "ECdd",
      "nom": "Calcul données moteur (60)",
      "famille": "TUN",
-     "note": "راجع LM01 إلى LM07 وإغلاق كونتاكتور المحرك."
+     "note": "Revoir LM01 à LM07 et la fermeture du contacteur moteur."
     },
     {
      "code": "bbL",
-     "nom": "Base Block (76)",
+     "nom": "Base Block : sortie coupée (76)",
      "famille": "INFO",
-     "note": "نُزع أمر التمكين I7 والتيار ما زال خارجاً."
+     "affiche": "Base Block",
+     "note": "La validation I7 a été retirée alors que le courant sortait encore."
     },
     {
      "code": "150",
-     "nom": "Main Contact Failure",
-     "famille": "CON"
+     "nom": "Défaut du contacteur principal",
+     "famille": "CON",
+     "affiche": "Main Contact Failure"
     },
     {
      "code": "151",
-     "nom": "Brake Switch Failure",
-     "famille": "MBR"
+     "nom": "Défaut du contact de frein",
+     "famille": "MBR",
+     "affiche": "Brake Switch Failure"
     },
     {
      "code": "152",
-     "nom": "Speed Following Error",
+     "nom": "Écart de suivi de vitesse",
      "famille": "DEV",
-     "note": "راجع LX14 وحد العزم."
+     "affiche": "Speed Following Error",
+     "note": "Revoir LX14 et la limite de couple."
     },
     {
      "code": "153",
-     "nom": "Speed Selection Error",
-     "famille": "CMD"
+     "nom": "Erreur de sélection de vitesse",
+     "famille": "CMD",
+     "affiche": "Speed Selection Error"
     },
     {
      "code": "154",
-     "nom": "ETS Input Failure",
+     "nom": "Défaut de l'entrée ETS (ralentissement d'extrémité)",
      "famille": "CMD",
-     "note": "مدخل التباطؤ الطرفي الاضطراري غائب."
+     "affiche": "ETS Input Failure",
+     "note": "L'entrée de ralentissement d'extrémité d'urgence est absente."
     },
     {
      "code": "157",
-     "nom": "Analog Signal Failure",
+     "nom": "Défaut du signal analogique",
      "famille": "CMD",
-     "note": "أمر السرعة التماثلي غائب عند الانطلاق."
+     "affiche": "Analog Signal Failure",
+     "note": "Consigne de vitesse analogique absente au démarrage."
     },
     {
      "code": "158",
-     "nom": "Unintended Movement",
+     "nom": "Mouvement incontrôlé",
      "famille": "MBR",
-     "note": "حركة غير مقصودة بعد التوقف: أوقف المصعد حتى تفحص الفرامل."
+     "affiche": "Unintended Movement",
+     "note": "Mouvement incontrôlé après l'arrêt : arrêter l'ascenseur jusqu'au contrôle du frein."
     },
     {
      "code": "160",
-     "nom": "ESD Input Failure",
+     "nom": "Défaut de l'entrée ESD (ralentissement d'urgence)",
      "famille": "CMD",
-     "note": "مدخل التباطؤ الاضطراري غائب."
+     "affiche": "ESD Input Failure",
+     "note": "L'entrée de ralentissement d'urgence est absente."
     },
     {
      "code": "161",
-     "nom": "Direction Selection Failure",
+     "nom": "Erreur de sélection du sens",
      "famille": "CMD",
-     "note": "الصعود I5 والنزول I6 جاءا معاً."
+     "affiche": "Direction Selection Failure",
+     "note": "Montée I5 et descente I6 présentes ensemble."
     },
     {
      "code": "162",
-     "nom": "Drive Enable Switched Off",
+     "nom": "Validation du variateur coupée en marche",
      "famille": "CMD",
-     "note": "نُزع I7 أثناء الحركة. تحقق من سلسلة الأمان وأقفال الأبواب."
+     "affiche": "Drive Enable Switched Off",
+     "note": "I7 a été retirée en marche. Vérifier la chaîne de sécurité et les serrures de porte."
     },
     {
      "code": "166",
-     "nom": "Serial Command Speed Error",
-     "famille": "CMD"
+     "nom": "Erreur de consigne de vitesse par liaison série",
+     "famille": "CMD",
+     "affiche": "Serial Command Speed Error"
     },
     {
      "code": "168",
-     "nom": "Rotor Learn Deviation",
-     "famille": "ENC"
+     "nom": "Apprentissage du rotor : écart",
+     "famille": "ENC",
+     "affiche": "Rotor Learn Deviation"
     },
     {
      "code": "169",
-     "nom": "Rotor Learn COM",
-     "famille": "ENC"
+     "nom": "Apprentissage du rotor : communication",
+     "famille": "ENC",
+     "affiche": "Rotor Learn COM"
     }
    ]
   },
@@ -1381,202 +1406,240 @@
    "codes": [
     {
      "code": "1 OV",
-     "nom": "Overvoltage",
-     "famille": "OV"
+     "nom": "Surtension",
+     "famille": "OV",
+     "affiche": "Overvoltage"
     },
     {
      "code": "2 UV",
-     "nom": "Undervoltage",
-     "famille": "UV"
+     "nom": "Sous-tension",
+     "famille": "UV",
+     "affiche": "Undervoltage"
     },
     {
      "code": "3 GNDF",
-     "nom": "Ground fault",
-     "famille": "GF"
+     "nom": "Défaut de terre",
+     "famille": "GF",
+     "affiche": "Ground fault"
     },
     {
      "code": "4 OC",
-     "nom": "Overcurrent",
+     "nom": "Surintensité",
      "famille": "OC",
-     "note": "راجع القائمة 17 (منظم التيار)."
+     "affiche": "Overcurrent",
+     "note": "Voir le menu 17 (régulateur de courant)."
     },
     {
      "code": "5 DES",
-     "nom": "Desaturation IGBT",
+     "nom": "Désaturation IGBT",
      "famille": "SC",
-     "note": "افحص أيضاً عزل مقاومة الفرملة."
+     "affiche": "Desaturation IGBT",
+     "note": "Contrôler aussi l'isolement de la résistance de freinage."
     },
     {
      "code": "6 MUV",
-     "nom": "MultiUndervolt",
+     "nom": "Sous-tensions répétées",
      "famille": "UV",
-     "note": "تكرر انخفاض الجهد أكثر من العدد المسموح."
+     "affiche": "MultiUndervolt",
+     "note": "Trop de sous-tensions répétées par rapport au nombre permis."
     },
     {
      "code": "7 MOC",
-     "nom": "MultiOvercurr",
+     "nom": "Surintensités répétées",
      "famille": "OC",
-     "note": "تكرر زيادة التيار خلال 30 ثانية."
+     "affiche": "MultiOvercurr",
+     "note": "Surintensités répétées en moins de 30 secondes."
     },
     {
      "code": "8 MDES",
-     "nom": "MultiDesat",
-     "famille": "SC"
+     "nom": "Désaturations répétées",
+     "famille": "SC",
+     "affiche": "MultiDesat"
     },
     {
      "code": "9 HOT",
-     "nom": "Heatsink OT",
-     "famille": "OH"
+     "nom": "Surchauffe du radiateur",
+     "famille": "OH",
+     "affiche": "Heatsink OT"
     },
     {
      "code": "10 HSOT",
-     "nom": "HeatsinkS OTUT",
+     "nom": "Température du radiateur hors limites",
      "famille": "OH",
-     "note": "حرارة IGBT مرتفعة أو منخفضة جداً."
+     "affiche": "HeatsinkS OTUT",
+     "note": "Température IGBT trop élevée ou trop basse."
     },
     {
      "code": "11 IOT",
-     "nom": "Intake air OT",
-     "famille": "OH"
+     "nom": "Air d'entrée trop chaud",
+     "famille": "OH",
+     "affiche": "Intake air OT"
     },
     {
      "code": "12 MOT",
-     "nom": "Motor OT",
-     "famille": "MOT"
+     "nom": "Surchauffe moteur",
+     "famille": "MOT",
+     "affiche": "Motor OT"
     },
     {
      "code": "13 DOL",
-     "nom": "Drive overload",
-     "famille": "OLI"
+     "nom": "Surcharge du variateur",
+     "famille": "OLI",
+     "affiche": "Drive overload"
     },
     {
      "code": "14 MOL",
-     "nom": "Motor overload",
-     "famille": "OLM"
+     "nom": "Surcharge moteur",
+     "famille": "OLM",
+     "affiche": "Motor overload"
     },
     {
      "code": "15 BOL",
-     "nom": "Bres overload",
-     "famille": "BRK"
+     "nom": "Surcharge de la résistance de freinage",
+     "famille": "BRK",
+     "affiche": "Bres overload"
     },
     {
      "code": "16 PHL",
-     "nom": "Phase loss",
-     "famille": "IPH"
+     "nom": "Perte de phase",
+     "famille": "IPH",
+     "affiche": "Phase loss"
     },
     {
      "code": "17 OPTB",
-     "nom": "Opt Bus fault",
-     "famille": "COM"
+     "nom": "Défaut de la carte bus optionnelle",
+     "famille": "COM",
+     "affiche": "Opt Bus fault"
     },
     {
      "code": "18 OPT1",
-     "nom": "Opt 1 IO fault",
-     "famille": "OPT"
+     "nom": "Défaut de la carte option E/S 1",
+     "famille": "OPT",
+     "affiche": "Opt 1 IO fault"
     },
     {
      "code": "19 OPT2",
-     "nom": "Opt 2 IO fault",
-     "famille": "OPT"
+     "nom": "Défaut de la carte option E/S 2",
+     "famille": "OPT",
+     "affiche": "Opt 2 IO fault"
     },
     {
      "code": "20 OPTE",
-     "nom": "Opt Enc fault",
-     "famille": "OPT"
+     "nom": "Défaut de la carte codeur optionnelle",
+     "famille": "OPT",
+     "affiche": "Opt Enc fault"
     },
     {
      "code": "21 EF",
-     "nom": "External fault",
+     "nom": "Défaut externe",
      "famille": "EXT",
-     "note": "المدخل المبرمج لا يصله 24V."
+     "affiche": "External fault",
+     "note": "L'entrée programmée ne reçoit pas le 24 V."
     },
     {
      "code": "22 SFL",
-     "nom": "Speed fbk loss",
-     "famille": "ENC"
+     "nom": "Perte du retour de vitesse",
+     "famille": "ENC",
+     "affiche": "Speed fbk loss"
     },
     {
      "code": "23 OS",
-     "nom": "Overspeed",
-     "famille": "OS"
+     "nom": "Survitesse",
+     "famille": "OS",
+     "affiche": "Overspeed"
     },
     {
      "code": "24 SRL",
-     "nom": "Speed ref loss",
+     "nom": "Perte de la consigne de vitesse",
      "famille": "DEV",
-     "note": "الفرق أكثر من 100 rpm."
+     "affiche": "Speed ref loss",
+     "note": "Écart supérieur à 100 rpm."
     },
     {
      "code": "26 PRR",
-     "nom": "Power down",
+     "nom": "Puissance non alimentée",
      "famille": "UV",
-     "note": "أُعطي أمر التمكين وجهة القدرة بدون تغذية."
+     "affiche": "Power down",
+     "note": "Validation donnée alors que la puissance n'est pas alimentée."
     },
     {
      "code": "27 PHLO",
-     "nom": "Phaseloss out",
-     "famille": "OPH"
+     "nom": "Perte de phase en sortie",
+     "famille": "OPH",
+     "affiche": "Phaseloss out"
     },
     {
      "code": "28 OVSF",
-     "nom": "OV safety",
-     "famille": "STO"
+     "nom": "Surtension (sécurité)",
+     "famille": "STO",
+     "affiche": "OV safety"
     },
     {
      "code": "29 SF",
-     "nom": "Safety failure",
-     "famille": "STO"
+     "nom": "Défaut du circuit de sécurité",
+     "famille": "STO",
+     "affiche": "Safety failure"
     },
     {
      "code": "30 MOTL",
-     "nom": "Mot phase loss",
-     "famille": "OPH"
+     "nom": "Perte de phase moteur",
+     "famille": "OPH",
+     "affiche": "Mot phase loss"
     },
     {
      "code": "31 ROPC",
-     "nom": "Rope change",
-     "famille": "ROPE"
+     "nom": "Câbles de traction à remplacer",
+     "famille": "ROPE",
+     "affiche": "Rope change"
     },
     {
      "code": "33 PLC1",
-     "nom": "Plc1 à Plc8 fault (33 à 40)",
+     "nom": "Défauts Plc1 à Plc8 de l'application (33 à 40)",
      "famille": "PAR",
-     "note": "المعنى يتعلق بتطبيق المصعد؛ راجع دليل Lift Alarms."
+     "affiche": "Plc1 à Plc8 fault (33 à 40)",
+     "note": "La signification dépend de l'application ascenseur ; voir le manuel Lift Alarms."
     },
     {
      "code": "41 WDT",
-     "nom": "Watchdog",
-     "famille": "INT"
+     "nom": "Chien de garde",
+     "famille": "INT",
+     "affiche": "Watchdog"
     },
     {
      "code": "42 TRAP",
-     "nom": "Trap error",
-     "famille": "INT"
+     "nom": "Erreur système (trap)",
+     "famille": "INT",
+     "affiche": "Trap error"
     },
     {
      "code": "43 SYS",
-     "nom": "System error",
-     "famille": "INT"
+     "nom": "Erreur système",
+     "famille": "INT",
+     "affiche": "System error"
     },
     {
      "code": "44 USR",
-     "nom": "User error",
-     "famille": "INT"
+     "nom": "Erreur utilisateur",
+     "famille": "INT",
+     "affiche": "User error"
     },
     {
      "code": "45 PE",
-     "nom": "Param error",
-     "famille": "PAR"
+     "nom": "Erreur de paramètre",
+     "famille": "PAR",
+     "affiche": "Param error"
     },
     {
      "code": "46 LD",
-     "nom": "Load default",
-     "famille": "PAR"
+     "nom": "Réglages d'usine chargés",
+     "famille": "PAR",
+     "affiche": "Load default"
     },
     {
      "code": "47 PLCE",
-     "nom": "Plc cfg error",
-     "famille": "PAR"
+     "nom": "Erreur de configuration Plc",
+     "famille": "PAR",
+     "affiche": "Plc cfg error"
     }
    ]
   },
@@ -1781,7 +1844,7 @@
      "code": "ENC1D",
      "nom": "Codeur sens inverse",
      "famille": "ENC",
-     "note": "اعكس إشارتي A وB أو غيّر اتجاه الإنكودر في الإعدادات."
+     "note": "Inverser les signaux A et B ou changer le sens du codeur dans les réglages."
     },
     {
      "code": "ENC1Z",
@@ -1826,7 +1889,7 @@
      "code": "0C1",
      "nom": "Surintensité en accélération",
      "famille": "OC",
-     "note": "قد يظهر أيضاً عند قصر أو تسرب أرضي في الخرج."
+     "note": "Peut aussi apparaître avec un court-circuit ou un défaut de terre en sortie."
     },
     {
      "code": "0C2",
@@ -1917,7 +1980,7 @@
      "code": "Er6",
      "nom": "Erreur d'opération",
      "famille": "MBR",
-     "note": "إشارة الفرامل BRKE لا توافق BRKS، أو سرعتان متطابقتان في L11 إلى L18."
+     "note": "Le signal de frein BRKE ne correspond pas à BRKS, ou deux vitesses identiques dans L11 à L18."
     },
     {
      "code": "Er7",
@@ -1948,7 +2011,7 @@
      "code": "P9",
      "nom": "Rupture câble codeur (PG)",
      "famille": "ENC",
-     "note": "يظهر على الشاشة قريباً من Pg."
+     "note": "S'affiche presque comme Pg sur l'écran."
     },
     {
      "code": "ErE",
@@ -1964,7 +2027,7 @@
      "code": "OT",
      "nom": "Surcouple",
      "famille": "LIM",
-     "note": "الإعدادان E34 وE35."
+     "note": "Réglages E34 et E35."
     },
     {
      "code": "dbA",
@@ -2034,13 +2097,13 @@
      "code": "bF-Err",
      "nom": "Surveillance ouverture frein (46)",
      "famille": "MBR",
-     "note": "الزمن مضبوط في P5-05."
+     "note": "Le temps se règle dans P5-05."
     },
     {
      "code": "bF-Loc",
      "nom": "Frein : blocage (47)",
      "famille": "MBR",
-     "note": "تجاوز عدد محاولات P5-06. التصفير لتقني مؤهل فقط."
+     "note": "Nombre d'essais P5-06 dépassé. Réarmement par un technicien qualifié seulement."
     },
     {
      "code": "bUS-01",
@@ -2131,13 +2194,13 @@
      "code": "Ed-Pd",
      "nom": "Câble codeur trop long (30.71)",
      "famille": "ENC",
-     "note": "الحد 100 متر."
+     "note": "Maximum 100 mètres."
     },
     {
      "code": "Enc-CF8",
      "nom": "Type de codeur non choisi (111)",
      "famille": "PAR",
-     "note": "راجع P6-04 وP6-05."
+     "note": "Revoir P6-04 et P6-05."
     },
     {
      "code": "Enc-CL",
@@ -2153,7 +2216,7 @@
      "code": "Enc-PP",
      "nom": "Nombre d'impulsions à 0 (99)",
      "famille": "PAR",
-     "note": "أدخل عدد النبضات في P6-03."
+     "note": "Entrer le nombre d'impulsions dans P6-03."
     },
     {
      "code": "E-trip",
@@ -2214,7 +2277,7 @@
      "code": "Odr-Er",
      "nom": "Ordre de marche incorrect (55)",
      "famille": "CMD",
-     "note": "يجب أن يصل STO والاتجاه قبل أمر السرعة."
+     "note": "STO et le sens de marche doivent arriver avant la consigne de vitesse."
     },
     {
      "code": "O-heat",
@@ -2290,7 +2353,7 @@
      "code": "O-Volt",
      "nom": "Surtension DC (06)",
      "famille": "OV",
-     "note": "تحقق أيضاً من توازن الكابينة مع الثقل المعاكس."
+     "note": "Vérifier aussi l'équilibrage cabine / contrepoids."
     },
     {
      "code": "P-ASY",
@@ -2356,7 +2419,7 @@
      "code": "Sto-F",
      "nom": "Circuit STO (29)",
      "famille": "STO",
-     "note": "الجهد على STO1 وSTO2 يجب أن يكون أكبر من 18V والفرق بينهما أقل من 100 ms."
+     "note": "La tension sur STO1 et STO2 doit dépasser 18 V, avec moins de 100 ms d'écart entre les deux."
     },
     {
      "code": "Sto-L",
@@ -2367,7 +2430,7 @@
      "code": "Sto-S",
      "nom": "État STO (39)",
      "famille": "STO",
-     "note": "راجع P11-24."
+     "note": "Revoir P11-24."
     },
     {
      "code": "th-FLt",
@@ -2378,7 +2441,7 @@
      "code": "UPS-L",
      "nom": "Surcharge UPS (110)",
      "famille": "OLI",
-     "note": "في وضع الإنقاذ؛ راجع P7-04."
+     "note": "En mode secours ; voir P7-04."
     },
     {
      "code": "U-t",
@@ -2389,7 +2452,7 @@
      "code": "U-Volt",
      "nom": "Sous-tension DC (07)",
      "famille": "UV",
-     "note": "عادي إذا ظهر عند قطع الكهرباء فقط."
+     "note": "Normal s'il n'apparaît qu'à la coupure du courant."
     }
    ]
   },
@@ -2407,251 +2470,300 @@
    "codes": [
     {
      "code": "0001",
-     "nom": "Overcurrent",
-     "famille": "OC"
+     "nom": "Surintensité",
+     "famille": "OC",
+     "affiche": "Overcurrent"
     },
     {
      "code": "0002",
-     "nom": "DC overvoltage",
-     "famille": "OV"
+     "nom": "Surtension du bus DC",
+     "famille": "OV",
+     "affiche": "DC overvoltage"
     },
     {
      "code": "0003",
-     "nom": "Device overtemp",
-     "famille": "OH"
+     "nom": "Surchauffe du variateur",
+     "famille": "OH",
+     "affiche": "Device overtemp"
     },
     {
      "code": "0004",
-     "nom": "Short circuit",
-     "famille": "SC"
+     "nom": "Court-circuit",
+     "famille": "SC",
+     "affiche": "Short circuit"
     },
     {
      "code": "0005",
-     "nom": "DC undervoltage",
-     "famille": "UV"
+     "nom": "Sous-tension du bus DC",
+     "famille": "UV",
+     "affiche": "DC undervoltage"
     },
     {
      "code": "0006",
-     "nom": "Earth fault",
-     "famille": "GF"
+     "nom": "Défaut de terre",
+     "famille": "GF",
+     "affiche": "Earth fault"
     },
     {
      "code": "0007",
-     "nom": "Fan fault",
-     "famille": "FAN"
+     "nom": "Défaut du ventilateur",
+     "famille": "FAN",
+     "affiche": "Fan fault"
     },
     {
      "code": "0008",
-     "nom": "IGBT overtemp",
-     "famille": "OH"
+     "nom": "Surchauffe IGBT",
+     "famille": "OH",
+     "affiche": "IGBT overtemp"
     },
     {
      "code": "0009",
-     "nom": "BC wiring",
-     "famille": "BRK"
+     "nom": "Câblage du hacheur de freinage",
+     "famille": "BRK",
+     "affiche": "BC wiring"
     },
     {
      "code": "0010",
-     "nom": "BC short circuit",
-     "famille": "BRK"
+     "nom": "Court-circuit du hacheur de freinage",
+     "famille": "BRK",
+     "affiche": "BC short circuit"
     },
     {
      "code": "0011",
-     "nom": "BC overheat",
-     "famille": "BRK"
+     "nom": "Surchauffe du hacheur de freinage",
+     "famille": "BRK",
+     "affiche": "BC overheat"
     },
     {
      "code": "0012",
-     "nom": "BR overheat",
-     "famille": "BRK"
+     "nom": "Surchauffe de la résistance de freinage",
+     "famille": "BRK",
+     "affiche": "BR overheat"
     },
     {
      "code": "0013",
-     "nom": "Curr meas gain",
-     "famille": "INT"
+     "nom": "Gain de la mesure de courant",
+     "famille": "INT",
+     "affiche": "Curr meas gain"
     },
     {
      "code": "0014",
-     "nom": "Cable cross con",
+     "nom": "Câbles réseau et moteur inversés",
      "famille": "GF",
-     "note": "أسلاك الدخل وكابل المحرك معكوسان، أو تسرب أرضي."
+     "affiche": "Cable cross con",
+     "note": "Câbles d'entrée et de moteur inversés, ou défaut de terre."
     },
     {
      "code": "0015",
-     "nom": "Supply phase",
-     "famille": "IPH"
+     "nom": "Perte de phase réseau",
+     "famille": "IPH",
+     "affiche": "Supply phase"
     },
     {
      "code": "0016",
-     "nom": "Motor phase",
-     "famille": "OPH"
+     "nom": "Perte de phase moteur",
+     "famille": "OPH",
+     "affiche": "Motor phase"
     },
     {
      "code": "0017",
-     "nom": "ID-run fault",
-     "famille": "TUN"
+     "nom": "Échec de l'identification du moteur",
+     "famille": "TUN",
+     "affiche": "ID-run fault"
     },
     {
      "code": "0018",
-     "nom": "Curr U2 meas",
-     "famille": "INT"
+     "nom": "Mesure de courant U2",
+     "famille": "INT",
+     "affiche": "Curr U2 meas"
     },
     {
      "code": "0019",
-     "nom": "Curr V2 meas",
-     "famille": "INT"
+     "nom": "Mesure de courant V2",
+     "famille": "INT",
+     "affiche": "Curr V2 meas"
     },
     {
      "code": "0020",
-     "nom": "Curr W2 meas",
-     "famille": "INT"
+     "nom": "Mesure de courant W2",
+     "famille": "INT",
+     "affiche": "Curr W2 meas"
     },
     {
      "code": "0021",
-     "nom": "STO1 lost",
-     "famille": "STO"
+     "nom": "Canal STO1 perdu",
+     "famille": "STO",
+     "affiche": "STO1 lost"
     },
     {
      "code": "0022",
-     "nom": "STO2 lost",
-     "famille": "STO"
+     "nom": "Canal STO2 perdu",
+     "famille": "STO",
+     "affiche": "STO2 lost"
     },
     {
      "code": "0026",
-     "nom": "Autophasing",
-     "famille": "TUN"
+     "nom": "Calage du codeur (autophasing)",
+     "famille": "TUN",
+     "affiche": "Autophasing"
     },
     {
      "code": "0028",
-     "nom": "PS comm",
-     "famille": "INT"
+     "nom": "Communication avec l'étage de puissance",
+     "famille": "INT",
+     "affiche": "PS comm"
     },
     {
      "code": "0029",
-     "nom": "In choke temp",
-     "famille": "OH"
+     "nom": "Surchauffe de la self d'entrée",
+     "famille": "OH",
+     "affiche": "In choke temp"
     },
     {
      "code": "0030",
-     "nom": "External",
-     "famille": "EXT"
+     "nom": "Défaut externe",
+     "famille": "EXT",
+     "affiche": "External"
     },
     {
      "code": "0031",
-     "nom": "Safe torque off",
-     "famille": "STO"
+     "nom": "Arrêt de sécurité STO",
+     "famille": "STO",
+     "affiche": "Safe torque off"
     },
     {
      "code": "0032",
-     "nom": "Overspeed",
-     "famille": "OS"
+     "nom": "Survitesse",
+     "famille": "OS",
+     "affiche": "Overspeed"
     },
     {
      "code": "0033",
-     "nom": "Brake start torque",
-     "famille": "MBR"
+     "nom": "Couple insuffisant à l'ouverture du frein",
+     "famille": "MBR",
+     "affiche": "Brake start torque"
     },
     {
      "code": "0034",
-     "nom": "Brake not closed",
-     "famille": "MBR"
+     "nom": "Frein non fermé",
+     "famille": "MBR",
+     "affiche": "Brake not closed"
     },
     {
      "code": "0035",
-     "nom": "Brake not open",
-     "famille": "MBR"
+     "nom": "Frein non ouvert",
+     "famille": "MBR",
+     "affiche": "Brake not open"
     },
     {
      "code": "0037",
-     "nom": "NVMEMCORRUPTED",
-     "famille": "MEM"
+     "nom": "Mémoire non volatile corrompue",
+     "famille": "MEM",
+     "affiche": "NVMEMCORRUPTED"
     },
     {
      "code": "0038",
-     "nom": "Option comm loss",
-     "famille": "OPT"
+     "nom": "Perte de communication avec l'option",
+     "famille": "OPT",
+     "affiche": "Option comm loss"
     },
     {
      "code": "0039",
-     "nom": "Encoder 1",
-     "famille": "ENC"
+     "nom": "Codeur 1",
+     "famille": "ENC",
+     "affiche": "Encoder 1"
     },
     {
      "code": "0045",
-     "nom": "Fieldbus comm",
-     "famille": "COM"
+     "nom": "Communication du bus de terrain",
+     "famille": "COM",
+     "affiche": "Fieldbus comm"
     },
     {
      "code": "0047",
-     "nom": "Motor overtemp",
-     "famille": "MOT"
+     "nom": "Surchauffe moteur",
+     "famille": "MOT",
+     "affiche": "Motor overtemp"
     },
     {
      "code": "0049",
-     "nom": "AI supervision",
-     "famille": "AI"
+     "nom": "Supervision des entrées analogiques",
+     "famille": "AI",
+     "affiche": "AI supervision"
     },
     {
      "code": "0050",
-     "nom": "Encoder cable",
-     "famille": "ENC"
+     "nom": "Câble du codeur",
+     "famille": "ENC",
+     "affiche": "Encoder cable"
     },
     {
      "code": "0057",
-     "nom": "Forced trip",
-     "famille": "COM"
+     "nom": "Déclenchement forcé",
+     "famille": "COM",
+     "affiche": "Forced trip"
     },
     {
      "code": "0058",
-     "nom": "Fieldbus par error",
-     "famille": "COM"
+     "nom": "Erreur de paramètre du bus de terrain",
+     "famille": "COM",
+     "affiche": "Fieldbus par error"
     },
     {
      "code": "0061",
-     "nom": "Speed feedback",
-     "famille": "ENC"
+     "nom": "Retour de vitesse",
+     "famille": "ENC",
+     "affiche": "Speed feedback"
     },
     {
      "code": "0067",
-     "nom": "FPGA error 1",
-     "famille": "INT"
+     "nom": "Erreur FPGA 1",
+     "famille": "INT",
+     "affiche": "FPGA error 1"
     },
     {
      "code": "0068",
-     "nom": "FPGA error 2",
-     "famille": "INT"
+     "nom": "Erreur FPGA 2",
+     "famille": "INT",
+     "affiche": "FPGA error 2"
     },
     {
      "code": "0069",
-     "nom": "ADC error",
-     "famille": "INT"
+     "nom": "Erreur du convertisseur ADC",
+     "famille": "INT",
+     "affiche": "ADC error"
     },
     {
      "code": "0210",
-     "nom": "JMU missing",
+     "nom": "Module mémoire JMU absent",
      "famille": "MEM",
-     "note": "تأكد من تركيب وحدة الذاكرة JMU."
+     "affiche": "JMU missing",
+     "note": "Vérifier que le module mémoire JMU est en place."
     },
     {
      "code": "0309",
-     "nom": "Appl loading",
-     "famille": "INT"
+     "nom": "Chargement de l'application",
+     "famille": "INT",
+     "affiche": "Appl loading"
     },
     {
      "code": "0310",
-     "nom": "Userset load",
-     "famille": "PAR"
+     "nom": "Chargement du jeu utilisateur",
+     "famille": "PAR",
+     "affiche": "Userset load"
     },
     {
      "code": "2405",
-     "nom": "Brake slip (alarme)",
+     "nom": "Glissement du frein (alarme)",
      "famille": "MBR",
-     "note": "الفرامل تنزلق: أوقف المصعد وافحص الفرامل."
+     "affiche": "Brake slip",
+     "note": "Le frein glisse : arrêter l'ascenseur et contrôler le frein."
     },
     {
      "code": "2406",
-     "nom": "LVL time over (alarme)",
-     "famille": "CMD"
+     "nom": "Temps de mise à niveau dépassé (alarme)",
+     "famille": "CMD",
+     "affiche": "LVL time over"
     }
    ]
   },
@@ -2671,7 +2783,7 @@
      "code": "Aşırı Akım",
      "nom": "Surintensité (OverCurrent)",
      "famille": "OC",
-     "note": "قد يكون السبب أيضاً نقص طور في الخرج أو إنكودر تالف."
+     "note": "Peut aussi venir d'une phase manquante en sortie ou d'un codeur défectueux."
     },
     {
      "code": "Akım Sensörü",
@@ -2692,13 +2804,13 @@
      "code": "Yüksek Tork",
      "nom": "Couple trop élevé (HighTorque)",
      "famille": "OLM",
-     "note": "محرك محجوز أو جهد دخل ضعيف أو إنكودر أو طور خرج مرتخٍ."
+     "note": "Moteur bloqué, tension d'entrée faible, codeur, ou phase de sortie desserrée."
     },
     {
      "code": "Hız Sapması",
      "nom": "Écart de vitesse (SpeedDeflection)",
      "famille": "DEV",
-     "note": "زمن التسارع قصير أو الحمل ثقيل أو تيار اللاحمل منخفض في الإعدادات."
+     "note": "Accélération trop courte, charge trop lourde ou courant à vide réglé trop bas."
     },
     {
      "code": "Yüksek DC Bara",
@@ -2714,13 +2826,13 @@
      "code": "Motor Yok",
      "nom": "Moteur absent (No Motor)",
      "famille": "OPH",
-     "note": "أو أن قدرة المحرك أقل من 1/20 من قدرة المغيّر."
+     "note": "Ou puissance du moteur inférieure à 1/20 de celle du variateur."
     },
     {
      "code": "D.Hız Yüksek Akım",
      "nom": "Surintensité à basse vitesse",
      "famille": "OC",
-     "note": "راجع جهد الشبكة وبيانات المحرك وزمن التباطؤ."
+     "note": "Revoir la tension réseau, les données du moteur et le temps de décélération."
     },
     {
      "code": "Enkoder Hatası",
@@ -2731,37 +2843,37 @@
      "code": "Dururken A.Akım",
      "nom": "Courant présent à l'arrêt (Stationary Over-Current)",
      "famille": "CMD",
-     "note": "مع محرك متزامن: خفّض زمن إنزال التيار عند التوقف."
+     "note": "Avec un moteur synchrone : réduire le temps de descente du courant à l'arrêt."
     },
     {
      "code": "Çalışır.Ters Yön",
      "nom": "Rotation inverse pendant la marche",
      "famille": "ENC",
-     "note": "ترتيب أطوار الإنكودر لا يوافق المحرك، أو حد التيار منخفض."
+     "note": "L'ordre des phases du codeur ne correspond pas au moteur, ou limite de courant trop basse."
     },
     {
      "code": "Dururken Hız Ters",
      "nom": "Vitesse détectée à l'arrêt",
      "famille": "MBR",
-     "note": "الفرامل مرتخية والكابينة تنزلق: أوقف المصعد وافحص الفرامل."
+     "note": "Frein desserré, la cabine glisse : arrêter l'ascenseur et contrôler le frein."
     },
     {
      "code": "Yanlış.Mot.Fazı",
      "nom": "Ordre des phases moteur incorrect (Wrong Motor Phase)",
      "famille": "PAR",
-     "note": "صحّح توصيل كابل المحرك أو الإعدادات."
+     "note": "Corriger le raccordement du câble moteur ou les réglages."
     },
     {
      "code": "Aynı Yön. Aşırı Hız",
      "nom": "Survitesse, même sens",
      "famille": "OS",
-     "note": "أعد التعرف الآلي (auto-apprentissage) إن كان المحرك متزامناً."
+     "note": "Refaire l'auto-apprentissage si le moteur est synchrone."
     },
     {
      "code": "T.Yönde A.Hız",
      "nom": "Survitesse, sens inverse",
      "famille": "OS",
-     "note": "أعد التعرف الآلي (auto-apprentissage) إن كان المحرك متزامناً."
+     "note": "Refaire l'auto-apprentissage si le moteur est synchrone."
     },
     {
      "code": "Motor Yönü Ters",
@@ -2772,7 +2884,7 @@
      "code": "Enkoder Hab. Hata",
      "nom": "Communication codeur",
      "famille": "ENC",
-     "note": "أعد التعرف الآلي للإنكودر بعد فحص الأسلاك."
+     "note": "Refaire l'auto-apprentissage du codeur après contrôle du câblage."
     },
     {
      "code": "Motor Kısa Devre",
@@ -2793,7 +2905,7 @@
      "code": "Hatali Enkoder",
      "nom": "Codeur : angle non appris (Faulty Encoder)",
      "famille": "TUN",
-     "note": "قم بالتعرف الآلي للإنكودر."
+     "note": "Faire l'auto-apprentissage du codeur."
     },
     {
      "code": "Motor Asırı Akım",
@@ -2819,7 +2931,7 @@
      "code": "Yüksek H.A.Akım",
      "nom": "Surintensité à haute vitesse",
      "famille": "OC",
-     "note": "راجع جهد الشبكة وبيانات المحرك والإنكودر."
+     "note": "Revoir la tension réseau, les données du moteur et le codeur."
     },
     {
      "code": "Topraklama Koruma",
@@ -2845,13 +2957,13 @@
      "code": "Anlık Aşırı Akım",
      "nom": "Surintensité instantanée à l'arrêt (Sudden Over Current)",
      "famille": "INT",
-     "note": "تيار عالٍ في الخرج والمغيّر متوقف: الدليل يطلب فحصاً من مختص."
+     "note": "Courant élevé en sortie variateur arrêté : le manuel demande le contrôle d'un spécialiste."
     },
     {
      "code": "Giriş Faz Hatası",
      "nom": "Chute de tension d'entrée en marche (Input Phase Error)",
      "famille": "CHG",
-     "note": "التغذية ضعيفة أو ريليه الشحن تالف."
+     "note": "Alimentation faible ou relais de précharge défectueux."
     }
    ]
   },
@@ -2871,19 +2983,19 @@
      "code": "1",
      "nom": "Communication (console / clavier)",
      "famille": "KEY",
-     "note": "كابل لوحة العرض قد يكون مفصولاً. أطفئ المغيّر ثم شغّله."
+     "note": "Le câble de la console est peut-être débranché. Éteindre puis rallumer le variateur."
     },
     {
      "code": "2",
      "nom": "Communication (console / clavier)",
      "famille": "KEY",
-     "note": "كابل لوحة العرض قد يكون مفصولاً. أطفئ المغيّر ثم شغّله."
+     "note": "Le câble de la console est peut-être débranché. Éteindre puis rallumer le variateur."
     },
     {
      "code": "3",
      "nom": "Communication (console / clavier)",
      "famille": "KEY",
-     "note": "كابل لوحة العرض قد يكون مفصولاً. أطفئ المغيّر ثم شغّله."
+     "note": "Le câble de la console est peut-être débranché. Éteindre puis rallumer le variateur."
     },
     {
      "code": "20",
@@ -2959,13 +3071,13 @@
      "code": "34",
      "nom": "Vitesse non nulle à l'arrêt",
      "famille": "MBR",
-     "note": "تحقق من الفرامل أولاً."
+     "note": "Vérifier d'abord le frein."
     },
     {
      "code": "35",
      "nom": "Ordre des phases moteur incorrect",
      "famille": "PAR",
-     "note": "صحّح توصيل كابل المحرك أو الإعدادات."
+     "note": "Corriger le raccordement du câble moteur ou les réglages."
     },
     {
      "code": "36",
@@ -2991,7 +3103,7 @@
      "code": "40",
      "nom": "Surintensité abc (instantanée)",
      "famille": "OC",
-     "note": "قد يكون طور من المحرك متصلاً بالأرض."
+     "note": "Une phase du moteur est peut-être à la terre."
     },
     {
      "code": "41",
@@ -3017,7 +3129,7 @@
      "code": "45",
      "nom": "Codeur : auto-apprentissage non fait",
      "famille": "TUN",
-     "note": "قم بالتعرف الآلي للإنكودر."
+     "note": "Faire l'auto-apprentissage du codeur."
     },
     {
      "code": "46",
@@ -3093,19 +3205,19 @@
      "code": "63",
      "nom": "Chute de tension pendant la marche",
      "famille": "CHG",
-     "note": "التغذية ضعيفة أو ريليه الشحن تالف."
+     "note": "Alimentation faible ou relais de précharge défectueux."
     },
     {
      "code": "64",
      "nom": "Surintensité",
      "famille": "OC",
-     "note": "الدليل يحيل على خطوات الأعطال 40 إلى 46."
+     "note": "Le manuel renvoie aux étapes des défauts 40 à 46."
     },
     {
      "code": "65",
      "nom": "Surintensité",
      "famille": "OC",
-     "note": "الدليل يحيل على خطوات الأعطال 40 إلى 46."
+     "note": "Le manuel renvoie aux étapes des défauts 40 à 46."
     }
    ]
   },
@@ -3125,7 +3237,7 @@
      "code": "1",
      "nom": "Module de puissance",
      "famille": "SC",
-     "note": "قصر في الخرج أو تغذية الوحدة أو حرارة المحيط."
+     "note": "Court-circuit en sortie, alimentation du module ou température ambiante."
     },
     {
      "code": "2",
@@ -3171,13 +3283,13 @@
      "code": "10",
      "nom": "Perte de phase de sortie",
      "famille": "OPH",
-     "note": "يظهر أيضاً إذا كانت قدرة المحرك أقل من 1/20 من قدرة المغيّر."
+     "note": "Apparaît aussi si la puissance du moteur est inférieure à 1/20 de celle du variateur."
     },
     {
      "code": "11",
      "nom": "Surintensité / surcharge moteur",
      "famille": "OLM",
-     "note": "تيار المحرك تجاوز 150% لمدة دقيقة."
+     "note": "Le courant du moteur a dépassé 150 % pendant une minute."
     },
     {
      "code": "12",
@@ -3193,13 +3305,13 @@
      "code": "14",
      "nom": "Vitesse inverse pendant la marche",
      "famille": "ENC",
-     "note": "ترتيب أطوار المحرك لا يوافق الإنكودر."
+     "note": "L'ordre des phases du moteur ne correspond pas au codeur."
     },
     {
      "code": "15",
      "nom": "Vitesse détectée sans ordre de marche",
      "famille": "MBR",
-     "note": "الفرامل مرتخية والمصعد ينزلق، أو اهتزاز في الإنكودر."
+     "note": "Frein desserré et ascenseur qui glisse, ou vibration du codeur."
     }
    ]
   },
@@ -3219,37 +3331,37 @@
      "code": "OC1",
      "nom": "Surintensité en accélération",
      "famille": "OC",
-     "note": "قد يكون السبب أن الفرامل لم تفتح، أو انقطاع سلسلة الأمان أو قفل باب أثناء الحركة."
+     "note": "Possible aussi : frein resté fermé, ou chaîne de sécurité ou serrure coupée en marche."
     },
     {
      "code": "OC2",
      "nom": "Surintensité en décélération",
      "famille": "OC",
-     "note": "قد يكون السبب أن الفرامل لم تفتح، أو انقطاع سلسلة الأمان أو قفل باب أثناء الحركة."
+     "note": "Possible aussi : frein resté fermé, ou chaîne de sécurité ou serrure coupée en marche."
     },
     {
      "code": "OC3",
      "nom": "Surintensité à vitesse constante",
      "famille": "OC",
-     "note": "قد يكون السبب أن الفرامل لم تفتح، أو انقطاع سلسلة الأمان أو قفل باب أثناء الحركة."
+     "note": "Possible aussi : frein resté fermé, ou chaîne de sécurité ou serrure coupée en marche."
     },
     {
      "code": "OU1",
      "nom": "Surtension en accélération",
      "famille": "OV",
-     "note": "تحقق أيضاً من ثقل الموازنة."
+     "note": "Vérifier aussi la masse du contrepoids."
     },
     {
      "code": "OU2",
      "nom": "Surtension en décélération",
      "famille": "OV",
-     "note": "تحقق أيضاً من ثقل الموازنة."
+     "note": "Vérifier aussi la masse du contrepoids."
     },
     {
      "code": "OU3",
      "nom": "Surtension à vitesse constante",
      "famille": "OV",
-     "note": "تحقق أيضاً من ثقل الموازنة."
+     "note": "Vérifier aussi la masse du contrepoids."
     },
     {
      "code": "LU",
@@ -3280,31 +3392,31 @@
      "code": "OH4",
      "nom": "Surchauffe moteur (PTC)",
      "famille": "MOT",
-     "note": "الإعداد H26."
+     "note": "Réglage H26."
     },
     {
      "code": "PG",
      "nom": "Défaut codeur",
      "famille": "ENC",
-     "note": "قد تكون الفرامل مغلقة أو المحرك محجوزاً."
+     "note": "Le frein est peut-être fermé ou le moteur bloqué."
     },
     {
      "code": "ErE",
      "nom": "Écart de vitesse",
      "famille": "DEV",
-     "note": "الإعدادات L90 وL91 وL92 ودقة الإنكودر L02."
+     "note": "Réglages L90, L91, L92 et résolution du codeur L02."
     },
     {
      "code": "OL1",
      "nom": "Surcharge moteur 1",
      "famille": "OLM",
-     "note": "الإعدادات F10 إلى F12."
+     "note": "Réglages F10 à F12."
     },
     {
      "code": "OLU",
      "nom": "Surcharge variateur",
      "famille": "OLI",
-     "note": "الإعدادان F09 وF26."
+     "note": "Réglages F09 et F26."
     },
     {
      "code": "Er1",
@@ -3335,7 +3447,7 @@
      "code": "Er6",
      "nom": "Erreur d'opération",
      "famille": "MBR",
-     "note": "راجع سرعات L11 إلى L18، وإشارة الفرامل BRKE والزمن L84."
+     "note": "Revoir les vitesses L11 à L18, le signal de frein BRKE et le temps L84."
     },
     {
      "code": "Er7",
@@ -3351,7 +3463,7 @@
      "code": "OS",
      "nom": "Survitesse",
      "famille": "OS",
-     "note": "السرعة تجاوزت 1.2 مرة F03. راجع P01 وL02."
+     "note": "La vitesse a dépassé 1,2 fois F03. Revoir P01 et L02."
     }
    ]
   },
@@ -3536,7 +3648,7 @@
      "code": "PoFF",
      "nom": "Coupure d'alimentation",
      "famille": "UV",
-     "note": "عادي عند قطع الكهرباء."
+     "note": "Normal à la coupure du courant."
     }
    ]
   },
@@ -3721,7 +3833,7 @@
      "code": "PoFF",
      "nom": "Coupure d'alimentation",
      "famille": "UV",
-     "note": "عادي عند قطع الكهرباء."
+     "note": "Normal à la coupure du courant."
     }
    ]
   },
@@ -3906,7 +4018,7 @@
      "code": "PoFF",
      "nom": "Coupure d'alimentation",
      "famille": "UV",
-     "note": "عادي عند قطع الكهرباء."
+     "note": "Normal à la coupure du courant."
     },
     {
      "code": "ENC1O",
@@ -3930,8 +4042,9 @@
     },
     {
      "code": "STO",
-     "nom": "Safe torque off",
-     "famille": "STO"
+     "nom": "Arrêt de sécurité STO",
+     "famille": "STO",
+     "affiche": "Safe torque off"
     },
     {
      "code": "STL1",
@@ -3947,13 +4060,13 @@
      "code": "STL3",
      "nom": "Circuit STO interne",
      "famille": "INT",
-     "note": "بدّل بطاقة التحكم."
+     "note": "Remplacer la carte de commande."
     },
     {
      "code": "CrCE",
      "nom": "CRC mémoire flash",
      "famille": "INT",
-     "note": "بدّل بطاقة التحكم."
+     "note": "Remplacer la carte de commande."
     },
     {
      "code": "E-Err",
@@ -4043,13 +4156,13 @@
      "code": "F1",
      "nom": "Surintensité",
      "famille": "OC",
-     "note": "راجع P0307 وP0350 وP1120 وP1312."
+     "note": "Revoir P0307, P0350, P1120 et P1312."
     },
     {
      "code": "F2",
      "nom": "Surtension",
      "famille": "OV",
-     "note": "زد P1121 وفعّل P1240."
+     "note": "Augmenter P1121 et activer P1240."
     },
     {
      "code": "F3",
@@ -4090,7 +4203,7 @@
      "code": "F23",
      "nom": "Ondulation courant de sortie",
      "famille": "OPH",
-     "note": "راجع P0296 واهتزاز المحرك."
+     "note": "Revoir P0296 et les oscillations du moteur."
     },
     {
      "code": "F26",
@@ -4101,19 +4214,19 @@
      "code": "F35",
      "nom": "Trop de redémarrages automatiques",
      "famille": "LIM",
-     "note": "راجع P1211 وابحث عن العطل الأصلي."
+     "note": "Revoir P1211 et chercher le défaut d'origine."
     },
     {
      "code": "F41",
      "nom": "Identification moteur",
      "famille": "TUN",
-     "note": "راجع P0304 إلى P0311 وتوصيل النجمة أو المثلث."
+     "note": "Revoir P0304 à P0311 et le couplage étoile ou triangle."
     },
     {
      "code": "F51",
      "nom": "EEPROM paramètres",
      "famille": "MEM",
-     "note": "إعدادات المصنع: P0970."
+     "note": "Réglages d'usine : P0970."
     },
     {
      "code": "F52",
@@ -4129,7 +4242,7 @@
      "code": "F61",
      "nom": "Clonage carte SD échoué",
      "famille": "MEM",
-     "note": "استعمل بطاقة FAT16 أو FAT32."
+     "note": "Utiliser une carte FAT16 ou FAT32."
     },
     {
      "code": "F62",
@@ -4145,7 +4258,7 @@
      "code": "F64",
      "nom": "Clonage automatique au démarrage",
      "famille": "PAR",
-     "note": "أزل البطاقة أو ضع P8458 = 0."
+     "note": "Retirer la carte ou mettre P8458 = 0."
     },
     {
      "code": "F70",
@@ -4171,12 +4284,13 @@
      "code": "F85",
      "nom": "Défaut externe",
      "famille": "EXT",
-     "note": "راجع P2106."
+     "note": "Revoir P2106."
     },
     {
      "code": "F100",
-     "nom": "Watchdog",
-     "famille": "INT"
+     "nom": "Chien de garde",
+     "famille": "INT",
+     "affiche": "Watchdog"
     },
     {
      "code": "F101",
@@ -4192,13 +4306,13 @@
      "code": "F221",
      "nom": "Retour PID sous le minimum",
      "famille": "PID",
-     "note": "راجع P2268."
+     "note": "Revoir P2268."
     },
     {
      "code": "F222",
      "nom": "Retour PID au-dessus du maximum",
      "famille": "PID",
-     "note": "راجع P2267."
+     "note": "Revoir P2267."
     },
     {
      "code": "F350",
@@ -4214,13 +4328,13 @@
      "code": "F410",
      "nom": "Protection cavitation",
      "famille": "PID",
-     "note": "راجع P2361."
+     "note": "Revoir P2361."
     },
     {
      "code": "F452",
      "nom": "Surveillance de charge",
      "famille": "UL",
-     "note": "راجع P2182 إلى P2192."
+     "note": "Revoir P2182 à P2192."
     },
     {
      "code": "A501",
@@ -4343,449 +4457,537 @@
    "codes": [
     {
      "code": "1080",
-     "nom": "Backup/Restore timeout",
-     "famille": "KEY"
+     "nom": "Délai de sauvegarde / restauration dépassé",
+     "famille": "KEY",
+     "affiche": "Backup/Restore timeout"
     },
     {
      "code": "1081",
-     "nom": "Rating ID fault",
-     "famille": "INT"
+     "nom": "Identification du calibre erronée",
+     "famille": "INT",
+     "affiche": "Rating ID fault"
     },
     {
      "code": "2281",
-     "nom": "Calibration courant",
+     "nom": "Étalonnage de la mesure de courant",
      "famille": "INT",
-     "note": "أعد المعايرة من 99.13."
+     "affiche": "Calibration courant",
+     "note": "Refaire l'étalonnage depuis 99.13."
     },
     {
      "code": "2310",
-     "nom": "Overcurrent",
-     "famille": "OC"
+     "nom": "Surintensité",
+     "famille": "OC",
+     "affiche": "Overcurrent"
     },
     {
      "code": "2330",
-     "nom": "Earth leakage",
-     "famille": "GF"
+     "nom": "Fuite à la terre",
+     "famille": "GF",
+     "affiche": "Earth leakage"
     },
     {
      "code": "2340",
-     "nom": "Short circuit",
-     "famille": "SC"
+     "nom": "Court-circuit",
+     "famille": "SC",
+     "affiche": "Short circuit"
     },
     {
      "code": "2381",
-     "nom": "IGBT overload",
-     "famille": "OLI"
+     "nom": "Surcharge IGBT",
+     "famille": "OLI",
+     "affiche": "IGBT overload"
     },
     {
      "code": "3130",
-     "nom": "Input phase loss",
-     "famille": "IPH"
+     "nom": "Perte de phase réseau",
+     "famille": "IPH",
+     "affiche": "Input phase loss"
     },
     {
      "code": "3181",
-     "nom": "Wiring or earth fault",
+     "nom": "Erreur de câblage ou défaut de terre",
      "famille": "GF",
-     "note": "قد تكون أسلاك الدخل والمحرك معكوسة."
+     "affiche": "Wiring or earth fault",
+     "note": "Câbles d'entrée et de moteur peut-être inversés."
     },
     {
      "code": "3210",
-     "nom": "DC link overvoltage",
-     "famille": "OV"
+     "nom": "Surtension du bus DC",
+     "famille": "OV",
+     "affiche": "DC link overvoltage"
     },
     {
      "code": "3220",
-     "nom": "DC link undervoltage",
-     "famille": "UV"
+     "nom": "Sous-tension du bus DC",
+     "famille": "UV",
+     "affiche": "DC link undervoltage"
     },
     {
      "code": "3381",
-     "nom": "Output phase loss",
-     "famille": "OPH"
+     "nom": "Perte de phase moteur",
+     "famille": "OPH",
+     "affiche": "Output phase loss"
     },
     {
      "code": "4110",
-     "nom": "Control board temperature",
-     "famille": "OH"
+     "nom": "Température de la carte de commande",
+     "famille": "OH",
+     "affiche": "Control board temperature"
     },
     {
      "code": "4210",
-     "nom": "IGBT overtemperature",
-     "famille": "OH"
+     "nom": "Surchauffe IGBT",
+     "famille": "OH",
+     "affiche": "IGBT overtemperature"
     },
     {
      "code": "4290",
-     "nom": "Cooling",
-     "famille": "OH"
+     "nom": "Refroidissement insuffisant",
+     "famille": "OH",
+     "affiche": "Cooling"
     },
     {
      "code": "42F1",
-     "nom": "IGBT temperature",
-     "famille": "OH"
+     "nom": "Température IGBT",
+     "famille": "OH",
+     "affiche": "IGBT temperature"
     },
     {
      "code": "4310",
-     "nom": "Excess temperature",
-     "famille": "OH"
+     "nom": "Température excessive",
+     "famille": "OH",
+     "affiche": "Excess temperature"
     },
     {
      "code": "4380",
-     "nom": "Excess temperature difference",
-     "famille": "OH"
+     "nom": "Écart de température excessif",
+     "famille": "OH",
+     "affiche": "Excess temperature difference"
     },
     {
      "code": "4981",
-     "nom": "External temperature 1",
+     "nom": "Température externe 1",
      "famille": "MOT",
-     "note": "راجع 35.02."
+     "affiche": "External temperature 1",
+     "note": "Revoir 35.02."
     },
     {
      "code": "4982",
-     "nom": "External temperature 2",
+     "nom": "Température externe 2",
      "famille": "MOT",
-     "note": "راجع 35.03."
+     "affiche": "External temperature 2",
+     "note": "Revoir 35.03."
     },
     {
      "code": "4990",
-     "nom": "CPTC-02 not found",
-     "famille": "OPT"
+     "nom": "Module CPTC-02 introuvable",
+     "famille": "OPT",
+     "affiche": "CPTC-02 not found"
     },
     {
      "code": "4991",
-     "nom": "Safe motor temperature",
-     "famille": "MOT"
+     "nom": "Température moteur (sécurité)",
+     "famille": "MOT",
+     "affiche": "Safe motor temperature"
     },
     {
      "code": "5080",
-     "nom": "Fan",
-     "famille": "FAN"
+     "nom": "Ventilateur",
+     "famille": "FAN",
+     "affiche": "Fan"
     },
     {
      "code": "5081",
-     "nom": "Auxiliary fan broken",
-     "famille": "FAN"
+     "nom": "Ventilateur auxiliaire en panne",
+     "famille": "FAN",
+     "affiche": "Auxiliary fan broken"
     },
     {
      "code": "5090",
-     "nom": "STO hardware failure",
-     "famille": "STO"
+     "nom": "Défaut matériel STO",
+     "famille": "STO",
+     "affiche": "STO hardware failure"
     },
     {
      "code": "5091",
-     "nom": "Safe torque off",
-     "famille": "STO"
+     "nom": "Arrêt de sécurité STO",
+     "famille": "STO",
+     "affiche": "Safe torque off"
     },
     {
      "code": "5092",
-     "nom": "PU logic error",
-     "famille": "INT"
+     "nom": "Erreur logique de l'unité de puissance",
+     "famille": "INT",
+     "affiche": "PU logic error"
     },
     {
      "code": "5093",
-     "nom": "Rating ID mismatch",
-     "famille": "INT"
+     "nom": "Calibre non concordant",
+     "famille": "INT",
+     "affiche": "Rating ID mismatch"
     },
     {
      "code": "5094",
-     "nom": "Measurement circuit temperature",
-     "famille": "INT"
+     "nom": "Circuit de mesure : température",
+     "famille": "INT",
+     "affiche": "Measurement circuit temperature"
     },
     {
      "code": "5089",
-     "nom": "SMT circuit malfunction",
-     "famille": "STO"
+     "nom": "Défaut du circuit SMT",
+     "famille": "STO",
+     "affiche": "SMT circuit malfunction"
     },
     {
      "code": "5098",
-     "nom": "I/O communication loss",
-     "famille": "INT"
+     "nom": "Perte de communication des E/S",
+     "famille": "INT",
+     "affiche": "I/O communication loss"
     },
     {
      "code": "50A0",
-     "nom": "Fan stuck",
-     "famille": "FAN"
+     "nom": "Ventilateur bloqué",
+     "famille": "FAN",
+     "affiche": "Fan stuck"
     },
     {
      "code": "5681",
-     "nom": "PU communication",
-     "famille": "INT"
+     "nom": "Communication avec l'unité de puissance",
+     "famille": "INT",
+     "affiche": "PU communication"
     },
     {
      "code": "5682",
-     "nom": "Power unit lost",
-     "famille": "INT"
+     "nom": "Unité de puissance perdue",
+     "famille": "INT",
+     "affiche": "Power unit lost"
     },
     {
      "code": "5691",
-     "nom": "Measurement circuit ADC",
-     "famille": "INT"
+     "nom": "Circuit de mesure : ADC",
+     "famille": "INT",
+     "affiche": "Measurement circuit ADC"
     },
     {
      "code": "5692",
-     "nom": "PU board powerfail",
-     "famille": "PSU"
+     "nom": "Alimentation de la carte de puissance",
+     "famille": "PSU",
+     "affiche": "PU board powerfail"
     },
     {
      "code": "5693",
-     "nom": "Measurement circuit DFF",
-     "famille": "INT"
+     "nom": "Circuit de mesure : DFF",
+     "famille": "INT",
+     "affiche": "Measurement circuit DFF"
     },
     {
      "code": "5697",
-     "nom": "Charging feedback",
-     "famille": "CHG"
+     "nom": "Retour du circuit de précharge",
+     "famille": "CHG",
+     "affiche": "Charging feedback"
     },
     {
      "code": "5698",
-     "nom": "Unknown PU fault",
-     "famille": "INT"
+     "nom": "Défaut inconnu de l'unité de puissance",
+     "famille": "INT",
+     "affiche": "Unknown PU fault"
     },
     {
      "code": "6181",
-     "nom": "FPGA version incompatible",
-     "famille": "INT"
+     "nom": "Version FPGA incompatible",
+     "famille": "INT",
+     "affiche": "FPGA version incompatible"
     },
     {
      "code": "6200",
-     "nom": "Checksum mismatch",
-     "famille": "PAR"
+     "nom": "Somme de contrôle erronée",
+     "famille": "PAR",
+     "affiche": "Checksum mismatch"
     },
     {
      "code": "6306",
-     "nom": "FBA A mapping file",
-     "famille": "INT"
+     "nom": "Fichier de configuration du bus FBA A",
+     "famille": "INT",
+     "affiche": "FBA A mapping file"
     },
     {
      "code": "6481",
-     "nom": "Task overload",
-     "famille": "INT"
+     "nom": "Surcharge du processeur (tâche)",
+     "famille": "INT",
+     "affiche": "Task overload"
     },
     {
      "code": "6487",
-     "nom": "Stack overflow",
-     "famille": "INT"
+     "nom": "Dépassement de pile logicielle",
+     "famille": "INT",
+     "affiche": "Stack overflow"
     },
     {
      "code": "64A1",
-     "nom": "Internal file load",
-     "famille": "INT"
+     "nom": "Chargement d'un fichier interne",
+     "famille": "INT",
+     "affiche": "Internal file load"
     },
     {
      "code": "64A4",
-     "nom": "Rating ID fault",
-     "famille": "INT"
+     "nom": "Identification du calibre erronée",
+     "famille": "INT",
+     "affiche": "Rating ID fault"
     },
     {
      "code": "64A6",
-     "nom": "Adaptive program",
-     "famille": "PAR"
+     "nom": "Programme adaptatif",
+     "famille": "PAR",
+     "affiche": "Adaptive program"
     },
     {
      "code": "64B1",
-     "nom": "Internal SSW fault",
-     "famille": "INT"
+     "nom": "Défaut logiciel interne",
+     "famille": "INT",
+     "affiche": "Internal SSW fault"
     },
     {
      "code": "64B2",
-     "nom": "User set fault",
-     "famille": "PAR"
+     "nom": "Défaut du jeu de paramètres utilisateur",
+     "famille": "PAR",
+     "affiche": "User set fault"
     },
     {
      "code": "64B3",
-     "nom": "Macro parameterization",
-     "famille": "PAR"
+     "nom": "Paramétrage de la macro",
+     "famille": "PAR",
+     "affiche": "Macro parameterization"
     },
     {
      "code": "64E1",
-     "nom": "Kernel overload",
-     "famille": "INT"
+     "nom": "Surcharge du noyau logiciel",
+     "famille": "INT",
+     "affiche": "Kernel overload"
     },
     {
      "code": "6581",
-     "nom": "Parameter system",
+     "nom": "Système de paramètres",
      "famille": "MEM",
-     "note": "جرّب الحفظ بالإعداد 96.07."
+     "affiche": "Parameter system",
+     "note": "Essayer la sauvegarde avec 96.07."
     },
     {
      "code": "6591",
-     "nom": "Backup/Restore timeout",
-     "famille": "KEY"
+     "nom": "Délai de sauvegarde / restauration dépassé",
+     "famille": "KEY",
+     "affiche": "Backup/Restore timeout"
     },
     {
      "code": "65A1",
-     "nom": "FBA A parameter conflict",
-     "famille": "COM"
+     "nom": "Conflit de paramètres du bus FBA A",
+     "famille": "COM",
+     "affiche": "FBA A parameter conflict"
     },
     {
      "code": "6681",
-     "nom": "EFB comm loss",
-     "famille": "COM"
+     "nom": "Perte de communication du bus intégré EFB",
+     "famille": "COM",
+     "affiche": "EFB comm loss"
     },
     {
      "code": "6682",
-     "nom": "EFB config file",
-     "famille": "COM"
+     "nom": "Fichier de configuration du bus intégré EFB",
+     "famille": "COM",
+     "affiche": "EFB config file"
     },
     {
      "code": "6683",
-     "nom": "EFB invalid parameterization",
+     "nom": "Paramétrage du bus intégré EFB incorrect",
      "famille": "COM",
-     "note": "راجع المجموعة 58."
+     "affiche": "EFB invalid parameterization",
+     "note": "Revoir le groupe 58."
     },
     {
      "code": "6684",
-     "nom": "EFB load fault",
-     "famille": "COM"
+     "nom": "Chargement du bus intégré EFB",
+     "famille": "COM",
+     "affiche": "EFB load fault"
     },
     {
      "code": "7081",
-     "nom": "Control panel loss",
-     "famille": "KEY"
+     "nom": "Perte de la console",
+     "famille": "KEY",
+     "affiche": "Control panel loss"
     },
     {
      "code": "7082",
-     "nom": "I/O module comm loss",
-     "famille": "OPT"
+     "nom": "Perte de communication du module E/S",
+     "famille": "OPT",
+     "affiche": "I/O module comm loss"
     },
     {
      "code": "7085",
-     "nom": "Incompatible option module",
-     "famille": "OPT"
+     "nom": "Module option incompatible",
+     "famille": "OPT",
+     "affiche": "Incompatible option module"
     },
     {
      "code": "7086",
-     "nom": "AI overvoltage",
-     "famille": "AI"
+     "nom": "Tension trop élevée sur l'entrée analogique",
+     "famille": "AI",
+     "affiche": "AI overvoltage"
     },
     {
      "code": "7121",
-     "nom": "Motor stall",
-     "famille": "STL"
+     "nom": "Calage du moteur",
+     "famille": "STL",
+     "affiche": "Motor stall"
     },
     {
      "code": "7122",
-     "nom": "Motor overload",
-     "famille": "OLM"
+     "nom": "Surcharge moteur",
+     "famille": "OLM",
+     "affiche": "Motor overload"
     },
     {
      "code": "7181",
-     "nom": "Brake resistor",
-     "famille": "BRK"
+     "nom": "Résistance de freinage",
+     "famille": "BRK",
+     "affiche": "Brake resistor"
     },
     {
      "code": "7183",
-     "nom": "BR excess temperature",
-     "famille": "BRK"
+     "nom": "Surchauffe de la résistance de freinage",
+     "famille": "BRK",
+     "affiche": "BR excess temperature"
     },
     {
      "code": "7191",
-     "nom": "BC short circuit",
-     "famille": "BRK"
+     "nom": "Court-circuit du hacheur de freinage",
+     "famille": "BRK",
+     "affiche": "BC short circuit"
     },
     {
      "code": "7192",
-     "nom": "BC IGBT excess temperature",
-     "famille": "BRK"
+     "nom": "Surchauffe IGBT du hacheur de freinage",
+     "famille": "BRK",
+     "affiche": "BC IGBT excess temperature"
     },
     {
      "code": "7310",
-     "nom": "Overspeed",
-     "famille": "OS"
+     "nom": "Survitesse",
+     "famille": "OS",
+     "affiche": "Overspeed"
     },
     {
      "code": "73B0",
-     "nom": "Emergency ramp failed",
-     "famille": "LIM"
+     "nom": "Échec de la rampe d'urgence",
+     "famille": "LIM",
+     "affiche": "Emergency ramp failed"
     },
     {
      "code": "73F0",
-     "nom": "Overfrequency",
-     "famille": "OS"
+     "nom": "Fréquence trop élevée",
+     "famille": "OS",
+     "affiche": "Overfrequency"
     },
     {
      "code": "7510",
-     "nom": "FBA A communication",
-     "famille": "COM"
+     "nom": "Communication du bus FBA A",
+     "famille": "COM",
+     "affiche": "FBA A communication"
     },
     {
      "code": "8001",
-     "nom": "ULC underload",
-     "famille": "UL"
+     "nom": "Sous-charge (courbe ULC)",
+     "famille": "UL",
+     "affiche": "ULC underload"
     },
     {
      "code": "8002",
-     "nom": "ULC overload",
-     "famille": "OLM"
+     "nom": "Surcharge (courbe ULC)",
+     "famille": "OLM",
+     "affiche": "ULC overload"
     },
     {
      "code": "80A0",
-     "nom": "AI supervision",
-     "famille": "AI"
+     "nom": "Supervision des entrées analogiques",
+     "famille": "AI",
+     "affiche": "AI supervision"
     },
     {
      "code": "80B0",
-     "nom": "Signal supervision 1",
-     "famille": "LIM"
+     "nom": "Supervision de signal 1",
+     "famille": "LIM",
+     "affiche": "Signal supervision 1"
     },
     {
      "code": "9081",
-     "nom": "External fault 1",
-     "famille": "EXT"
+     "nom": "Défaut externe 1",
+     "famille": "EXT",
+     "affiche": "External fault 1"
     },
     {
      "code": "9082",
-     "nom": "External fault 2",
-     "famille": "EXT"
+     "nom": "Défaut externe 2",
+     "famille": "EXT",
+     "affiche": "External fault 2"
     },
     {
      "code": "9083",
-     "nom": "External fault 3",
-     "famille": "EXT"
+     "nom": "Défaut externe 3",
+     "famille": "EXT",
+     "affiche": "External fault 3"
     },
     {
      "code": "9084",
-     "nom": "External fault 4",
-     "famille": "EXT"
+     "nom": "Défaut externe 4",
+     "famille": "EXT",
+     "affiche": "External fault 4"
     },
     {
      "code": "9085",
-     "nom": "External fault 5",
-     "famille": "EXT"
+     "nom": "Défaut externe 5",
+     "famille": "EXT",
+     "affiche": "External fault 5"
     },
     {
      "code": "D404",
-     "nom": "Running dry",
-     "famille": "UL"
+     "nom": "Marche à sec",
+     "famille": "UL",
+     "affiche": "Running dry"
     },
     {
      "code": "FA81",
-     "nom": "Safe torque off 1",
-     "famille": "STO"
+     "nom": "Arrêt de sécurité STO, canal 1",
+     "famille": "STO",
+     "affiche": "Safe torque off 1"
     },
     {
      "code": "FA82",
-     "nom": "Safe torque off 2",
-     "famille": "STO"
+     "nom": "Arrêt de sécurité STO, canal 2",
+     "famille": "STO",
+     "affiche": "Safe torque off 2"
     },
     {
      "code": "FF61",
-     "nom": "ID run",
-     "famille": "TUN"
+     "nom": "Identification du moteur",
+     "famille": "TUN",
+     "affiche": "ID run"
     },
     {
      "code": "FF63",
-     "nom": "STO diagnostics",
-     "famille": "INT"
+     "nom": "Diagnostic STO",
+     "famille": "INT",
+     "affiche": "STO diagnostics"
     },
     {
      "code": "FF81",
-     "nom": "FB A force trip",
-     "famille": "COM"
+     "nom": "Déclenchement forcé par le bus A",
+     "famille": "COM",
+     "affiche": "FB A force trip"
     },
     {
      "code": "FF8E",
-     "nom": "EFB force trip",
-     "famille": "COM"
+     "nom": "Déclenchement forcé par le bus intégré EFB",
+     "famille": "COM",
+     "affiche": "EFB force trip"
     }
    ]
   },
@@ -4803,346 +5005,413 @@
    "codes": [
     {
      "code": "2281",
-     "nom": "Calibration",
-     "famille": "INT"
+     "nom": "Étalonnage de la mesure de courant",
+     "famille": "INT",
+     "affiche": "Calibration"
     },
     {
      "code": "2310",
-     "nom": "Overcurrent",
-     "famille": "OC"
+     "nom": "Surintensité",
+     "famille": "OC",
+     "affiche": "Overcurrent"
     },
     {
      "code": "2330",
-     "nom": "Earth leakage",
-     "famille": "GF"
+     "nom": "Fuite à la terre",
+     "famille": "GF",
+     "affiche": "Earth leakage"
     },
     {
      "code": "2340",
-     "nom": "Short circuit",
-     "famille": "SC"
+     "nom": "Court-circuit",
+     "famille": "SC",
+     "affiche": "Short circuit"
     },
     {
      "code": "2381",
-     "nom": "IGBT overload",
-     "famille": "OLI"
+     "nom": "Surcharge IGBT",
+     "famille": "OLI",
+     "affiche": "IGBT overload"
     },
     {
      "code": "3130",
-     "nom": "Input phase loss",
-     "famille": "IPH"
+     "nom": "Perte de phase réseau",
+     "famille": "IPH",
+     "affiche": "Input phase loss"
     },
     {
      "code": "3180",
-     "nom": "Charge relay lost",
-     "famille": "CHG"
+     "nom": "Relais de précharge perdu",
+     "famille": "CHG",
+     "affiche": "Charge relay lost"
     },
     {
      "code": "3181",
-     "nom": "Cross connection",
+     "nom": "Câbles réseau et moteur inversés",
      "famille": "GF",
-     "note": "قد تكون أسلاك الدخل والمحرك معكوسة."
+     "affiche": "Cross connection",
+     "note": "Câbles d'entrée et de moteur peut-être inversés."
     },
     {
      "code": "3210",
-     "nom": "DC link overvoltage",
-     "famille": "OV"
+     "nom": "Surtension du bus DC",
+     "famille": "OV",
+     "affiche": "DC link overvoltage"
     },
     {
      "code": "3220",
-     "nom": "DC link undervoltage",
-     "famille": "UV"
+     "nom": "Sous-tension du bus DC",
+     "famille": "UV",
+     "affiche": "DC link undervoltage"
     },
     {
      "code": "3291",
-     "nom": "DC voltage difference",
-     "famille": "INT"
+     "nom": "Écart de tension DC",
+     "famille": "INT",
+     "affiche": "DC voltage difference"
     },
     {
      "code": "3381",
-     "nom": "Output phase loss",
-     "famille": "OPH"
+     "nom": "Perte de phase moteur",
+     "famille": "OPH",
+     "affiche": "Output phase loss"
     },
     {
      "code": "3385",
-     "nom": "Autophasing",
-     "famille": "TUN"
+     "nom": "Calage du codeur (autophasing)",
+     "famille": "TUN",
+     "affiche": "Autophasing"
     },
     {
      "code": "4210",
-     "nom": "IGBT overtemperature",
-     "famille": "OH"
+     "nom": "Surchauffe IGBT",
+     "famille": "OH",
+     "affiche": "IGBT overtemperature"
     },
     {
      "code": "4290",
-     "nom": "Cooling",
-     "famille": "OH"
+     "nom": "Refroidissement insuffisant",
+     "famille": "OH",
+     "affiche": "Cooling"
     },
     {
      "code": "42F1",
-     "nom": "IGBT temperature",
-     "famille": "OH"
+     "nom": "Température IGBT",
+     "famille": "OH",
+     "affiche": "IGBT temperature"
     },
     {
      "code": "4310",
-     "nom": "Excess temperature",
-     "famille": "OH"
+     "nom": "Température excessive",
+     "famille": "OH",
+     "affiche": "Excess temperature"
     },
     {
      "code": "4380",
-     "nom": "Excess temperature difference",
-     "famille": "OH"
+     "nom": "Écart de température excessif",
+     "famille": "OH",
+     "affiche": "Excess temperature difference"
     },
     {
      "code": "4981",
-     "nom": "External temperature",
+     "nom": "Température externe",
      "famille": "MOT",
-     "note": "راجع 35.02 و35.03."
+     "affiche": "External temperature",
+     "note": "Revoir 35.02 et 35.03."
     },
     {
      "code": "5080",
-     "nom": "Fan",
-     "famille": "FAN"
+     "nom": "Ventilateur",
+     "famille": "FAN",
+     "affiche": "Fan"
     },
     {
      "code": "5090",
-     "nom": "STO hardware failure",
-     "famille": "STO"
+     "nom": "Défaut matériel STO",
+     "famille": "STO",
+     "affiche": "STO hardware failure"
     },
     {
      "code": "5091",
-     "nom": "Safe torque off",
-     "famille": "STO"
+     "nom": "Arrêt de sécurité STO",
+     "famille": "STO",
+     "affiche": "Safe torque off"
     },
     {
      "code": "5681",
-     "nom": "PU communication",
-     "famille": "INT"
+     "nom": "Communication avec l'unité de puissance",
+     "famille": "INT",
+     "affiche": "PU communication"
     },
     {
      "code": "5682",
-     "nom": "Power unit lost",
-     "famille": "INT"
+     "nom": "Unité de puissance perdue",
+     "famille": "INT",
+     "affiche": "Power unit lost"
     },
     {
      "code": "5690",
-     "nom": "PU communication internal",
-     "famille": "INT"
+     "nom": "Communication interne de l'unité de puissance",
+     "famille": "INT",
+     "affiche": "PU communication internal"
     },
     {
      "code": "5691",
-     "nom": "Measurement circuit ADC",
-     "famille": "INT"
+     "nom": "Circuit de mesure : ADC",
+     "famille": "INT",
+     "affiche": "Measurement circuit ADC"
     },
     {
      "code": "5692",
-     "nom": "PU board powerfail",
-     "famille": "PSU"
+     "nom": "Alimentation de la carte de puissance",
+     "famille": "PSU",
+     "affiche": "PU board powerfail"
     },
     {
      "code": "5693",
-     "nom": "Measurement circuit DFF",
-     "famille": "INT"
+     "nom": "Circuit de mesure : DFF",
+     "famille": "INT",
+     "affiche": "Measurement circuit DFF"
     },
     {
      "code": "6306",
-     "nom": "FBA A mapping file",
-     "famille": "INT"
+     "nom": "Fichier de configuration du bus FBA A",
+     "famille": "INT",
+     "affiche": "FBA A mapping file"
     },
     {
      "code": "6481",
-     "nom": "Task overload",
-     "famille": "INT"
+     "nom": "Surcharge du processeur (tâche)",
+     "famille": "INT",
+     "affiche": "Task overload"
     },
     {
      "code": "6487",
-     "nom": "Stack overflow",
-     "famille": "INT"
+     "nom": "Dépassement de pile logicielle",
+     "famille": "INT",
+     "affiche": "Stack overflow"
     },
     {
      "code": "64A1",
-     "nom": "Internal file load",
-     "famille": "INT"
+     "nom": "Chargement d'un fichier interne",
+     "famille": "INT",
+     "affiche": "Internal file load"
     },
     {
      "code": "64A2",
-     "nom": "Internal record load",
-     "famille": "INT"
+     "nom": "Chargement d'un enregistrement interne",
+     "famille": "INT",
+     "affiche": "Internal record load"
     },
     {
      "code": "64A3",
-     "nom": "Application loading",
-     "famille": "INT"
+     "nom": "Chargement de l'application",
+     "famille": "INT",
+     "affiche": "Application loading"
     },
     {
      "code": "64E1",
-     "nom": "Kernel overload",
-     "famille": "INT"
+     "nom": "Surcharge du noyau logiciel",
+     "famille": "INT",
+     "affiche": "Kernel overload"
     },
     {
      "code": "6581",
-     "nom": "Parameter system",
-     "famille": "MEM"
+     "nom": "Système de paramètres",
+     "famille": "MEM",
+     "affiche": "Parameter system"
     },
     {
      "code": "65A1",
-     "nom": "FBA A parameter conflict",
-     "famille": "COM"
+     "nom": "Conflit de paramètres du bus FBA A",
+     "famille": "COM",
+     "affiche": "FBA A parameter conflict"
     },
     {
      "code": "6682",
-     "nom": "Text 32-bit table",
-     "famille": "INT"
+     "nom": "Table de textes 32 bits",
+     "famille": "INT",
+     "affiche": "Text 32-bit table"
     },
     {
      "code": "6683",
-     "nom": "Text 64-bit table",
-     "famille": "INT"
+     "nom": "Table de textes 64 bits",
+     "famille": "INT",
+     "affiche": "Text 64-bit table"
     },
     {
      "code": "6685",
-     "nom": "Text file overflow",
-     "famille": "INT"
+     "nom": "Fichier de textes trop grand",
+     "famille": "INT",
+     "affiche": "Text file overflow"
     },
     {
      "code": "6881",
-     "nom": "Text data overflow",
-     "famille": "INT"
+     "nom": "Trop de données de texte",
+     "famille": "INT",
+     "affiche": "Text data overflow"
     },
     {
      "code": "7080",
-     "nom": "Option module comm loss",
-     "famille": "OPT"
+     "nom": "Perte de communication du module option",
+     "famille": "OPT",
+     "affiche": "Option module comm loss"
     },
     {
      "code": "7081",
-     "nom": "Panel loss",
-     "famille": "KEY"
+     "nom": "Perte de la console",
+     "famille": "KEY",
+     "affiche": "Panel loss"
     },
     {
      "code": "7121",
-     "nom": "Motor stall",
-     "famille": "STL"
+     "nom": "Calage du moteur",
+     "famille": "STL",
+     "affiche": "Motor stall"
     },
     {
      "code": "7181",
-     "nom": "Brake resistor",
-     "famille": "BRK"
+     "nom": "Résistance de freinage",
+     "famille": "BRK",
+     "affiche": "Brake resistor"
     },
     {
      "code": "7183",
-     "nom": "BR excess temperature",
-     "famille": "BRK"
+     "nom": "Surchauffe de la résistance de freinage",
+     "famille": "BRK",
+     "affiche": "BR excess temperature"
     },
     {
      "code": "7184",
-     "nom": "Brake resistor wiring",
-     "famille": "BRK"
+     "nom": "Câblage de la résistance de freinage",
+     "famille": "BRK",
+     "affiche": "Brake resistor wiring"
     },
     {
      "code": "7191",
-     "nom": "BC short circuit",
-     "famille": "BRK"
+     "nom": "Court-circuit du hacheur de freinage",
+     "famille": "BRK",
+     "affiche": "BC short circuit"
     },
     {
      "code": "7192",
-     "nom": "BC IGBT excess temperature",
-     "famille": "BRK"
+     "nom": "Surchauffe IGBT du hacheur de freinage",
+     "famille": "BRK",
+     "affiche": "BC IGBT excess temperature"
     },
     {
      "code": "71A2",
-     "nom": "Mechanical brake closing failed",
+     "nom": "Échec de fermeture du frein mécanique",
      "famille": "MBR",
-     "note": "راجع المجموعة 44."
+     "affiche": "Mechanical brake closing failed",
+     "note": "Revoir le groupe 44."
     },
     {
      "code": "71A3",
-     "nom": "Mechanical brake opening failed",
+     "nom": "Échec d'ouverture du frein mécanique",
      "famille": "MBR",
-     "note": "راجع المجموعة 44."
+     "affiche": "Mechanical brake opening failed",
+     "note": "Revoir le groupe 44."
     },
     {
      "code": "71A5",
-     "nom": "Mechanical brake opening not allowed",
+     "nom": "Ouverture du frein mécanique non autorisée",
      "famille": "MBR",
-     "note": "شروط فتح الفرامل غير متوفرة؛ راجع 44.11."
+     "affiche": "Mechanical brake opening not allowed",
+     "note": "Conditions d'ouverture du frein non réunies ; voir 44.11."
     },
     {
      "code": "7301",
-     "nom": "Motor speed feedback",
+     "nom": "Retour de vitesse du moteur",
      "famille": "ENC",
-     "note": "راجع 90.41."
+     "affiche": "Motor speed feedback",
+     "note": "Revoir 90.41."
     },
     {
      "code": "7310",
-     "nom": "Overspeed",
-     "famille": "OS"
+     "nom": "Survitesse",
+     "famille": "OS",
+     "affiche": "Overspeed"
     },
     {
      "code": "7380",
-     "nom": "Encoder internal",
-     "famille": "INT"
+     "nom": "Défaut interne du codeur",
+     "famille": "INT",
+     "affiche": "Encoder internal"
     },
     {
      "code": "7381",
-     "nom": "Encoder 1",
-     "famille": "ENC"
+     "nom": "Codeur 1",
+     "famille": "ENC",
+     "affiche": "Encoder 1"
     },
     {
      "code": "7391",
-     "nom": "Encoder 2",
-     "famille": "ENC"
+     "nom": "Codeur 2",
+     "famille": "ENC",
+     "affiche": "Encoder 2"
     },
     {
      "code": "73A0",
-     "nom": "Speed feedback configuration",
+     "nom": "Configuration du retour de vitesse",
      "famille": "PAR",
-     "note": "راجع المجموعة 90."
+     "affiche": "Speed feedback configuration",
+     "note": "Revoir le groupe 90."
     },
     {
      "code": "73A1",
-     "nom": "Load speed feedback",
+     "nom": "Retour de vitesse de la charge",
      "famille": "ENC",
-     "note": "راجع 90.51."
+     "affiche": "Load speed feedback",
+     "note": "Revoir 90.51."
     },
     {
      "code": "7510",
-     "nom": "FBA A communication",
-     "famille": "COM"
+     "nom": "Communication du bus FBA A",
+     "famille": "COM",
+     "affiche": "FBA A communication"
     },
     {
      "code": "9081",
-     "nom": "External fault 1",
-     "famille": "EXT"
+     "nom": "Défaut externe 1",
+     "famille": "EXT",
+     "affiche": "External fault 1"
     },
     {
      "code": "FA81",
-     "nom": "Safe torque off 1",
-     "famille": "STO"
+     "nom": "Arrêt de sécurité STO, canal 1",
+     "famille": "STO",
+     "affiche": "Safe torque off 1"
     },
     {
      "code": "FA82",
-     "nom": "Safe torque off 2",
-     "famille": "STO"
+     "nom": "Arrêt de sécurité STO, canal 2",
+     "famille": "STO",
+     "affiche": "Safe torque off 2"
     },
     {
      "code": "FF61",
-     "nom": "ID run",
-     "famille": "TUN"
+     "nom": "Identification du moteur",
+     "famille": "TUN",
+     "affiche": "ID run"
     },
     {
      "code": "FF81",
-     "nom": "FB A force trip",
-     "famille": "COM"
+     "nom": "Déclenchement forcé par le bus A",
+     "famille": "COM",
+     "affiche": "FB A force trip"
     },
     {
      "code": "FF82",
-     "nom": "FB B force trip",
-     "famille": "COM"
+     "nom": "Déclenchement forcé par le bus B",
+     "famille": "COM",
+     "affiche": "FB B force trip"
     },
     {
      "code": "FF8E",
-     "nom": "EFB force trip",
-     "famille": "COM"
+     "nom": "Déclenchement forcé par le bus intégré EFB",
+     "famille": "COM",
+     "affiche": "EFB force trip"
     }
    ]
   },
@@ -5160,400 +5429,479 @@
    "codes": [
     {
      "code": "1",
-     "nom": "10 Volts low",
+     "nom": "Tension 10 V trop faible",
      "famille": "PSU",
-     "note": "الطرف 50 محمّل أكثر من اللازم أو فيه قصر."
+     "affiche": "10 Volts low",
+     "note": "La borne 50 est surchargée ou en court-circuit."
     },
     {
      "code": "2",
-     "nom": "Live zero error",
-     "famille": "AI"
+     "nom": "Signal analogique trop faible (zéro décalé)",
+     "famille": "AI",
+     "affiche": "Live zero error"
     },
     {
      "code": "6",
-     "nom": "DC link voltage low",
-     "famille": "UV"
+     "nom": "Tension du bus DC basse",
+     "famille": "UV",
+     "affiche": "DC link voltage low"
     },
     {
      "code": "7",
-     "nom": "DC overvoltage",
-     "famille": "OV"
+     "nom": "Surtension du bus DC",
+     "famille": "OV",
+     "affiche": "DC overvoltage"
     },
     {
      "code": "8",
-     "nom": "DC under voltage",
-     "famille": "UV"
+     "nom": "Sous-tension du bus DC",
+     "famille": "UV",
+     "affiche": "DC under voltage"
     },
     {
      "code": "9",
-     "nom": "Inverter overload",
-     "famille": "OLI"
+     "nom": "Surcharge du variateur",
+     "famille": "OLI",
+     "affiche": "Inverter overload"
     },
     {
      "code": "10",
-     "nom": "Motor overload temperature",
-     "famille": "OLM"
+     "nom": "Surcharge thermique du moteur",
+     "famille": "OLM",
+     "affiche": "Motor overload temperature"
     },
     {
      "code": "11",
-     "nom": "Motor thermistor overtemp",
-     "famille": "MOT"
+     "nom": "Surchauffe moteur (thermistance)",
+     "famille": "MOT",
+     "affiche": "Motor thermistor overtemp"
     },
     {
      "code": "12",
-     "nom": "Torque limit",
-     "famille": "LIM"
+     "nom": "Limite de couple",
+     "famille": "LIM",
+     "affiche": "Torque limit"
     },
     {
      "code": "13",
-     "nom": "Over current",
-     "famille": "OC"
+     "nom": "Surintensité",
+     "famille": "OC",
+     "affiche": "Over current"
     },
     {
      "code": "14",
-     "nom": "Earth fault",
-     "famille": "GF"
+     "nom": "Défaut de terre",
+     "famille": "GF",
+     "affiche": "Earth fault"
     },
     {
      "code": "15",
-     "nom": "Hardware mismatch",
-     "famille": "OPT"
+     "nom": "Matériel incompatible",
+     "famille": "OPT",
+     "affiche": "Hardware mismatch"
     },
     {
      "code": "16",
-     "nom": "Short circuit",
-     "famille": "SC"
+     "nom": "Court-circuit",
+     "famille": "SC",
+     "affiche": "Short circuit"
     },
     {
      "code": "17",
-     "nom": "Control word timeout",
-     "famille": "COM"
+     "nom": "Délai du mot de commande dépassé",
+     "famille": "COM",
+     "affiche": "Control word timeout"
     },
     {
      "code": "20",
-     "nom": "Temp. input error",
-     "famille": "MOT"
+     "nom": "Erreur de l'entrée température",
+     "famille": "MOT",
+     "affiche": "Temp. input error"
     },
     {
      "code": "21",
-     "nom": "Parameter error",
-     "famille": "PAR"
+     "nom": "Erreur de paramètre",
+     "famille": "PAR",
+     "affiche": "Parameter error"
     },
     {
      "code": "22",
-     "nom": "Hoist mechanical brake",
-     "famille": "MBR"
+     "nom": "Frein mécanique de levage",
+     "famille": "MBR",
+     "affiche": "Hoist mechanical brake"
     },
     {
      "code": "23",
-     "nom": "Internal fan fault",
-     "famille": "FAN"
+     "nom": "Défaut du ventilateur interne",
+     "famille": "FAN",
+     "affiche": "Internal fan fault"
     },
     {
      "code": "24",
-     "nom": "External fan fault",
-     "famille": "FAN"
+     "nom": "Défaut du ventilateur externe",
+     "famille": "FAN",
+     "affiche": "External fan fault"
     },
     {
      "code": "25",
-     "nom": "Brake resistor short circuit",
-     "famille": "BRK"
+     "nom": "Court-circuit de la résistance de freinage",
+     "famille": "BRK",
+     "affiche": "Brake resistor short circuit"
     },
     {
      "code": "26",
-     "nom": "Brake resistor power limit",
-     "famille": "BRK"
+     "nom": "Limite de puissance de la résistance de freinage",
+     "famille": "BRK",
+     "affiche": "Brake resistor power limit"
     },
     {
      "code": "27",
-     "nom": "Brake chopper fault",
-     "famille": "BRK"
+     "nom": "Défaut du hacheur de freinage",
+     "famille": "BRK",
+     "affiche": "Brake chopper fault"
     },
     {
      "code": "28",
-     "nom": "Brake check failed",
-     "famille": "BRK"
+     "nom": "Échec du contrôle de freinage",
+     "famille": "BRK",
+     "affiche": "Brake check failed"
     },
     {
      "code": "29",
-     "nom": "Heat sink temp",
-     "famille": "OH"
+     "nom": "Température du radiateur",
+     "famille": "OH",
+     "affiche": "Heat sink temp"
     },
     {
      "code": "30",
-     "nom": "Motor phase U missing",
-     "famille": "OPH"
+     "nom": "Phase moteur U absente",
+     "famille": "OPH",
+     "affiche": "Motor phase U missing"
     },
     {
      "code": "31",
-     "nom": "Motor phase V missing",
-     "famille": "OPH"
+     "nom": "Phase moteur V absente",
+     "famille": "OPH",
+     "affiche": "Motor phase V missing"
     },
     {
      "code": "32",
-     "nom": "Motor phase W missing",
-     "famille": "OPH"
+     "nom": "Phase moteur W absente",
+     "famille": "OPH",
+     "affiche": "Motor phase W missing"
     },
     {
      "code": "33",
-     "nom": "Inrush fault",
-     "famille": "CHG"
+     "nom": "Trop de mises sous tension",
+     "famille": "CHG",
+     "affiche": "Inrush fault"
     },
     {
      "code": "34",
-     "nom": "Fieldbus communication fault",
-     "famille": "COM"
+     "nom": "Défaut de communication du bus de terrain",
+     "famille": "COM",
+     "affiche": "Fieldbus communication fault"
     },
     {
      "code": "35",
-     "nom": "Option fault",
-     "famille": "OPT"
+     "nom": "Défaut de la carte option",
+     "famille": "OPT",
+     "affiche": "Option fault"
     },
     {
      "code": "36",
-     "nom": "Mains failure",
-     "famille": "UV"
+     "nom": "Coupure du réseau",
+     "famille": "UV",
+     "affiche": "Mains failure"
     },
     {
      "code": "37",
-     "nom": "Phase imbalance",
-     "famille": "INT"
+     "nom": "Déséquilibre des phases",
+     "famille": "INT",
+     "affiche": "Phase imbalance"
     },
     {
      "code": "38",
-     "nom": "Internal fault",
-     "famille": "INT"
+     "nom": "Défaut interne",
+     "famille": "INT",
+     "affiche": "Internal fault"
     },
     {
      "code": "39",
-     "nom": "Heat sink sensor",
-     "famille": "INT"
+     "nom": "Sonde du radiateur",
+     "famille": "INT",
+     "affiche": "Heat sink sensor"
     },
     {
      "code": "40",
-     "nom": "Overload of digital output 27",
-     "famille": "PSU"
+     "nom": "Surcharge de la sortie logique 27",
+     "famille": "PSU",
+     "affiche": "Overload of digital output 27"
     },
     {
      "code": "41",
-     "nom": "Overload of digital output 29",
-     "famille": "PSU"
+     "nom": "Surcharge de la sortie logique 29",
+     "famille": "PSU",
+     "affiche": "Overload of digital output 29"
     },
     {
      "code": "43",
-     "nom": "Ext. supply",
-     "famille": "PSU"
+     "nom": "Alimentation externe",
+     "famille": "PSU",
+     "affiche": "Ext. supply"
     },
     {
      "code": "45",
-     "nom": "Earth fault 2",
-     "famille": "GF"
+     "nom": "Défaut de terre 2",
+     "famille": "GF",
+     "affiche": "Earth fault 2"
     },
     {
      "code": "46",
-     "nom": "Power card supply",
-     "famille": "PSU"
+     "nom": "Alimentation de la carte de puissance",
+     "famille": "PSU",
+     "affiche": "Power card supply"
     },
     {
      "code": "47",
-     "nom": "24 V supply low",
-     "famille": "PSU"
+     "nom": "Alimentation 24 V trop faible",
+     "famille": "PSU",
+     "affiche": "24 V supply low"
     },
     {
      "code": "48",
-     "nom": "1.8 V supply low",
-     "famille": "INT"
+     "nom": "Alimentation 1,8 V trop faible",
+     "famille": "INT",
+     "affiche": "1.8 V supply low"
     },
     {
      "code": "49",
-     "nom": "Speed limit",
-     "famille": "LIM"
+     "nom": "Limite de vitesse",
+     "famille": "LIM",
+     "affiche": "Speed limit"
     },
     {
      "code": "50",
-     "nom": "AMA calibration failed",
-     "famille": "TUN"
+     "nom": "AMA (adaptation moteur) : échec de l'étalonnage",
+     "famille": "TUN",
+     "affiche": "AMA calibration failed"
     },
     {
      "code": "51",
-     "nom": "AMA check Unom and Inom",
-     "famille": "TUN"
+     "nom": "AMA (adaptation moteur) : vérifier Unom et Inom",
+     "famille": "TUN",
+     "affiche": "AMA check Unom and Inom"
     },
     {
      "code": "52",
-     "nom": "AMA low Inom",
-     "famille": "TUN"
+     "nom": "AMA (adaptation moteur) : Inom trop faible",
+     "famille": "TUN",
+     "affiche": "AMA low Inom"
     },
     {
      "code": "53",
-     "nom": "AMA motor too big",
-     "famille": "TUN"
+     "nom": "AMA (adaptation moteur) : moteur trop gros",
+     "famille": "TUN",
+     "affiche": "AMA motor too big"
     },
     {
      "code": "54",
-     "nom": "AMA motor too small",
-     "famille": "TUN"
+     "nom": "AMA (adaptation moteur) : moteur trop petit",
+     "famille": "TUN",
+     "affiche": "AMA motor too small"
     },
     {
      "code": "55",
-     "nom": "AMA parameter out of range",
-     "famille": "TUN"
+     "nom": "AMA (adaptation moteur) : paramètre hors plage",
+     "famille": "TUN",
+     "affiche": "AMA parameter out of range"
     },
     {
      "code": "56",
-     "nom": "AMA interrupted by user",
-     "famille": "TUN"
+     "nom": "AMA (adaptation moteur) : interrompue par l'utilisateur",
+     "famille": "TUN",
+     "affiche": "AMA interrupted by user"
     },
     {
      "code": "57",
-     "nom": "AMA internal fault",
-     "famille": "TUN"
+     "nom": "AMA (adaptation moteur) : défaut interne",
+     "famille": "TUN",
+     "affiche": "AMA internal fault"
     },
     {
      "code": "58",
-     "nom": "AMA internal fault",
-     "famille": "TUN"
+     "nom": "AMA (adaptation moteur) : défaut interne",
+     "famille": "TUN",
+     "affiche": "AMA internal fault"
     },
     {
      "code": "59",
-     "nom": "Current limit",
-     "famille": "LIM"
+     "nom": "Limite de courant",
+     "famille": "LIM",
+     "affiche": "Current limit"
     },
     {
      "code": "60",
-     "nom": "External interlock",
-     "famille": "EXT"
+     "nom": "Verrouillage externe",
+     "famille": "EXT",
+     "affiche": "External interlock"
     },
     {
      "code": "61",
-     "nom": "Feedback error",
-     "famille": "ENC"
+     "nom": "Erreur du retour de vitesse",
+     "famille": "ENC",
+     "affiche": "Feedback error"
     },
     {
      "code": "62",
-     "nom": "Output frequency at maximum limit",
-     "famille": "LIM"
+     "nom": "Fréquence de sortie à la limite maximale",
+     "famille": "LIM",
+     "affiche": "Output frequency at maximum limit"
     },
     {
      "code": "63",
-     "nom": "Mechanical brake low",
-     "famille": "MBR"
+     "nom": "Frein mécanique : courant d'ouverture trop faible",
+     "famille": "MBR",
+     "affiche": "Mechanical brake low"
     },
     {
      "code": "64",
-     "nom": "Voltage limit",
-     "famille": "LIM"
+     "nom": "Limite de tension",
+     "famille": "LIM",
+     "affiche": "Voltage limit"
     },
     {
      "code": "65",
-     "nom": "Control card over temperature",
-     "famille": "OH"
+     "nom": "Surchauffe de la carte de commande",
+     "famille": "OH",
+     "affiche": "Control card over temperature"
     },
     {
      "code": "66",
-     "nom": "Heat sink temperature low",
-     "famille": "UT"
+     "nom": "Température du radiateur trop basse",
+     "famille": "UT",
+     "affiche": "Heat sink temperature low"
     },
     {
      "code": "67",
-     "nom": "Option module configuration changed",
-     "famille": "OPT"
+     "nom": "Configuration des options modifiée",
+     "famille": "OPT",
+     "affiche": "Option module configuration changed"
     },
     {
      "code": "68",
-     "nom": "Safe Stop activated",
-     "famille": "STO"
+     "nom": "Arrêt de sécurité activé",
+     "famille": "STO",
+     "affiche": "Safe Stop activated"
     },
     {
      "code": "69",
-     "nom": "Power card temperature",
-     "famille": "OH"
+     "nom": "Température de la carte de puissance",
+     "famille": "OH",
+     "affiche": "Power card temperature"
     },
     {
      "code": "70",
-     "nom": "Illegal FC configuration",
-     "famille": "INT"
+     "nom": "Configuration du variateur interdite",
+     "famille": "INT",
+     "affiche": "Illegal FC configuration"
     },
     {
      "code": "71",
-     "nom": "PTC 1 safe stop",
-     "famille": "MOT"
+     "nom": "Arrêt de sécurité PTC 1",
+     "famille": "MOT",
+     "affiche": "PTC 1 safe stop"
     },
     {
      "code": "72",
-     "nom": "Dangerous failure",
-     "famille": "STO"
+     "nom": "Défaillance dangereuse",
+     "famille": "STO",
+     "affiche": "Dangerous failure"
     },
     {
      "code": "73",
-     "nom": "Safe Stop auto restart",
-     "famille": "STO"
+     "nom": "Arrêt de sécurité : redémarrage automatique",
+     "famille": "STO",
+     "affiche": "Safe Stop auto restart"
     },
     {
      "code": "77",
-     "nom": "Reduced power mode",
-     "famille": "INFO"
+     "nom": "Mode puissance réduite",
+     "famille": "INFO",
+     "affiche": "Reduced power mode"
     },
     {
      "code": "78",
-     "nom": "Tracking error",
-     "famille": "DEV"
+     "nom": "Erreur de suivi",
+     "famille": "DEV",
+     "affiche": "Tracking error"
     },
     {
      "code": "79",
-     "nom": "Illegal power section configuration",
-     "famille": "INT"
+     "nom": "Configuration de la partie puissance interdite",
+     "famille": "INT",
+     "affiche": "Illegal power section configuration"
     },
     {
      "code": "80",
-     "nom": "Drive initialised to default",
-     "famille": "PAR"
+     "nom": "Variateur remis aux réglages d'usine",
+     "famille": "PAR",
+     "affiche": "Drive initialised to default"
     },
     {
      "code": "84",
-     "nom": "No safety option",
-     "famille": "OPT"
+     "nom": "Option de sécurité absente",
+     "famille": "OPT",
+     "affiche": "No safety option"
     },
     {
      "code": "88",
-     "nom": "Option detection",
-     "famille": "OPT"
+     "nom": "Détection des options",
+     "famille": "OPT",
+     "affiche": "Option detection"
     },
     {
      "code": "89",
-     "nom": "Mechanical brake sliding",
-     "famille": "MBR"
+     "nom": "Glissement du frein mécanique",
+     "famille": "MBR",
+     "affiche": "Mechanical brake sliding"
     },
     {
      "code": "90",
-     "nom": "Feedback monitor",
-     "famille": "ENC"
+     "nom": "Surveillance du codeur",
+     "famille": "ENC",
+     "affiche": "Feedback monitor"
     },
     {
      "code": "99",
-     "nom": "Locked rotor",
-     "famille": "STL"
+     "nom": "Rotor bloqué",
+     "famille": "STL",
+     "affiche": "Locked rotor"
     },
     {
      "code": "104",
-     "nom": "Mixing fan fault",
-     "famille": "FAN"
+     "nom": "Défaut du ventilateur de brassage",
+     "famille": "FAN",
+     "affiche": "Mixing fan fault"
     },
     {
      "code": "122",
-     "nom": "Mot. rotat. unexp.",
+     "nom": "Rotation inattendue du moteur",
      "famille": "LIM",
-     "note": "المحرك يدور وهو في وضع يجب أن يكون متوقفاً."
+     "affiche": "Mot. rotat. unexp.",
+     "note": "Le moteur tourne alors qu'il devrait être à l'arrêt."
     },
     {
      "code": "250",
-     "nom": "New spare part",
-     "famille": "INT"
+     "nom": "Nouvelle pièce de rechange",
+     "famille": "INT",
+     "affiche": "New spare part"
     },
     {
      "code": "251",
-     "nom": "New typecode",
-     "famille": "INT"
+     "nom": "Nouveau code de type",
+     "famille": "INT",
+     "affiche": "New typecode"
     }
    ]
   },
@@ -5598,7 +5946,7 @@
      "code": "08",
      "nom": "Surveillance de vitesse",
      "famille": "DEV",
-     "note": "راجع P500 إلى P503. في الرفع لا تجعل الزمن كبيراً."
+     "note": "Revoir P500 à P503. En levage, ne pas régler un temps long."
     },
     {
      "code": "09",
@@ -5637,9 +5985,10 @@
     },
     {
      "code": "34",
-     "nom": "Timeout rampe",
+     "nom": "Temps de rampe dépassé",
      "famille": "LIM",
-     "note": "زد زمن المنحدر."
+     "affiche": "Timeout rampe",
+     "note": "Allonger la rampe."
     },
     {
      "code": "35",
@@ -5914,7 +6263,7 @@
      "code": "StoP",
      "nom": "Variateur non validé",
      "famille": "INFO",
-     "note": "أعطِ أمر التمكين (enable)."
+     "note": "Donner l'ordre de validation (enable)."
     },
     {
      "code": "th-Flt",
@@ -5930,13 +6279,13 @@
      "code": "U-t",
      "nom": "Sous-température",
      "famille": "UT",
-     "note": "أقل من -20 درجة."
+     "note": "Inférieure à -20 °C."
     },
     {
      "code": "U-Volt",
      "nom": "Sous-tension DC",
      "famille": "UV",
-     "note": "عادي عند قطع الكهرباء."
+     "note": "Normal à la coupure du courant."
     }
    ]
   },
@@ -5971,7 +6320,7 @@
      "code": "E.OV1",
      "nom": "Surtension en accélération",
      "famille": "OV",
-     "note": "هنا يُنصح بتقصير زمن التسارع إذا كان الحمل نازلاً، وبتفعيل Pr.882 إلى Pr.886."
+     "note": "Ici, il est conseillé de raccourcir l'accélération si la charge descend, et d'activer Pr.882 à Pr.886."
     },
     {
      "code": "E.OV2",
@@ -5992,7 +6341,7 @@
      "code": "E.THM",
      "nom": "Surcharge moteur",
      "famille": "OLM",
-     "note": "راجع Pr.9 وPr.71."
+     "note": "Revoir Pr.9 et Pr.71."
     },
     {
      "code": "E.FIN",
@@ -6083,7 +6432,7 @@
      "code": "E.RET",
      "nom": "Nombre de redémarrages dépassé",
      "famille": "LIM",
-     "note": "ابحث عن العطل الأصلي الذي تكرر."
+     "note": "Chercher le défaut d'origine qui s'est répété."
     },
     {
      "code": "E.CPU",
@@ -6214,7 +6563,7 @@
      "code": "PS",
      "nom": "Arrêt par la console (PU stop)",
      "famille": "INFO",
-     "note": "أُوقف بزر STOP على اللوحة."
+     "note": "Arrêt par la touche STOP de la console."
     },
     {
      "code": "CP",
@@ -6359,7 +6708,7 @@
      "code": "E.OV1",
      "nom": "Surtension en accélération",
      "famille": "OV",
-     "note": "هنا يُنصح بتقصير زمن التسارع إذا كان الحمل نازلاً، وبتفعيل Pr.882 إلى Pr.886."
+     "note": "Ici, il est conseillé de raccourcir l'accélération si la charge descend, et d'activer Pr.882 à Pr.886."
     },
     {
      "code": "E.OV2",
@@ -6380,7 +6729,7 @@
      "code": "E.THM",
      "nom": "Surcharge moteur",
      "famille": "OLM",
-     "note": "راجع Pr.9 وPr.71."
+     "note": "Revoir Pr.9 et Pr.71."
     },
     {
      "code": "E.FIN",
@@ -6471,7 +6820,7 @@
      "code": "E.RET",
      "nom": "Nombre de redémarrages dépassé",
      "famille": "LIM",
-     "note": "ابحث عن العطل الأصلي الذي تكرر."
+     "note": "Chercher le défaut d'origine qui s'est répété."
     },
     {
      "code": "E.CPU",
@@ -6602,7 +6951,7 @@
      "code": "PS",
      "nom": "Arrêt par la console (PU stop)",
      "famille": "INFO",
-     "note": "أُوقف بزر STOP على اللوحة."
+     "note": "Arrêt par la touche STOP de la console."
     },
     {
      "code": "CP",
@@ -6672,7 +7021,7 @@
      "code": "Over Load",
      "nom": "Surcharge moteur",
      "famille": "OLM",
-     "note": "راجع PRT-21."
+     "note": "Revoir PRT-21."
     },
     {
      "code": "Under Load",
@@ -6713,7 +7062,7 @@
      "code": "E-Thermal",
      "nom": "Thermique moteur",
      "famille": "OLM",
-     "note": "راجع PRT-40."
+     "note": "Revoir PRT-40."
     },
     {
      "code": "Inverter OLT",
@@ -6793,7 +7142,7 @@
      "code": "A0046",
      "nom": "Surcharge moteur (alarme)",
      "famille": "OLM",
-     "note": "راجع P0156 وP0157 وP0158."
+     "note": "Revoir P0156, P0157 et P0158."
     },
     {
      "code": "A0047",
@@ -6819,7 +7168,7 @@
      "code": "A0128",
      "nom": "Timeout série",
      "famille": "COM",
-     "note": "راجع P0314."
+     "note": "Revoir P0314."
     },
     {
      "code": "A0133",
@@ -7003,8 +7352,9 @@
     },
     {
      "code": "F0237",
-     "nom": "DeviceNet timeout",
-     "famille": "COM"
+     "nom": "Délai DeviceNet dépassé",
+     "famille": "COM",
+     "affiche": "DeviceNet timeout"
     },
     {
      "code": "F0238",
@@ -7094,7 +7444,7 @@
      "code": "A046",
      "nom": "Charge moteur élevée (alarme)",
      "famille": "OLM",
-     "note": "راجع P0156 وP0157 وP0158."
+     "note": "Revoir P0156, P0157 et P0158."
     },
     {
      "code": "A047",
@@ -7150,7 +7500,7 @@
      "code": "F067",
      "nom": "Codeur ou moteur inversé",
      "famille": "ENC",
-     "note": "اعكس إشارات الإنكودر أو طورين من المحرك."
+     "note": "Inverser les signaux du codeur ou deux phases du moteur."
     },
     {
      "code": "F070",
@@ -7269,8 +7619,9 @@
     },
     {
      "code": "A137",
-     "nom": "DeviceNet timeout",
-     "famille": "COM"
+     "nom": "Délai DeviceNet dépassé",
+     "famille": "COM",
+     "affiche": "DeviceNet timeout"
     },
     {
      "code": "A138",
@@ -7454,8 +7805,9 @@
     },
     {
      "code": "F237",
-     "nom": "DeviceNet timeout",
-     "famille": "COM"
+     "nom": "Délai DeviceNet dépassé",
+     "famille": "COM",
+     "affiche": "DeviceNet timeout"
     },
     {
      "code": "F238",
@@ -7536,7 +7888,7 @@
      "code": "A390",
      "nom": "Déséquilibre courant U book 1",
      "famille": "INT",
-     "note": "تحقق من توصيل وحدة القدرة بقضبان DC."
+     "note": "Vérifier le raccordement du module de puissance aux barres DC."
     },
     {
      "code": "A303",
@@ -7562,7 +7914,7 @@
      "code": "A391",
      "nom": "Déséquilibre courant V book 1",
      "famille": "INT",
-     "note": "تحقق من توصيل وحدة القدرة بقضبان DC."
+     "note": "Vérifier le raccordement du module de puissance aux barres DC."
     },
     {
      "code": "A306",
@@ -7588,7 +7940,7 @@
      "code": "A392",
      "nom": "Déséquilibre courant W book 1",
      "famille": "INT",
-     "note": "تحقق من توصيل وحدة القدرة بقضبان DC."
+     "note": "Vérifier le raccordement du module de puissance aux barres DC."
     },
     {
      "code": "A309",
@@ -7614,7 +7966,7 @@
      "code": "A393",
      "nom": "Déséquilibre courant U book 2",
      "famille": "INT",
-     "note": "تحقق من توصيل وحدة القدرة بقضبان DC."
+     "note": "Vérifier le raccordement du module de puissance aux barres DC."
     },
     {
      "code": "A312",
@@ -7640,7 +7992,7 @@
      "code": "A394",
      "nom": "Déséquilibre courant V book 2",
      "famille": "INT",
-     "note": "تحقق من توصيل وحدة القدرة بقضبان DC."
+     "note": "Vérifier le raccordement du module de puissance aux barres DC."
     },
     {
      "code": "A315",
@@ -7666,7 +8018,7 @@
      "code": "A395",
      "nom": "Déséquilibre courant W book 2",
      "famille": "INT",
-     "note": "تحقق من توصيل وحدة القدرة بقضبان DC."
+     "note": "Vérifier le raccordement du module de puissance aux barres DC."
     },
     {
      "code": "A318",
@@ -7692,7 +8044,7 @@
      "code": "A396",
      "nom": "Déséquilibre courant U book 3",
      "famille": "INT",
-     "note": "تحقق من توصيل وحدة القدرة بقضبان DC."
+     "note": "Vérifier le raccordement du module de puissance aux barres DC."
     },
     {
      "code": "A321",
@@ -7718,7 +8070,7 @@
      "code": "A397",
      "nom": "Déséquilibre courant V book 3",
      "famille": "INT",
-     "note": "تحقق من توصيل وحدة القدرة بقضبان DC."
+     "note": "Vérifier le raccordement du module de puissance aux barres DC."
     },
     {
      "code": "A324",
@@ -7744,7 +8096,7 @@
      "code": "A398",
      "nom": "Déséquilibre courant W book 3",
      "famille": "INT",
-     "note": "تحقق من توصيل وحدة القدرة بقضبان DC."
+     "note": "Vérifier le raccordement du module de puissance aux barres DC."
     },
     {
      "code": "A327",
@@ -7770,7 +8122,7 @@
      "code": "A399",
      "nom": "Déséquilibre courant U book 4",
      "famille": "INT",
-     "note": "تحقق من توصيل وحدة القدرة بقضبان DC."
+     "note": "Vérifier le raccordement du module de puissance aux barres DC."
     },
     {
      "code": "A330",
@@ -7796,7 +8148,7 @@
      "code": "A400",
      "nom": "Déséquilibre courant V book 4",
      "famille": "INT",
-     "note": "تحقق من توصيل وحدة القدرة بقضبان DC."
+     "note": "Vérifier le raccordement du module de puissance aux barres DC."
     },
     {
      "code": "A333",
@@ -7822,7 +8174,7 @@
      "code": "A401",
      "nom": "Déséquilibre courant W book 4",
      "famille": "INT",
-     "note": "تحقق من توصيل وحدة القدرة بقضبان DC."
+     "note": "Vérifier le raccordement du module de puissance aux barres DC."
     },
     {
      "code": "A336",
@@ -7848,7 +8200,7 @@
      "code": "A402",
      "nom": "Déséquilibre courant U book 5",
      "famille": "INT",
-     "note": "تحقق من توصيل وحدة القدرة بقضبان DC."
+     "note": "Vérifier le raccordement du module de puissance aux barres DC."
     },
     {
      "code": "A339",
@@ -7874,7 +8226,7 @@
      "code": "A403",
      "nom": "Déséquilibre courant V book 5",
      "famille": "INT",
-     "note": "تحقق من توصيل وحدة القدرة بقضبان DC."
+     "note": "Vérifier le raccordement du module de puissance aux barres DC."
     },
     {
      "code": "A342",
@@ -7900,7 +8252,7 @@
      "code": "A404",
      "nom": "Déséquilibre courant W book 5",
      "famille": "INT",
-     "note": "تحقق من توصيل وحدة القدرة بقضبان DC."
+     "note": "Vérifier le raccordement du module de puissance aux barres DC."
     }
    ]
   },
@@ -7920,7 +8272,7 @@
      "code": "A046",
      "nom": "Surcharge moteur (alarme)",
      "famille": "OLM",
-     "note": "راجع P156."
+     "note": "Revoir P156."
     },
     {
      "code": "A050",
@@ -7951,7 +8303,7 @@
      "code": "F072",
      "nom": "Surcharge moteur",
      "famille": "OLM",
-     "note": "راجع P156 وP157 وP158."
+     "note": "Revoir P156, P157 et P158."
     },
     {
      "code": "F084",
@@ -8100,19 +8452,19 @@
      "code": "ov",
      "nom": "Surtension DC",
      "famille": "OV",
-     "note": "الحد 410V تقريباً لفئة 200V و820V لفئة 400V."
+     "note": "Seuil d'environ 410 V en classe 200 V et 820 V en classe 400 V."
     },
     {
      "code": "Uv1",
      "nom": "Sous-tension DC",
      "famille": "UV",
-     "note": "الحد مضبوط في L2-05: حوالي 190V لفئة 200V و380V لفئة 400V."
+     "note": "Seuil réglé dans L2-05 : environ 190 V en classe 200 V et 380 V en classe 400 V."
     },
     {
      "code": "oL1",
      "nom": "Surcharge moteur",
      "famille": "OLM",
-     "note": "انتظر حتى ينزل U4-16 تحت 100 قبل التصفير."
+     "note": "Attendre que U4-16 passe sous 100 avant de réarmer."
     }
    ]
   },
@@ -8132,7 +8484,7 @@
      "code": "OBF",
      "nom": "Freinage excessif (surtension DC)",
      "famille": "OV",
-     "note": "زد زمن التباطؤ أو فعّل brA إذا كان التطبيق يسمح."
+     "note": "Allonger la décélération ou activer brA si l'application le permet."
     }
    ]
   },
@@ -8152,7 +8504,419 @@
      "code": "OCF",
      "nom": "Surintensité",
      "famille": "OC",
-     "note": "راجع بيانات لوحة المحرك."
+     "note": "Revoir les données de la plaque moteur."
+    }
+   ]
+  },
+  {
+   "marque": "Omron",
+   "serie": "MX2 (3G3MX2-V2)",
+   "ascenseur": false,
+   "type": "variateur",
+   "complet": true,
+   "verifie": "manuel",
+   "source": {
+    "titre": "MX2 Series Type V2 User's Manual I666-E1",
+    "url": "https://files.omron.eu/downloads/latest/manual/en/i666_mx2-ev2_users_manual_en.pdf"
+   },
+   "codes": [
+    {
+     "code": "E01",
+     "nom": "Surintensité à vitesse constante",
+     "famille": "OC"
+    },
+    {
+     "code": "E02",
+     "nom": "Surintensité en décélération",
+     "famille": "OC"
+    },
+    {
+     "code": "E03",
+     "nom": "Surintensité en accélération",
+     "famille": "OC",
+     "note": "Vérifier aussi que le boost de couple n'est pas trop élevé."
+    },
+    {
+     "code": "E04",
+     "nom": "Surintensité (autres cas)",
+     "famille": "OC",
+     "note": "Puissance du freinage par injection DC peut-être trop élevée."
+    },
+    {
+     "code": "E05",
+     "nom": "Protection de surcharge",
+     "famille": "OLM",
+     "note": "Revoir le niveau thermique b012 / b212."
+    },
+    {
+     "code": "E06",
+     "nom": "Surcharge de la résistance de freinage",
+     "famille": "BRK",
+     "note": "Taux d'utilisation limité par b090."
+    },
+    {
+     "code": "E07",
+     "nom": "Surtension",
+     "famille": "OV",
+     "note": "Seuil d'environ 400 VDC en classe 200 V et 800 VDC en classe 400 V."
+    },
+    {
+     "code": "E08",
+     "nom": "Erreur EEPROM",
+     "famille": "MEM",
+     "note": "Couper l'alimentation pour réarmer."
+    },
+    {
+     "code": "E09",
+     "nom": "Sous-tension",
+     "famille": "UV",
+     "note": "Seuil d'environ 173 VDC en classe 200 V et 345 VDC en classe 400 V."
+    },
+    {
+     "code": "E10",
+     "nom": "Erreur du détecteur de courant",
+     "famille": "INT"
+    },
+    {
+     "code": "E11",
+     "nom": "Erreur CPU",
+     "famille": "INT",
+     "note": "Couper l'alimentation pour réarmer."
+    },
+    {
+     "code": "E12",
+     "nom": "Défaut externe",
+     "famille": "EXT",
+     "note": "Entrée multifonction réglée sur 12 (EXT)."
+    },
+    {
+     "code": "E13",
+     "nom": "Erreur USP : ordre de marche présent à la mise sous tension",
+     "famille": "CMD"
+    },
+    {
+     "code": "E14",
+     "nom": "Défaut de terre",
+     "famille": "GF",
+     "note": "Couper l'alimentation pour réarmer."
+    },
+    {
+     "code": "E15",
+     "nom": "Surtension de l'alimentation",
+     "famille": "OV",
+     "note": "Tension d'entrée trop haute pendant 100 secondes : mesurer le réseau."
+    },
+    {
+     "code": "E19",
+     "nom": "Erreur du circuit de mesure de température",
+     "famille": "INT"
+    },
+    {
+     "code": "E21",
+     "nom": "Température anormale du circuit de puissance",
+     "famille": "OH"
+    },
+    {
+     "code": "E22",
+     "nom": "Erreur de communication du CPU",
+     "famille": "INT"
+    },
+    {
+     "code": "E25",
+     "nom": "Erreur du circuit principal",
+     "famille": "INT"
+    },
+    {
+     "code": "E26",
+     "nom": "Courant trop élevé sur l'entrée analogique FI",
+     "famille": "AI"
+    },
+    {
+     "code": "E30",
+     "nom": "Erreur driver (IGBT)",
+     "famille": "SC",
+     "note": "Couper l'alimentation pour réarmer."
+    },
+    {
+     "code": "E35",
+     "nom": "Erreur de thermistance",
+     "famille": "MOT"
+    },
+    {
+     "code": "E36",
+     "nom": "Erreur du frein",
+     "famille": "MBR",
+     "note": "Temps de contrôle du frein : b124."
+    },
+    {
+     "code": "E37",
+     "nom": "Arrêt de sécurité GS1 / GS2",
+     "famille": "STO",
+     "note": "Revoir b145."
+    },
+    {
+     "code": "E38",
+     "nom": "Surcharge à basse vitesse",
+     "famille": "OLI",
+     "note": "Vitesse de 0,2 Hz ou moins."
+    },
+    {
+     "code": "E40",
+     "nom": "Connexion de la console",
+     "famille": "KEY",
+     "note": "Détection désactivée si b165 = 02."
+    },
+    {
+     "code": "E41",
+     "nom": "Erreur de communication Modbus",
+     "famille": "COM",
+     "note": "Comportement réglé dans C076."
+    },
+    {
+     "code": "E43",
+     "nom": "Erreur DriveProgramming",
+     "famille": "PAR",
+     "jusqua": "E45",
+     "note": "E43 à E45 : erreur du programme. Voir le manuel DriveProgramming."
+    },
+    {
+     "code": "E50",
+     "nom": "Défaut utilisateur DriveProgramming",
+     "famille": "EXT",
+     "jusqua": "E59",
+     "note": "E50 à E59 : défaut déclenché par le programme de l'utilisateur."
+    },
+    {
+     "code": "E60",
+     "nom": "Erreur de la carte option",
+     "famille": "OPT",
+     "jusqua": "E68",
+     "note": "E60 à E68 : voir le manuel de la carte option."
+    },
+    {
+     "code": "E69",
+     "nom": "Délai de la carte option dépassé",
+     "famille": "OPT"
+    },
+    {
+     "code": "E80",
+     "nom": "Codeur débranché",
+     "famille": "ENC",
+     "note": "Revoir P077 et P015."
+    },
+    {
+     "code": "E81",
+     "nom": "Survitesse",
+     "famille": "OS",
+     "note": "Revoir P026 et le nombre d'impulsions P011."
+    },
+    {
+     "code": "E83",
+     "nom": "Position hors plage",
+     "famille": "LIM",
+     "note": "Revoir P072 et P073."
+    },
+    {
+     "code": "E99",
+     "nom": "Erreur d'autodiagnostic STO",
+     "famille": "STO"
+    }
+   ]
+  },
+  {
+   "marque": "Delta",
+   "serie": "VFD-EL",
+   "ascenseur": false,
+   "type": "variateur",
+   "complet": true,
+   "verifie": "manuel",
+   "source": {
+    "titre": "VFD-EL User Manual V1.02 (2008)",
+    "url": "https://static.chipdip.ru/lib/333/DOC032333140.pdf"
+   },
+   "codes": [
+    {
+     "code": "oc",
+     "nom": "Surintensité",
+     "famille": "OC"
+    },
+    {
+     "code": "ov",
+     "nom": "Surtension",
+     "famille": "OV"
+    },
+    {
+     "code": "oH1",
+     "nom": "Surchauffe du radiateur",
+     "famille": "OH"
+    },
+    {
+     "code": "Lv",
+     "nom": "Sous-tension",
+     "famille": "UV"
+    },
+    {
+     "code": "oL",
+     "nom": "Surcharge du variateur",
+     "famille": "OLI",
+     "note": "Admet 150 % du courant nominal pendant 60 secondes au maximum."
+    },
+    {
+     "code": "oL1",
+     "nom": "Surcharge électronique interne",
+     "famille": "OLM",
+     "note": "Revoir Pr.07.00."
+    },
+    {
+     "code": "oL2",
+     "nom": "Surcharge moteur (surcouple)",
+     "famille": "OLM",
+     "note": "Revoir Pr.06.03 à Pr.06.05."
+    },
+    {
+     "code": "HPF1",
+     "nom": "Erreur matérielle : limitation de courant (CC)",
+     "famille": "INT",
+     "note": "Le manuel demande un retour usine."
+    },
+    {
+     "code": "HPF2",
+     "nom": "Erreur matérielle : surtension (OV)",
+     "famille": "INT",
+     "note": "Le manuel demande un retour usine."
+    },
+    {
+     "code": "HPF3",
+     "nom": "Erreur matérielle : défaut de terre (GFF)",
+     "famille": "INT",
+     "note": "Le manuel demande un retour usine."
+    },
+    {
+     "code": "HPF4",
+     "nom": "Erreur matérielle : surintensité (OC)",
+     "famille": "INT",
+     "note": "Le manuel demande un retour usine."
+    },
+    {
+     "code": "bb",
+     "nom": "Base Block externe",
+     "famille": "INFO",
+     "note": "Une entrée B.B a coupé la sortie. Désactiver l'entrée pour repartir. Voir Pr.08.07."
+    },
+    {
+     "code": "ocA",
+     "nom": "Surintensité en accélération",
+     "famille": "OC",
+     "note": "Vérifier aussi le boost de couple Pr.07.02."
+    },
+    {
+     "code": "ocd",
+     "nom": "Surintensité en décélération",
+     "famille": "OC"
+    },
+    {
+     "code": "ocn",
+     "nom": "Surintensité à vitesse constante",
+     "famille": "OC"
+    },
+    {
+     "code": "EF",
+     "nom": "Défaut externe",
+     "famille": "EXT",
+     "note": "Entrées MI3 à MI9."
+    },
+    {
+     "code": "cF1.0",
+     "nom": "EEPROM interne : écriture impossible",
+     "famille": "INT",
+     "note": "Le manuel demande un retour usine."
+    },
+    {
+     "code": "cF1.1",
+     "nom": "EEPROM interne : écriture impossible",
+     "famille": "INT",
+     "note": "Le manuel demande un retour usine."
+    },
+    {
+     "code": "cF2.0",
+     "nom": "EEPROM interne : lecture impossible",
+     "famille": "MEM"
+    },
+    {
+     "code": "cF2.1",
+     "nom": "EEPROM interne : lecture impossible",
+     "famille": "MEM"
+    },
+    {
+     "code": "cF3.0",
+     "nom": "Erreur phase U",
+     "famille": "INT",
+     "note": "Le manuel demande un retour usine."
+    },
+    {
+     "code": "cF3.1",
+     "nom": "Erreur phase V",
+     "famille": "INT",
+     "note": "Le manuel demande un retour usine."
+    },
+    {
+     "code": "cF3.2",
+     "nom": "Erreur phase W",
+     "famille": "INT",
+     "note": "Le manuel demande un retour usine."
+    },
+    {
+     "code": "cF3.3",
+     "nom": "Erreur OV ou LV",
+     "famille": "INT",
+     "note": "Le manuel demande un retour usine."
+    },
+    {
+     "code": "cF3.4",
+     "nom": "Erreur du capteur de température",
+     "famille": "INT",
+     "note": "Le manuel demande un retour usine."
+    },
+    {
+     "code": "GFF",
+     "nom": "Défaut de terre",
+     "famille": "GF",
+     "note": "Module IGBT peut-être endommagé."
+    },
+    {
+     "code": "cFA",
+     "nom": "Échec de l'accélération / décélération automatique",
+     "famille": "LIM",
+     "note": "Énergie renvoyée trop forte ou variation brusque de la charge."
+    },
+    {
+     "code": "cE--",
+     "nom": "Erreur de communication RS485",
+     "famille": "COM",
+     "note": "Voir le groupe de paramètres 9."
+    },
+    {
+     "code": "codE",
+     "nom": "Échec de la protection logicielle",
+     "famille": "INT",
+     "note": "Le manuel demande un retour usine."
+    },
+    {
+     "code": "AErr",
+     "nom": "Erreur du signal analogique",
+     "famille": "AI",
+     "note": "Vérifier le câblage de ACI."
+    },
+    {
+     "code": "FbE",
+     "nom": "Erreur du signal de retour PID",
+     "famille": "PID",
+     "note": "Revoir Pr.10.01 et Pr.10.08."
+    },
+    {
+     "code": "PHL",
+     "nom": "Perte de phase",
+     "famille": "IPH"
     }
    ]
   },
@@ -8247,19 +9011,19 @@
      "code": "16",
      "nom": "Mouvement involontaire",
      "famille": "UCM",
-     "note": "بعد إصلاح السبب: اضغط EXIT مدة 60 ثانية لإزالة العطل."
+     "note": "Après réparation de la cause : appuyer 60 secondes sur EXIT pour effacer le défaut."
     },
     {
      "code": "17",
      "nom": "Frein moteur",
      "famille": "MBR",
-     "note": "بعد إصلاح السبب: اضغط EXIT مدة 60 ثانية لإزالة العطل."
+     "note": "Après réparation de la cause : appuyer 60 secondes sur EXIT pour effacer le défaut."
     },
     {
      "code": "18",
      "nom": "Mouvement en sens inverse",
      "famille": "CMD",
-     "note": "بعد إصلاح السبب: اضغط EXIT مدة 60 ثانية لإزالة العطل."
+     "note": "Après réparation de la cause : appuyer 60 secondes sur EXIT pour effacer le défaut."
     },
     {
      "code": "19",
@@ -8275,7 +9039,7 @@
      "code": "21",
      "nom": "Court-circuit ML",
      "famille": "MAG",
-     "note": "بعد إصلاح السبب: اضغط EXIT مدة 60 ثانية لإزالة العطل."
+     "note": "Après réparation de la cause : appuyer 60 secondes sur EXIT pour effacer le défaut."
     }
    ]
   },
@@ -8295,55 +9059,55 @@
      "code": "1",
      "nom": "Mouvement involontaire (Inverse movement)",
      "famille": "UCM",
-     "note": "أصلح السبب أولاً ثم اضغط ESC باستمرار حتى يختفي العطل."
+     "note": "Réparer d'abord la cause, puis maintenir ESC jusqu'à ce que le défaut disparaisse."
     },
     {
      "code": "2",
      "nom": "Mouvement en sens inverse",
      "famille": "CMD",
-     "note": "أصلح السبب أولاً ثم اضغط ESC باستمرار حتى يختفي العطل."
+     "note": "Réparer d'abord la cause, puis maintenir ESC jusqu'à ce que le défaut disparaisse."
     },
     {
      "code": "3",
      "nom": "Court-circuit ML",
      "famille": "MAG",
-     "note": "أصلح السبب أولاً ثم اضغط ESC باستمرار حتى يختفي العطل."
+     "note": "Réparer d'abord la cause, puis maintenir ESC jusqu'à ce que le défaut disparaisse."
     },
     {
      "code": "4",
      "nom": "Pontage (Bridging error)",
      "famille": "BRIDGE",
-     "note": "أصلح السبب أولاً ثم اضغط ESC باستمرار حتى يختفي العطل."
+     "note": "Réparer d'abord la cause, puis maintenir ESC jusqu'à ce que le défaut disparaisse."
     },
     {
      "code": "5",
      "nom": "Contact du limiteur de vitesse (Reg. switch)",
      "famille": "GOV",
-     "note": "أصلح السبب أولاً ثم اضغط ESC باستمرار حتى يختفي العطل."
+     "note": "Réparer d'abord la cause, puis maintenir ESC jusqu'à ce que le défaut disparaisse."
     },
     {
      "code": "6",
      "nom": "Court-circuit serrure",
      "famille": "BRIDGE",
-     "note": "أصلح السبب أولاً ثم اضغط ESC باستمرار حتى يختفي العطل."
+     "note": "Réparer d'abord la cause, puis maintenir ESC jusqu'à ce que le défaut disparaisse."
     },
     {
      "code": "7",
      "nom": "Surveillance du frein moteur",
      "famille": "MBR",
-     "note": "أصلح السبب أولاً ثم اضغط ESC باستمرار حتى يختفي العطل."
+     "note": "Réparer d'abord la cause, puis maintenir ESC jusqu'à ce que le défaut disparaisse."
     },
     {
      "code": "8",
      "nom": "Survitesse",
      "famille": "OS",
-     "note": "أصلح السبب أولاً ثم اضغط ESC باستمرار حتى يختفي العطل."
+     "note": "Réparer d'abord la cause, puis maintenir ESC jusqu'à ce que le défaut disparaisse."
     },
     {
      "code": "9",
      "nom": "Retour contacteurs KRC",
      "famille": "CON",
-     "note": "أصلح السبب أولاً ثم اضغط ESC باستمرار حتى يختفي العطل."
+     "note": "Réparer d'abord la cause, puis maintenir ESC jusqu'à ce que le défaut disparaisse."
     }
    ]
   },
@@ -8363,43 +9127,43 @@
      "code": "01",
      "nom": "Communication cabine (CAN1)",
      "famille": "LCOM",
-     "note": "تأكد من مرور GND على جانبي CANH وCANL في الكابل المرن."
+     "note": "Vérifier que GND passe de chaque côté de CANH et CANL dans le câble pendentif."
     },
     {
      "code": "02",
      "nom": "Communication paliers (CAN2)",
      "famille": "LCOM",
-     "note": "تأكد من وجود مقاومة نهاية الخط."
+     "note": "Vérifier la présence de la résistance de fin de ligne."
     },
     {
      "code": "03",
      "nom": "Porte ne se ferme pas",
      "famille": "DCLOSE",
-     "note": "الإعداد B05 (زمن انتظار القفل). افحص ريليهات الغلق A3-B3 في بطاقة الكابينة."
+     "note": "Réglage B05 (attente de la serrure). Contrôler les relais de fermeture A3-B3 de la carte cabine."
     },
     {
      "code": "04",
      "nom": "Porte ne s'ouvre pas",
      "famille": "DOPEN",
-     "note": "افحص ريليهات الفتح A5-B5 في بطاقة الكابينة."
+     "note": "Contrôler les relais d'ouverture A5-B5 de la carte cabine."
     },
     {
      "code": "05",
      "nom": "Hors zone de travail",
      "famille": "MAG",
-     "note": "افحص إشارة الإنكودر ومكان مغناطيسات الطوابق."
+     "note": "Contrôler le signal du codeur et la position des aimants d'étage."
     },
     {
      "code": "06",
      "nom": "Temps grande vitesse dépassé",
      "famille": "TRAVEL",
-     "note": "الإعداد B06."
+     "note": "Réglage B06."
     },
     {
      "code": "07",
      "nom": "ML1/ML2 absent à l'approche",
      "famille": "MAG",
-     "note": "راجع منحنيات التباطؤ I02 وI03 وI04 وأعد تعريف البئر."
+     "note": "Revoir les courbes de ralentissement I02, I03 et I04, puis refaire l'apprentissage de la gaine."
     },
     {
      "code": "08",
@@ -8455,19 +9219,19 @@
      "code": "18",
      "nom": "Contact UCM, machine sans réducteur",
      "famille": "MBR",
-     "note": "البطاقة تراقب ميكروسويتش الفرامل."
+     "note": "La carte surveille le microcontact du frein."
     },
     {
      "code": "19",
      "nom": "Contact UCM, machine à réducteur",
      "famille": "GOV",
-     "note": "البطاقة تراقب كونتاكت بوبينة محدد السرعة."
+     "note": "La carte surveille le contact de la bobine du limiteur de vitesse."
     },
     {
      "code": "20",
      "nom": "Sécurité porte cabine et palière absente",
      "famille": "DCLOSE",
-     "note": "إن لم يوجد قاطع نهاية للباب فراجع C06."
+     "note": "Si la porte n'a pas de fin de course, voir C06."
     },
     {
      "code": "21",
@@ -8503,13 +9267,13 @@
      "code": "27",
      "nom": "Dépassement de temps programme",
      "famille": "PAR",
-     "note": "راجع إعدادات الأزمنة."
+     "note": "Revoir les temporisations."
     },
     {
      "code": "28",
      "nom": "Secours UPS non terminé",
      "famille": "RESC",
-     "note": "الإعداد H03."
+     "note": "Réglage H03."
     },
     {
      "code": "29",
@@ -8520,13 +9284,13 @@
      "code": "30",
      "nom": "Mise à niveau non terminée",
      "famille": "TRAVEL",
-     "note": "الإعداد B32."
+     "note": "Réglage B32."
     },
     {
      "code": "31",
      "nom": "ML1/ML2 absent en zone de porte",
      "famille": "MAG",
-     "note": "راجع منحنيات التباطؤ I02 وI03 وI04."
+     "note": "Revoir les courbes de ralentissement I02, I03 et I04."
     },
     {
      "code": "32",
@@ -8542,7 +9306,7 @@
      "code": "34",
      "nom": "Destination perdue",
      "famille": "CPU",
-     "note": "الدليل يطلب الاتصال بالمورّد."
+     "note": "Le manuel demande de contacter le fournisseur."
     },
     {
      "code": "35",
@@ -8563,7 +9327,7 @@
      "code": "38",
      "nom": "Pas de mouvement",
      "famille": "TRAVEL",
-     "note": "افحص مخارج السرعة والاتجاه وإعدادات المغيّر."
+     "note": "Contrôler les sorties de vitesse et de sens et les réglages du variateur."
     },
     {
      "code": "39",
@@ -8574,7 +9338,7 @@
      "code": "40",
      "nom": "Temps petite vitesse dépassé",
      "famille": "TRAVEL",
-     "note": "الإعداد B07."
+     "note": "Réglage B07."
     },
     {
      "code": "41",
@@ -8600,7 +9364,7 @@
      "code": "49",
      "nom": "Étage non trouvé en montée",
      "famille": "MAG",
-     "note": "افحص أيضاً 817 و818."
+     "note": "Contrôler aussi 817 et 818."
     }
    ]
   },
@@ -8635,13 +9399,13 @@
      "code": "04",
      "nom": "Communication carte ENCA",
      "famille": "ENC",
-     "note": "افحص الكابل المسطح بين ENCA وArcode وLED البطاقة ونوع الإنكودر."
+     "note": "Contrôler la nappe entre ENCA et Arcode, la LED de la carte et le type de codeur."
     },
     {
      "code": "05",
      "nom": "Configuration DIP switch",
      "famille": "CPU",
-     "note": "الدليل يطلب الاتصال بـ ARKEL."
+     "note": "Le manuel demande de contacter ARKEL."
     },
     {
      "code": "06",
@@ -8657,25 +9421,25 @@
      "code": "08",
      "nom": "Courant longtemps proche de la limite du variateur",
      "famille": "OLI",
-     "note": "تحقق من التوازن ومن فتح الفرامل."
+     "note": "Vérifier l'équilibrage et l'ouverture du frein."
     },
     {
      "code": "10",
      "nom": "Contacteurs principaux : chute non détectée",
      "famille": "CON",
-     "note": "يجب أن يكون مدخل KRC فعالاً عندما تسقط الكونتاكتورات."
+     "note": "L'entrée KRC doit être active quand les contacteurs retombent."
     },
     {
      "code": "11",
      "nom": "Contacteurs principaux : collage non détecté",
      "famille": "CON",
-     "note": "إن وصل 140 ولم يصل 140P فافحص بطاقة شنط الأبواب."
+     "note": "Si 140 arrive sans 140P, contrôler la carte de pontage de porte."
     },
     {
      "code": "12",
      "nom": "Frein : fermeture non détectée",
      "famille": "MBR",
-     "note": "يجب أن تصل إشارة 100 إلى BRC والفرامل مغلقة."
+     "note": "Le signal 100 doit arriver sur BRC quand le frein est fermé."
     },
     {
      "code": "13",
@@ -8686,19 +9450,19 @@
      "code": "14",
      "nom": "Surtension bus DC",
      "famille": "OV",
-     "note": "جهد الشبكة يجب ألا يتجاوز 420V. افحص مقاومة الفرملة."
+     "note": "La tension réseau ne doit pas dépasser 420 V. Contrôler la résistance de freinage."
     },
     {
      "code": "15",
      "nom": "Sous-tension bus DC",
      "famille": "UV",
-     "note": "جهد الشبكة يجب ألا ينزل تحت 340V."
+     "note": "La tension réseau ne doit pas descendre sous 340 V."
     },
     {
      "code": "16",
      "nom": "Défaut module de puissance (IPM)",
      "famille": "SC",
-     "note": "في الصيانة: أوقف المصعد بضغط الزرين معاً. في الخدمة العادية افحص مقاومة الفرملة وسلسلة الأمان."
+     "note": "En inspection : arrêter en appuyant sur les deux boutons ensemble. En service normal, contrôler la résistance de freinage et la chaîne de sécurité."
     },
     {
      "code": "17",
@@ -8734,7 +9498,7 @@
      "code": "23",
      "nom": "Alimentation 24V faible",
      "famille": "V24",
-     "note": "أقل من 20VDC."
+     "note": "Moins de 20 VDC."
     },
     {
      "code": "24",
@@ -8760,19 +9524,19 @@
      "code": "28",
      "nom": "Signal EN absent",
      "famille": "CON",
-     "note": "يجب أن تصل إشارة 100 إلى EN عند غلق الكونتاكتورات. راجع إعداد بطاقة شنط الأبواب."
+     "note": "Le signal 100 doit arriver sur EN quand les contacteurs ferment. Revoir le réglage de la carte de pontage de porte."
     },
     {
      "code": "29",
      "nom": "Court-circuit ML1-ML2",
      "famille": "MAG",
-     "note": "عطل دائم."
+     "note": "Défaut permanent."
     },
     {
      "code": "30",
      "nom": "Ordre ML1-ML2 incorrect ou illisible",
      "famille": "MAG",
-     "note": "ML1 في الأسفل وML2 في الأعلى. عطل دائم."
+     "note": "ML1 en bas et ML2 en haut. Défaut permanent."
     },
     {
      "code": "31",
@@ -8788,13 +9552,13 @@
      "code": "33",
      "nom": "Porte(s) non verrouillée(s)",
      "famille": "DCLOSE",
-     "note": "افحص 137 و140."
+     "note": "Contrôler 137 et 140."
     },
     {
      "code": "34",
      "nom": "140 présent sans 130",
      "famille": "BRIDGE",
-     "note": "افحص توصيل سلسلة الأمان."
+     "note": "Contrôler le raccordement de la chaîne de sécurité."
     },
     {
      "code": "35",
@@ -8805,7 +9569,7 @@
      "code": "36",
      "nom": "Codeur absolu (Elgo LIMAX)",
      "famille": "ENC",
-     "note": "انظر شاشة \"Limax Durumu\" في قائمة Info."
+     "note": "Voir l'écran « Limax Durumu » dans le menu Info."
     },
     {
      "code": "37",
@@ -8816,7 +9580,7 @@
      "code": "38",
      "nom": "Position codeur différente des aimants",
      "famille": "ENC",
-     "note": "الفرق أكبر من 15 سم: مغناطيس تحرك أو انزلاق في الحبال أو في وصلة الإنكودر."
+     "note": "Écart supérieur à 15 cm : aimant déplacé, ou glissement des câbles ou de l'accouplement du codeur."
     },
     {
      "code": "39",
@@ -8827,13 +9591,13 @@
      "code": "40",
      "nom": "Signal séisme",
      "famille": "EMERG",
-     "note": "عطل دائم."
+     "note": "Défaut permanent."
     },
     {
      "code": "41",
      "nom": "817 n'a pas été coupé",
      "famille": "LIMSW",
-     "note": "عطل دائم."
+     "note": "Défaut permanent."
     },
     {
      "code": "42",
@@ -8844,7 +9608,7 @@
      "code": "43",
      "nom": "818 n'a pas été coupé",
      "famille": "LIMSW",
-     "note": "عطل دائم."
+     "note": "Défaut permanent."
     },
     {
      "code": "44",
@@ -8855,19 +9619,19 @@
      "code": "45",
      "nom": "Fin de course de porte",
      "famille": "DCLOSE",
-     "note": "راجع P0013 وP0020."
+     "note": "Revoir P0013 et P0020."
     },
     {
      "code": "47",
      "nom": "Résistance de freinage trop chaude",
      "famille": "BRK",
-     "note": "تأكد من قيمة المقاومة وتهويتها."
+     "note": "Vérifier la valeur de la résistance et sa ventilation."
     },
     {
      "code": "48",
      "nom": "Radiateur trop chaud",
      "famille": "OH",
-     "note": "الإعداد P0774."
+     "note": "Réglage P0774."
     },
     {
      "code": "49",
@@ -8893,13 +9657,13 @@
      "code": "53",
      "nom": "Sens codeur inversé",
      "famille": "ENC",
-     "note": "غيّر اتجاه الإنكودر من القائمة؛ مع محرك بدون ريدكتور أعد الضبط الآلي."
+     "note": "Changer le sens du codeur dans le menu ; avec un moteur sans réducteur, refaire l'auto-réglage."
     },
     {
      "code": "54",
      "nom": "Erreur OGD (maintien au départ)",
      "famille": "PAR",
-     "note": "خفّض كسب إمساك الإقلاع."
+     "note": "Réduire le gain de maintien au démarrage."
     },
     {
      "code": "55",
@@ -8925,7 +9689,7 @@
      "code": "59",
      "nom": "Cabine en sens inverse",
      "famille": "LIMSW",
-     "note": "تحقق أيضاً من اتجاه المحرك في وضع الصيانة."
+     "note": "Vérifier aussi le sens du moteur en inspection."
     },
     {
      "code": "60",
@@ -8951,7 +9715,7 @@
      "code": "65",
      "nom": "Communication carte DFC",
      "famille": "BRIDGE",
-     "note": "P1029. افحص توصيل البطاقة وتحديثها."
+     "note": "P1029. Contrôler le raccordement de la carte et sa version."
     },
     {
      "code": "66",
@@ -8974,19 +9738,19 @@
      "code": "73",
      "nom": "Accès gaine détecté",
      "famille": "PIT",
-     "note": "عطل دائم."
+     "note": "Défaut permanent."
     },
     {
      "code": "74",
      "nom": "Angle d'offset codeur introuvable",
      "famille": "ENC",
-     "note": "نوع الإنكودر خاطئ على الأرجح."
+     "note": "Type de codeur probablement erroné."
     },
     {
      "code": "75",
      "nom": "Retour verrou cabine (CML)",
      "famille": "GOV",
-     "note": "عطل دائم."
+     "note": "Défaut permanent."
     },
     {
      "code": "76",
@@ -9002,7 +9766,7 @@
      "code": "80",
      "nom": "Courant longtemps proche de la limite moteur",
      "famille": "OLM",
-     "note": "P0159 وP0429."
+     "note": "P0159 et P0429."
     },
     {
      "code": "81",
@@ -9020,31 +9784,31 @@
      "code": "83",
      "nom": "Verrou APRE non ouvert",
      "famille": "GOV",
-     "note": "P0788. عطل دائم."
+     "note": "P0788. Défaut permanent."
     },
     {
      "code": "84",
      "nom": "Verrou APRE non fermé",
      "famille": "GOV",
-     "note": "P0788 وP0804. عطل دائم."
+     "note": "P0788 et P0804. Défaut permanent."
     },
     {
      "code": "85",
      "nom": "Référence codeur",
      "famille": "ENC",
-     "note": "P0868. عجلة الإنكودر قد تنزلق."
+     "note": "P0868. La roue du codeur glisse peut-être."
     },
     {
      "code": "86",
      "nom": "UCM détecté",
      "famille": "UCM",
-     "note": "عطل دائم."
+     "note": "Défaut permanent."
     },
     {
      "code": "87",
      "nom": "Sortie de la zone de mise à niveau",
      "famille": "UCM",
-     "note": "P0075. عطل دائم."
+     "note": "P0075. Défaut permanent."
     },
     {
      "code": "88",
@@ -9056,7 +9820,7 @@
      "code": "89",
      "nom": "Cabine non tenue au départ",
      "famille": "DEV",
-     "note": "اضبط KP وKD لإمساك الإقلاع."
+     "note": "Régler KP et KD pour le maintien au démarrage."
     },
     {
      "code": "90",
@@ -9079,31 +9843,31 @@
      "code": "93",
      "nom": "Date d'entretien dépassée",
      "famille": "SRV",
-     "note": "P1005 وP1006."
+     "note": "P1005 et P1006."
     },
     {
      "code": "94",
      "nom": "Fusible éclairage cabine",
      "famille": "EXT",
-     "note": "لا توجد 220V في بطاقة الكابينة IBC-S."
+     "note": "Pas de 220 V sur la carte cabine IBC-S."
     },
     {
      "code": "95",
      "nom": "Clé de dégagement manuel (MEM / SEV)",
      "famille": "INFO",
-     "note": "مفتاح الإنقاذ اليدوي مفعّل والكهرباء موجودة: أرجعه إلى وضعه العادي."
+     "note": "La commande de secours manuelle est active alors que le courant est présent : la remettre en position normale."
     },
     {
      "code": "96",
      "nom": "Test UPS échoué",
      "famille": "RESC",
-     "note": "عطل دائم."
+     "note": "Défaut permanent."
     },
     {
      "code": "97",
      "nom": "Limite d'inversions de sens atteinte",
      "famille": "ROPE",
-     "note": "P0964. عطل دائم."
+     "note": "P0964. Défaut permanent."
     },
     {
      "code": "98",
@@ -9114,7 +9878,7 @@
      "code": "99",
      "nom": "Correction du glissement des câbles",
      "famille": "ROPE",
-     "note": "حركة التصحيح تجاوزت 100 سم: افحص انزلاق الحبال على البكرة."
+     "note": "La remise à niveau a dépassé 100 cm : contrôler le glissement des câbles sur la poulie."
     }
    ]
   },
@@ -9333,19 +10097,19 @@
      "code": "6",
      "nom": "Temps entre étages dépassé",
      "famille": "TRAVEL",
-     "note": "في السرعة البطيئة: C09."
+     "note": "En petite vitesse : C09."
     },
     {
      "code": "7",
      "nom": "Porte ne s'ouvre pas",
      "famille": "DOPEN",
-     "note": "C04 للباب A وC34 للباب B."
+     "note": "C04 pour la porte A, C34 pour la porte B."
     },
     {
      "code": "8",
      "nom": "Porte ne se ferme pas",
      "famille": "DCLOSE",
-     "note": "C03 للباب A وC33 للباب B."
+     "note": "C03 pour la porte A, C33 pour la porte B."
     },
     {
      "code": "9",
@@ -9356,13 +10120,13 @@
      "code": "11",
      "nom": "Erreur de compteur",
      "famille": "MAG",
-     "note": "رقم الطابق لا يوافق 817 / 818."
+     "note": "Le numéro d'étage ne correspond pas à 817 / 818."
     },
     {
      "code": "12",
      "nom": "Sens codeur incorrect",
      "famille": "ENC",
-     "note": "بدّل ENA مع ENB."
+     "note": "Inverser ENA et ENB."
     },
     {
      "code": "13",
@@ -9374,31 +10138,31 @@
      "code": "14",
      "nom": "Erreur bypass",
      "famille": "BRIDGE",
-     "note": "مدخل BTP فعال والمصعد في الوضع العادي: أرجع مفتاح bypass إلى وضعه."
+     "note": "L'entrée BTP est active en mode normal : remettre la clé de bypass en place."
     },
     {
      "code": "15",
      "nom": "Étage de parking incorrect",
      "famille": "PAR",
-     "note": "B04 يجب ألا يتجاوز A01-1."
+     "note": "B04 ne doit pas dépasser A01-1."
     },
     {
      "code": "16",
      "nom": "Étage incendie incorrect",
      "famille": "PAR",
-     "note": "B05 يجب ألا يتجاوز A01-1."
+     "note": "B05 ne doit pas dépasser A01-1."
     },
     {
      "code": "18",
      "nom": "Cabine ne répond pas",
      "famille": "LCOM",
-     "note": "A18. راقب LED BE وLE."
+     "note": "A18. Observer les LED BE et LE."
     },
     {
      "code": "19",
      "nom": "Communication paliers",
      "famille": "LCOM",
-     "note": "A19. راقب LED BE وLE."
+     "note": "A19. Observer les LED BE et LE."
     },
     {
      "code": "20",
@@ -9409,13 +10173,13 @@
      "code": "21",
      "nom": "HU-HD absents",
      "famille": "LIMSW",
-     "note": "A11. قواطع السرعة العالية HU وHD."
+     "note": "A11. Contacts de grande vitesse HU et HD."
     },
     {
      "code": "22",
      "nom": "Température moteur de porte",
      "famille": "EXT",
-     "note": "المدخل DTP."
+     "note": "Entrée DTP."
     },
     {
      "code": "23",
@@ -9437,19 +10201,19 @@
      "code": "26",
      "nom": "Température local machine",
      "famille": "MROOM",
-     "note": "B43 هو الحد الأعلى."
+     "note": "B43 est la limite haute."
     },
     {
      "code": "27",
      "nom": "Défaut variateur",
      "famille": "VFDF",
-     "note": "المدخل DER."
+     "note": "Entrée DER."
     },
     {
      "code": "29",
      "nom": "Contacteur collé",
      "famille": "CON",
-     "note": "المدخل CNT."
+     "note": "Entrée CNT."
     },
     {
      "code": "30",
@@ -9501,7 +10265,7 @@
      "code": "40",
      "nom": "Contacts de porte ouverts, porte fermée",
      "famille": "DCLOSE",
-     "note": "KL1 وKL2."
+     "note": "KL1 et KL2."
     },
     {
      "code": "41",
@@ -9549,7 +10313,7 @@
      "code": "55",
      "nom": "Piston : stop haut (hydraulique)",
      "famille": "LIMSW",
-     "note": "عطل دائم يُمسح يدوياً بعد الفحص."
+     "note": "Défaut permanent, à effacer à la main après contrôle."
     },
     {
      "code": "56",
@@ -9573,13 +10337,13 @@
      "code": "59",
      "nom": "Autorisation de marche absente 1 (GMV NGV-A3)",
      "famille": "HYD",
-     "note": "RDY وRUN مفتوحان معاً."
+     "note": "RDY et RUN ouverts ensemble."
     },
     {
      "code": "60",
      "nom": "Autorisation de marche absente 2 (GMV NGV-A3)",
      "famille": "HYD",
-     "note": "RDY وRUN مغلقان معاً."
+     "note": "RDY et RUN fermés ensemble."
     },
     {
      "code": "61",
@@ -9600,13 +10364,13 @@
      "code": "64",
      "nom": "Frein resté ouvert",
      "famille": "MBR",
-     "note": "BR1 وBR2."
+     "note": "BR1 et BR2."
     },
     {
      "code": "65",
      "nom": "Frein non ouvert",
      "famille": "MBR",
-     "note": "BR1 وBR2."
+     "note": "BR1 et BR2."
     },
     {
      "code": "66",
@@ -9643,13 +10407,13 @@
      "code": "73",
      "nom": "Contact limiteur erreur 1",
      "famille": "GOV",
-     "note": "SGO والبوبينة A3."
+     "note": "SGO et bobine A3."
     },
     {
      "code": "74",
      "nom": "Contact limiteur erreur 2",
      "famille": "GOV",
-     "note": "SGO والبوبينة A3."
+     "note": "SGO et bobine A3."
     },
     {
      "code": "75",
@@ -9697,7 +10461,7 @@
      "code": "87",
      "nom": "Réarmement inspection cuvette",
      "famille": "PIT",
-     "note": "يجب تدوير مفتاح KRR مرة والأبواب مغلقة."
+     "note": "Tourner une fois la clé KRR, portes fermées."
     },
     {
      "code": "88",
@@ -9713,7 +10477,7 @@
      "code": "90",
      "nom": "Port CAN du groupe",
      "famille": "PAR",
-     "note": "A18 وA19 وA20."
+     "note": "A18, A19 et A20."
     },
     {
      "code": "91",
@@ -9724,7 +10488,7 @@
      "code": "92",
      "nom": "Communication fond de cuvette (SPB)",
      "famille": "LCOM",
-     "note": "A19 وA23."
+     "note": "A19 et A23."
     }
    ]
   },
@@ -9769,7 +10533,7 @@
      "code": "6",
      "nom": "Temps entre étages dépassé",
      "famille": "TRAVEL",
-     "note": "C08 وC09."
+     "note": "C08 et C09."
     },
     {
      "code": "7",
@@ -9802,7 +10566,7 @@
      "code": "12",
      "nom": "Sens codeur incorrect",
      "famille": "ENC",
-     "note": "بدّل ENA مع ENB."
+     "note": "Inverser ENA et ENB."
     },
     {
      "code": "13",
@@ -9866,7 +10630,7 @@
      "code": "28",
      "nom": "Erreur de mise à niveau",
      "famille": "MAG",
-     "note": "MKU وMKD."
+     "note": "MKU et MKD."
     },
     {
      "code": "29",
@@ -9918,7 +10682,7 @@
      "code": "38",
      "nom": "Pas de mouvement",
      "famille": "TRAVEL",
-     "note": "C21. اجعله 0 إن كان RUN غير مستعمل."
+     "note": "C21. Mettre 0 si RUN n'est pas utilisé."
     },
     {
      "code": "39",
@@ -10055,13 +10819,13 @@
      "code": "64",
      "nom": "Frein resté ouvert",
      "famille": "MBR",
-     "note": "BR1 وBR2."
+     "note": "BR1 et BR2."
     },
     {
      "code": "65",
      "nom": "Frein non ouvert",
      "famille": "MBR",
-     "note": "BR1 وBR2."
+     "note": "BR1 et BR2."
     },
     {
      "code": "66",
@@ -10173,7 +10937,7 @@
      "code": "H5",
      "nom": "Surcharge cabine (AsiriYuk)",
      "famille": "OVLOAD",
-     "note": "المدخل 804."
+     "note": "Entrée 804."
     },
     {
      "code": "H6",
@@ -10199,19 +10963,19 @@
      "code": "H19",
      "nom": "Tension basse (DusukVoltaj)",
      "famille": "V24",
-     "note": "تغذية البطاقة أقل من 17V."
+     "note": "Alimentation de la carte inférieure à 17 V."
     },
     {
      "code": "H.22",
      "nom": "Défaut variateur (SURUCU HATA)",
      "famille": "VFDF",
-     "note": "المدخل ST."
+     "note": "Entrée ST."
     },
     {
      "code": "H.24",
      "nom": "Séisme (Deprem)",
      "famille": "EMERG",
-     "note": "المدخل 815."
+     "note": "Entrée 815."
     },
     {
      "code": "H.25",
@@ -10222,7 +10986,7 @@
      "code": "H.26",
      "nom": "UCM",
      "famille": "UCM",
-     "note": "الإعداد 51. بعد إصلاح السبب: ESC مدة 5 ثوانٍ."
+     "note": "Réglage 51. Après réparation de la cause : ESC pendant 5 secondes."
     },
     {
      "code": "Uygun Konuma Al",
@@ -10233,25 +10997,25 @@
      "code": "TersYondeHareket",
      "nom": "Mouvement en sens inverse",
      "famille": "MAG",
-     "note": "بدّل مكان ML1 وML2. ثم ESC مدة 5 ثوانٍ."
+     "note": "Inverser ML1 et ML2, puis ESC pendant 5 secondes."
     },
     {
      "code": "istemDisiHareket",
      "nom": "Mouvement involontaire",
      "famille": "UCM",
-     "note": "بعد إصلاح السبب: ESC مدة 5 ثوانٍ."
+     "note": "Après réparation de la cause : ESC pendant 5 secondes."
     },
     {
      "code": "M.Freni Hatasi",
      "nom": "Frein moteur",
      "famille": "MBR",
-     "note": "الإعداد 43 والمدخل BRK. بعد إصلاح السبب: ESC مدة 5 ثوانٍ."
+     "note": "Réglage 43 et entrée BRK. Après réparation de la cause : ESC pendant 5 secondes."
     },
     {
      "code": "Sinyal Kisa Devre",
      "nom": "Court-circuit signaux d'afficheur",
      "famille": "V24",
-     "note": "قصر في أسلاك شاشات الطوابق أو الكابينة."
+     "note": "Court-circuit dans les fils des afficheurs d'étage ou de cabine."
     },
     {
      "code": "ML KisaDevre",
@@ -10282,7 +11046,7 @@
      "code": "Reg.Bob.Birakmadi",
      "nom": "Bobine du limiteur restée collée",
      "famille": "GOV",
-     "note": "بعد إصلاح السبب: ESC مدة 5 ثوانٍ."
+     "note": "Après réparation de la cause : ESC pendant 5 secondes."
     }
    ]
   },
@@ -10332,7 +11096,7 @@
      "code": "07",
      "nom": "Contact de serrure palière ponté",
      "famille": "BRIDGE",
-     "note": "القفل يبقى مغلقاً 3 ثوانٍ بعد فتح الباب."
+     "note": "La serrure reste fermée 3 secondes après l'ouverture de la porte."
     },
     {
      "code": "08",
@@ -10368,13 +11132,13 @@
      "code": "16",
      "nom": "Ralentissement haut trop court",
      "famille": "LIMSW",
-     "note": "زد المسافة حسب السرعة الاسمية."
+     "note": "Augmenter la distance selon la vitesse nominale."
     },
     {
      "code": "17",
      "nom": "Ralentissement bas trop court",
      "famille": "LIMSW",
-     "note": "زد المسافة حسب السرعة الاسمية."
+     "note": "Augmenter la distance selon la vitesse nominale."
     },
     {
      "code": "18",
@@ -10441,13 +11205,13 @@
      "code": "31",
      "nom": "Glissement : mouvement à l'arrêt",
      "famille": "UCM",
-     "note": "الإنكودر يرى حركة والمصعد متوقف: افحص الفرامل والحبال."
+     "note": "Le codeur voit un mouvement alors que l'ascenseur est arrêté : contrôler le frein et les câbles."
     },
     {
      "code": "32",
      "nom": "Sécurité coupée en marche",
      "famille": "CHAIN",
-     "note": "قد يكون السبب قفل باب."
+     "note": "Une serrure de porte peut en être la cause."
     },
     {
      "code": "33",
@@ -10458,19 +11222,19 @@
      "code": "34",
      "nom": "Contacteur moteur 1 (K1)",
      "famille": "CON",
-     "note": "Y2 وX15."
+     "note": "Y2 et X15."
     },
     {
      "code": "35",
      "nom": "Contacteur de frein (K8)",
      "famille": "MBR",
-     "note": "Y0 وX17."
+     "note": "Y0 et X17."
     },
     {
      "code": "36",
      "nom": "Contacteur moteur 2 (K2)",
      "famille": "CON",
-     "note": "Y3 وX16."
+     "note": "Y3 et X16."
     },
     {
      "code": "37",
@@ -10481,7 +11245,7 @@
      "code": "38",
      "nom": "Contact de frein",
      "famille": "MBR",
-     "note": "X22 وX23."
+     "note": "X22 et X23."
     },
     {
      "code": "39",
@@ -10569,6 +11333,122 @@
      "famille": "WELL"
     }
    ]
+  }
+ ],
+ "manquants": [
+  {
+   "marque": "Arkel",
+   "serie": "ARCUBE",
+   "ascenseur": true,
+   "raison": "La liste des défauts n'a pas été trouvée dans une source ouverte. Le manuel Arkel est réservé aux clients."
+  },
+  {
+   "marque": "Arkel",
+   "serie": "ARL-200",
+   "ascenseur": true,
+   "raison": "La liste des défauts n'a pas été trouvée dans une source ouverte. Le manuel Arkel est réservé aux clients."
+  },
+  {
+   "marque": "Arkel",
+   "serie": "ARL-500",
+   "ascenseur": true,
+   "raison": "La liste des défauts n'a pas été trouvée dans une source ouverte. Le manuel Arkel est réservé aux clients."
+  },
+  {
+   "marque": "Arkel",
+   "serie": "ARL-700",
+   "ascenseur": true,
+   "raison": "La liste des défauts n'a pas été trouvée dans une source ouverte. Le manuel Arkel est réservé aux clients."
+  },
+  {
+   "marque": "Hedefsan",
+   "serie": "HD One XS",
+   "ascenseur": true,
+   "raison": "Le manuel ouvert de ce modèle ne contient pas de tableau de défauts."
+  },
+  {
+   "marque": "Hedefsan",
+   "serie": "HD Eko 10",
+   "ascenseur": true,
+   "raison": "Le manuel ouvert de ce modèle ne contient pas de tableau de défauts."
+  },
+  {
+   "marque": "Asronik",
+   "serie": "Tous modèles",
+   "ascenseur": true,
+   "raison": "Aucune liste de défauts trouvée. Si l'armoire contient un variateur Yaskawa L1000, chercher son code dans Yaskawa."
+  },
+  {
+   "marque": "Fuji Electric",
+   "serie": "FRENIC-Lift LM2A",
+   "ascenseur": true,
+   "raison": "La liste des défauts n'a pas été trouvée dans une source ouverte."
+  },
+  {
+   "marque": "KONE",
+   "serie": "Tous modèles",
+   "ascenseur": true,
+   "raison": "La liste des défauts n'a pas été trouvée dans une source ouverte."
+  },
+  {
+   "marque": "Otis",
+   "serie": "Tous modèles",
+   "ascenseur": true,
+   "raison": "La liste des défauts n'a pas été trouvée dans une source ouverte."
+  },
+  {
+   "marque": "Schindler",
+   "serie": "Tous modèles",
+   "ascenseur": true,
+   "raison": "La liste des défauts n'a pas été trouvée dans une source ouverte."
+  },
+  {
+   "marque": "Ziehl-Abegg",
+   "serie": "ZAdyn / ZETADYN",
+   "ascenseur": true,
+   "raison": "La liste des défauts n'a pas été trouvée dans une source ouverte."
+  },
+  {
+   "marque": "Monarch / Inovance",
+   "serie": "NICE3000",
+   "ascenseur": true,
+   "raison": "La liste des défauts n'a pas été trouvée dans une source ouverte."
+  },
+  {
+   "marque": "Yaskawa",
+   "serie": "V1000, GA500, GA700",
+   "ascenseur": false,
+   "raison": "La liste des défauts n'a pas été trouvée dans une source ouverte."
+  },
+  {
+   "marque": "Schneider Electric",
+   "serie": "Altivar 12, 31, 312, 71",
+   "ascenseur": false,
+   "raison": "La liste des défauts n'a pas été trouvée dans une source ouverte."
+  },
+  {
+   "marque": "Delta",
+   "serie": "VFD-E, VFD-M, MS300, C2000",
+   "ascenseur": false,
+   "raison": "La liste des défauts n'a pas été trouvée dans une source ouverte."
+  },
+  {
+   "marque": "Rockwell / Allen-Bradley",
+   "serie": "PowerFlex",
+   "ascenseur": false,
+   "raison": "La liste des défauts n'a pas été trouvée dans une source ouverte."
+  },
+  {
+   "marque": "Nidec / Control Techniques",
+   "serie": "Unidrive, Commander",
+   "ascenseur": false,
+   "raison": "La liste des défauts n'a pas été trouvée dans une source ouverte."
+  },
+  {
+   "marque": "Eaton",
+   "serie": "PowerXL",
+   "ascenseur": false,
+   "raison": "La liste des défauts n'a pas été trouvée dans une source ouverte."
   }
  ]
 }

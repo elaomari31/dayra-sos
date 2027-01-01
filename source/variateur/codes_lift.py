@@ -356,3 +356,108 @@ add("ABB", "ACL30 (Elevator)", "ACL30 elevator drive User's Manual (B)", "https:
 2405|Brake slip (alarme)|MBR|الفرامل تنزلق: أوقف المصعد وافحص الفرامل.
 2406|LVL time over (alarme)|CMD
 """)
+
+# The display shows Turkish text and no number. The printed manual hyphenates "Topraklama Ko-ruma".
+add("Hedefsan", "HD Driver", "HD Driver User Manual (TR/EN)", "https://hedefsan.net/assets/dokumanlar/HD-Driver-User-Manual-EN.pdf", "HD-Driver-User-Manual-EN.pdf", """
+Aşırı Akım|Surintensité (OverCurrent)|OC|قد يكون السبب أيضاً نقص طور في الخرج أو إنكودر تالف.
+Akım Sensörü|Capteur de courant (Current Sensor)|INT
+Yüksek Isı|Surchauffe variateur (High Temperature)|OH
+Frenleme Ünitesi|Unité de freinage (BrakeUnit)|BRK
+Yüksek Tork|Couple trop élevé (HighTorque)|OLM|محرك محجوز أو جهد دخل ضعيف أو إنكودر أو طور خرج مرتخٍ.
+Hız Sapması|Écart de vitesse (SpeedDeflection)|DEV|زمن التسارع قصير أو الحمل ثقيل أو تيار اللاحمل منخفض في الإعدادات.
+Yüksek DC Bara|Surtension bus DC (High DC Bara)|OV
+Düşük DC Bara|Sous-tension bus DC (Low DC Bara)|UV
+Motor Yok|Moteur absent (No Motor)|OPH|أو أن قدرة المحرك أقل من 1/20 من قدرة المغيّر.
+D.Hız Yüksek Akım|Surintensité à basse vitesse|OC|راجع جهد الشبكة وبيانات المحرك وزمن التباطؤ.
+Enkoder Hatası|Défaut codeur (Encoder Error)|ENC
+Dururken A.Akım|Courant présent à l'arrêt (Stationary Over-Current)|CMD|مع محرك متزامن: خفّض زمن إنزال التيار عند التوقف.
+Çalışır.Ters Yön|Rotation inverse pendant la marche|ENC|ترتيب أطوار الإنكودر لا يوافق المحرك، أو حد التيار منخفض.
+Dururken Hız Ters|Vitesse détectée à l'arrêt|MBR|الفرامل مرتخية والكابينة تنزلق: أوقف المصعد وافحص الفرامل.
+Yanlış.Mot.Fazı|Ordre des phases moteur incorrect (Wrong Motor Phase)|PAR|صحّح توصيل كابل المحرك أو الإعدادات.
+Aynı Yön. Aşırı Hız|Survitesse, même sens|OS|أعد التعرف الآلي (auto-apprentissage) إن كان المحرك متزامناً.
+T.Yönde A.Hız|Survitesse, sens inverse|OS|أعد التعرف الآلي (auto-apprentissage) إن كان المحرك متزامناً.
+Motor Yönü Ters|Sens moteur inversé (Motor Direction Reverse)|ENC
+Enkoder Hab. Hata|Communication codeur|ENC|أعد التعرف الآلي للإنكودر بعد فحص الأسلاك.
+Motor Kısa Devre|Court-circuit moteur (Motor Short Circuit)|SC
+RST Yüks.Voltaj|Tension réseau trop élevée (RST High Voltage)|OV
+Enkoder Yok|Codeur absent (No Encoder)|ENC
+Hatali Enkoder|Codeur : angle non appris (Faulty Encoder)|TUN|قم بالتعرف الآلي للإنكودر.
+Motor Asırı Akım|Surcharge / surintensité moteur (Motor Over Current)|OLM
+SinCos Enk.Hata|Codeur SinCos|ENC
+Giriş Faz Kaybı|Perte de phase d'entrée (Input Phase Missing)|IPH
+Aşırı Hız Koruma|Protection survitesse (OverSpeed Protection)|OS
+Yüksek H.A.Akım|Surintensité à haute vitesse|OC|راجع جهد الشبكة وبيانات المحرك والإنكودر.
+Topraklama Koruma|Défaut de terre (Ground Protection)|GF
+Dengesiz Çıkış|Sortie déséquilibrée (Unbalance Out)|OPH
+Akım Sensörü Arız|Capteur de courant défectueux (Current Sensor Broken)|INT
+FrenDirencKDevre|Court-circuit résistance de freinage|BRK
+Anlık Aşırı Akım|Surintensité instantanée à l'arrêt (Sudden Over Current)|INT|تيار عالٍ في الخرج والمغيّر متوقف: الدليل يطلب فحصاً من مختص.
+Giriş Faz Hatası|Chute de tension d'entrée en marche (Input Phase Error)|CHG|التغذية ضعيفة أو ريليه الشحن تالف.
+""", probe={"Topraklama Koruma": "Topraklama Ko-"})
+
+add("LCM", "iLift (inverter)", "iLift Inverter Hata Kodları (TR)", "https://www.lcmlift.com/upload/dsy_Ilift.Inverter.Hata.Kodlari_1590731793.pdf", "lcm", """
+1|Communication (console / clavier)|KEY|كابل لوحة العرض قد يكون مفصولاً. أطفئ المغيّر ثم شغّله.
+2|Communication (console / clavier)|KEY|كابل لوحة العرض قد يكون مفصولاً. أطفئ المغيّر ثم شغّله.
+3|Communication (console / clavier)|KEY|كابل لوحة العرض قد يكون مفصولاً. أطفئ المغيّر ثم شغّله.
+20|Surintensité module|OC
+21|Défaut ADC|INT
+22|Surchauffe|OH
+23|Résistance / unité de freinage|BRK
+24|Fusible|INT
+25|Couple trop élevé|OLM
+26|Écart de vitesse|DEV
+27|Surtension bus DC|OV
+28|Sous-tension bus DC|UV
+29|Perte de phase de sortie|OPH
+30|Surintensité à basse vitesse|OC
+31|Défaut codeur|ENC
+32|Courant présent après l'arrêt|CMD
+33|Vitesse inverse pendant la marche|ENC
+34|Vitesse non nulle à l'arrêt|MBR|تحقق من الفرامل أولاً.
+35|Ordre des phases moteur incorrect|PAR|صحّح توصيل كابل المحرك أو الإعدادات.
+36|Survitesse, même sens|OS
+37|Survitesse, sens inverse|OS
+38|Ordre des phases du codeur UVW|ENC
+39|Communication codeur|ENC
+40|Surintensité abc (instantanée)|OC|قد يكون طور من المحرك متصلاً بالأرض.
+41|Détection du frein|MBR
+42|Surtension d'entrée|OV
+43|Fil du codeur UVW coupé|ENC
+44|Attente (Standby)|INFO
+45|Codeur : auto-apprentissage non fait|TUN|قم بالتعرف الآلي للإنكودر.
+46|Surintensité de sortie (efficace)|OLM
+47|Codeur SinCos|ENC
+48|Perte de phase d'entrée|IPH
+49|Protection survitesse|OS
+50|Surintensité à haute vitesse|OC
+51|Défaut de terre|GF
+52|Condensateur vieilli|INT
+53|Défaut externe|EXT
+54|Sortie déséquilibrée|OPH
+55|Paramètres incorrects|PAR
+56|Capteur de courant|INT
+57|Court-circuit résistance de freinage|BRK
+58|Courant instantané trop élevé à l'arrêt|INT
+61|Court-circuit IGBT|SC
+63|Chute de tension pendant la marche|CHG|التغذية ضعيفة أو ريليه الشحن تالف.
+64|Surintensité|OC|الدليل يحيل على خطوات الأعطال 40 إلى 46.
+65|Surintensité|OC|الدليل يحيل على خطوات الأعطال 40 إلى 46.
+""")
+
+add("STEP", "iAStar-S3", "iAStar-S3 Teknik Dökümanı (TR)", "https://www.mrlift.com.tr/iAStar-S3.pdf", "mr_iAStar-S3", """
+1|Module de puissance|SC|قصر في الخرج أو تغذية الوحدة أو حرارة المحيط.
+2|Défaut DSP|INT
+3|Surchauffe radiateur|OH
+4|Unité ou résistance de freinage|BRK
+5|Fusible fondu|INT
+6|Couple trop élevé|OLM
+7|Écart de vitesse|DEV
+8|Surtension|OV
+9|Sous-tension|UV
+10|Perte de phase de sortie|OPH|يظهر أيضاً إذا كانت قدرة المحرك أقل من 1/20 من قدرة المغيّر.
+11|Surintensité / surcharge moteur|OLM|تيار المحرك تجاوز 150% لمدة دقيقة.
+12|Défaut codeur (pas de retour)|ENC
+13|Courant détecté à l'arrêt|CMD
+14|Vitesse inverse pendant la marche|ENC|ترتيب أطوار المحرك لا يوافق الإنكودر.
+15|Vitesse détectée sans ordre de marche|MBR|الفرامل مرتخية والمصعد ينزلق، أو اهتزاز في الإنكودر.
+""")

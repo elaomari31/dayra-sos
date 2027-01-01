@@ -470,6 +470,314 @@
    "solutions": [
     "قم بالصيانة المطلوبة ثم صفّر العدّاد"
    ]
+  },
+  "CHAIN": {
+   "nom": "سلسلة الأمان مقطوعة (Chaîne de sécurité / STOP)",
+   "causes": [
+    "زر STOP مضغوط في الحفرة أو سقف الكابينة أو الخزانة",
+    "اشتغل كونتاكت محدد السرعة أو الباراشوت أو ارتخاء الحبال",
+    "نهاية المشوار القصوى (fin de course) مفتوحة",
+    "سلك مقطوع أو موصل مرتخٍ"
+   ],
+   "solutions": [
+    "تتبّع الجهد على السلسلة نقطة بعد نقطة حتى تجد الكونتاكت المفتوح",
+    "إن اشتغل محدد السرعة أو الباراشوت فابحث عن السبب قبل إرجاعه",
+    "ممنوع عمل شنط على سلسلة الأمان لتشغيل المصعد"
+   ]
+  },
+  "DLOCK": {
+   "nom": "كونتاكت الباب أو القفل انقطع (Contact de porte / serrure)",
+   "causes": [
+    "قفل باب طابق أو كونتاكت باب الكابينة غير مضبوط",
+    "كامة باب الكابينة تلمس بكرة القفل أثناء المرور",
+    "نقاط التلامس متسخة أو سلك مرتخٍ"
+   ],
+   "solutions": [
+    "إن تكرر العطل في الطابق نفسه فابدأ بقفل ذلك الطابق",
+    "نظّف نقاط التلامس وبدّل القفل التالف",
+    "تحقق من المسافة بين الكامة وبكرات الأقفال",
+    "ممنوع عمل شنط على أقفال الأبواب"
+   ]
+  },
+  "DOPEN": {
+   "nom": "الباب لا يفتح (Porte ne s'ouvre pas)",
+   "causes": [
+    "محرك الباب أو ريليه الفتح معطل",
+    "عائق ميكانيكي في الباب",
+    "زمن فتح الباب قصير في الإعدادات",
+    "كونتاكت الباب بقي مغلقاً أو عليه شنط"
+   ],
+   "solutions": [
+    "تحقق من وصول أمر الفتح إلى جهاز الباب",
+    "حرّك الباب باليد والكهرباء مقطوعة وابحث عن العائق",
+    "تحقق من أن كونتاكت الباب يفتح فعلاً",
+    "راجع زمن فتح الباب"
+   ]
+  },
+  "DCLOSE": {
+   "nom": "الباب لا يغلق أو لا يقفل (Porte ne se ferme pas)",
+   "causes": [
+    "شيء في عتبة الباب",
+    "الفوتوسيل متسخ أو محجوب",
+    "القفل أو كونتاكت الباب لا يغلق",
+    "زمن غلق الباب قصير في الإعدادات"
+   ],
+   "solutions": [
+    "نظّف العتبة والفوتوسيل",
+    "تحقق من أمر الغلق ومن جهاز الباب",
+    "اضبط القفل وكونتاكت الباب",
+    "راجع زمن الغلق"
+   ]
+  },
+  "LIMSW": {
+   "nom": "قواطع التخفيف 817 / 818 أو نهاية المشوار (Fins de course)",
+   "causes": [
+    "مغناطيس سقط أو تحرك من مكانه",
+    "القاطع عالق أو تالف",
+    "سلك مقطوع أو معكوس"
+   ],
+   "solutions": [
+    "راقب المدخلين على شاشة البطاقة أثناء حركة الصيانة",
+    "تحقق من مكان المغناطيس والقاطع وبدّل التالف",
+    "بعد تغيير مكان المغناطيس أعد تعريف البئر إن كانت البطاقة تستعمل الإنكودر"
+   ]
+  },
+  "MAG": {
+   "nom": "إشارة الطابق ML1 / ML2 أو العدّاد (Sélecteur d'étage)",
+   "causes": [
+    "مغناطيس الطابق سقط أو تحرك",
+    "القاطع المغناطيسي تالف أو بعيد",
+    "سلكا ML1 وML2 معكوسان أو بينهما قصر"
+   ],
+   "solutions": [
+    "راقب ML1 وML2 على شاشة البطاقة أثناء حركة الصيانة",
+    "تحقق من المغناطيس في الطابق الذي يظهر فيه العطل",
+    "تحقق من ترتيب القاطعين والأسلاك",
+    "أعد تعريف البئر إن لزم"
+   ]
+  },
+  "TRAVEL": {
+   "nom": "تجاوز زمن الحركة (Temps de course dépassé)",
+   "causes": [
+    "المصعد لا يتحرك رغم وجود الأمر، أو الحبال تنزلق",
+    "الفرامل لم تفتح",
+    "إشارة الطابق لم تصل",
+    "الزمن المضبوط قصير"
+   ],
+   "solutions": [
+    "انظر هل تحركت الكابينة فعلاً",
+    "إن لم تتحرك فافحص المغيّر والكونتاكتور والفرامل",
+    "إن تحركت فافحص مغناطيس الطابق والعدّاد",
+    "لا تزد الزمن قبل استبعاد انزلاق الحبال"
+   ]
+  },
+  "UCM": {
+   "nom": "حركة غير مقصودة للكابينة (UCM / mouvement incontrôlé)",
+   "causes": [
+    "الفرامل ضعيفة أو لا تمسك",
+    "انزلاق الحبال على البكرة",
+    "إشارة منطقة الباب مفقودة",
+    "جهاز منع الحركة غير المقصودة معطل"
+   ],
+   "solutions": [
+    "عطل خطير: أوقف المصعد وتأكد أن الكابينة فارغة",
+    "افحص الفرامل وإمساكها والحبال والبكرة",
+    "افحص ML1 وML2 ومنطقة الباب",
+    "لا تصفّر العطل قبل أن يفحص تقني مصاعد مختص السبب"
+   ]
+  },
+  "GOV": {
+   "nom": "محدد السرعة وبوبينته (Limiteur de vitesse)",
+   "causes": [
+    "البوبينة لا تجذب أو لا ترجع",
+    "كونتاكت المراقبة تالف أو سلكه مقطوع"
+   ],
+   "solutions": [
+    "تحقق من تغذية البوبينة ومن حركتها",
+    "افحص كونتاكت المراقبة وسلكه",
+    "لا تُرجع المصعد إلى الخدمة قبل أن يعمل محدد السرعة"
+   ]
+  },
+  "BRIDGE": {
+   "nom": "بطاقة فتح الباب المبكر / شنط الأبواب (Pontage de portes)",
+   "causes": [
+    "كونتاكت باب عليه شنط أو بقي مغلقاً والباب مفتوح",
+    "ريليه بطاقة الأمان ملتصق أو لا يجذب",
+    "ML1 أو ML2 مفقود في منطقة الباب"
+   ],
+   "solutions": [
+    "تأكد أنه لا يوجد أي شنط على كونتاكتات الأبواب",
+    "افحص كل باب: يجب أن ينقطع الكونتاكت عند الفتح",
+    "تحقق من ML1 وML2 ومن تغذية البطاقة",
+    "إن بقي العطل فبدّل بطاقة الأمان"
+   ]
+  },
+  "LCOM": {
+   "nom": "اتصال بطاقات المصعد (CAN / liaison série)",
+   "causes": [
+    "كابل CAN مقطوع أو معكوس في الكابل المرن",
+    "مقاومة نهاية الخط ناقصة",
+    "بطاقة الكابينة أو الطابق بدون تغذية",
+    "رقم المصعد مكرر في المجموعة"
+   ],
+   "solutions": [
+    "تحقق من CANH وCANL ومن تغذية 24V في البطاقة البعيدة",
+    "تحقق من مقاومات نهاية الخط",
+    "افصل البطاقات واحدة بعد الأخرى لمعرفة المعطلة",
+    "راجع أرقام المصاعد والمنافذ"
+   ]
+  },
+  "PHSEQ": {
+   "nom": "ترتيب الأطوار خاطئ (Ordre des phases)",
+   "causes": [
+    "تبديل طورين بعد أشغال في الشبكة أو اللوحة"
+   ],
+   "solutions": [
+    "اقطع الكهرباء ثم بدّل طورين عند مدخل الخزانة",
+    "تأكد من اتجاه الحركة في وضع الصيانة قبل الخدمة"
+   ]
+  },
+  "PHNET": {
+   "nom": "طور ناقص من الشبكة (Phase réseau absente)",
+   "causes": [
+    "فيوز أو قاطع مفتوح",
+    "طور مقطوع من الشبكة أو برغي مرتخٍ"
+   ],
+   "solutions": [
+    "قِس الأطوار الثلاثة عند مدخل الخزانة",
+    "تحقق من القاطع والفيوزات"
+   ]
+  },
+  "V24": {
+   "nom": "تغذية 24V ضعيفة (Alimentation 24V)",
+   "causes": [
+    "قصر في أسلاك الإشارة أو الأزرار",
+    "المحوّل أو المقوّم أو الفيوز معطل"
+   ],
+   "solutions": [
+    "قِس 24V بين 100 و1000",
+    "افصل دوائر الإشارة واحدة بعد الأخرى لإيجاد القصر",
+    "تحقق من الفيوز والمحوّل"
+   ]
+  },
+  "OVLOAD": {
+   "nom": "حمولة زائدة في الكابينة (Surcharge cabine)",
+   "causes": [
+    "الحمولة أكبر من المسموح",
+    "مجس الوزن غير مضبوط أو معطل"
+   ],
+   "solutions": [
+    "خفّف الحمولة",
+    "إن كانت الكابينة فارغة فافحص مجس الوزن واضبطه"
+   ]
+  },
+  "EMERG": {
+   "nom": "وضع حريق أو زلزال (Incendie / séisme)",
+   "causes": [
+    "وصلت إشارة من نظام الحريق أو مجس الزلزال",
+    "سلك المدخل مقطوع أو منطقه معكوس في الإعدادات"
+   ],
+   "solutions": [
+    "تأكد أولاً أنه لا يوجد خطر حقيقي",
+    "إن كان إنذاراً خاطئاً فافحص سلك المدخل وإعداده",
+    "بعد زلزال حقيقي: يفحص تقني المصعد قبل إرجاعه إلى الخدمة"
+   ]
+  },
+  "RESC": {
+   "nom": "الإنقاذ عند انقطاع الكهرباء (UPS / secours)",
+   "causes": [
+    "البطارية ضعيفة أو قديمة",
+    "جهاز UPS أو الإنفرتر لا يشتغل",
+    "زمن الإنقاذ قصير في الإعدادات"
+   ],
+   "solutions": [
+    "قِس البطاريات تحت الحمل وبدّلها إن لزم",
+    "تحقق من UPS وتوصيله",
+    "راجع زمن الإنقاذ"
+   ]
+  },
+  "HYD": {
+   "nom": "الصمامات الهيدروليكية (Groupe hydraulique)",
+   "causes": [
+    "الصمام لا يتحرك أو بوبينته مقطوعة",
+    "إشارات جهاز الصمامات لا تصل",
+    "زيت متسخ أو مستواه ناقص"
+   ],
+   "solutions": [
+    "تحقق من تغذية البوبينة وأسلاك إشارات الجهاز",
+    "افحص الصمام ميكانيكياً من طرف تقني مختص",
+    "لا تُرجع المصعد إلى الخدمة إن فشل اختبار الصمام"
+   ]
+  },
+  "MROOM": {
+   "nom": "حرارة غرفة الآلات (Température local machine)",
+   "causes": [
+    "التهوية متوقفة أو الحرارة خارج الحدود",
+    "الترموستات مفصول أو غير مضبوط"
+   ],
+   "solutions": [
+    "تحقق من تهوية الغرفة",
+    "افحص الترموستات وإعداد الحدود"
+   ]
+  },
+  "WELL": {
+   "nom": "تعريف البئر / بيانات الطوابق (Apprentissage gaine)",
+   "causes": [
+    "لم يتم تعريف البئر أو فشل",
+    "عدد الطوابق خاطئ",
+    "مغناطيس أو قاطع 817 / 818 لم يُقرأ أثناء التعريف"
+   ],
+   "solutions": [
+    "راجع عدد الطوابق وبيانات الإنكودر",
+    "تحقق من المغناطيسات و817 / 818",
+    "أعد عملية تعريف البئر"
+   ]
+  },
+  "VFDF": {
+   "nom": "البطاقة استقبلت عطلاً من المغيّر (Défaut variateur)",
+   "causes": [
+    "المغيّر (أو الوحدة الهيدروليكية) في حالة عطل",
+    "سلك إشارة العطل مقطوع"
+   ],
+   "solutions": [
+    "اقرأ كود العطل على شاشة المغيّر وابحث عنه في قسم المغيّرات",
+    "إن كان المغيّر بدون عطل فافحص سلك الإشارة وبرمجة المدخل"
+   ]
+  },
+  "CPU": {
+   "nom": "عطل بطاقة التحكم (Carte de commande)",
+   "causes": [
+    "خلل في البطاقة أو تشويش كهربائي قوي"
+   ],
+   "solutions": [
+    "اقطع الكهرباء ثم أعد التشغيل",
+    "تحقق من التأريض ومن مكثفات/RC على بوبينات الكونتاكتورات",
+    "إن تكرر العطل فاتصل بالصانع أو بدّل البطاقة"
+   ]
+  },
+  "PIT": {
+   "nom": "حماية الحفرة والبئر (Accès gaine / cuvette)",
+   "causes": [
+    "باب طابق فُتح يدوياً والكابينة في طابق آخر",
+    "مفتاح التفتيش في الحفرة لم يُصفّر",
+    "كونتاكت الحماية غير مضبوط"
+   ],
+   "solutions": [
+    "تأكد أنه لا يوجد أي شخص في البئر أو الحفرة",
+    "أغلق جميع الأبواب ثم استعمل مفتاح التصفير المخصص",
+    "افحص كونتاكت الحماية وسلكه"
+   ]
+  },
+  "BTN": {
+   "nom": "زر عالق (Bouton bloqué)",
+   "causes": [
+    "زر طابق أو كابينة بقي مضغوطاً",
+    "قصر في سلك الزر"
+   ],
+   "solutions": [
+    "ابحث عن الزر العالق وحرره أو بدّله",
+    "افحص سلكه"
+   ]
   }
  },
  "series": [
@@ -477,6 +785,7 @@
    "marque": "Yaskawa",
    "serie": "L1000V",
    "ascenseur": true,
+   "type": "variateur",
    "complet": true,
    "verifie": "manuel",
    "source": {
@@ -759,6 +1068,7 @@
    "marque": "Yaskawa",
    "serie": "L1000A",
    "ascenseur": true,
+   "type": "variateur",
    "complet": false,
    "verifie": "manuel",
    "source": {
@@ -805,6 +1115,7 @@
    "marque": "KEB",
    "serie": "COMBIVERT F5 Elevator",
    "ascenseur": true,
+   "type": "variateur",
    "complet": true,
    "verifie": "manuel",
    "source": {
@@ -1060,6 +1371,7 @@
    "marque": "Gefran / WEG",
    "serie": "ADL300",
    "ascenseur": true,
+   "type": "variateur",
    "complet": true,
    "verifie": "manuel",
    "source": {
@@ -1272,6 +1584,7 @@
    "marque": "INVT",
    "serie": "Goodrive300-LIFT",
    "ascenseur": true,
+   "type": "variateur",
    "complet": true,
    "verifie": "manuel",
    "source": {
@@ -1501,6 +1814,7 @@
    "marque": "Fuji Electric",
    "serie": "FRENIC-Lift LM3",
    "ascenseur": true,
+   "type": "variateur",
    "complet": true,
    "verifie": "manuel",
    "source": {
@@ -1663,6 +1977,7 @@
    "marque": "Invertek",
    "serie": "Optidrive Elevator Core",
    "ascenseur": true,
+   "type": "variateur",
    "complet": true,
    "verifie": "manuel",
    "source": {
@@ -2082,6 +2397,7 @@
    "marque": "ABB",
    "serie": "ACL30 (Elevator)",
    "ascenseur": true,
+   "type": "variateur",
    "complet": true,
    "verifie": "manuel",
    "source": {
@@ -2340,9 +2656,558 @@
    ]
   },
   {
+   "marque": "Hedefsan",
+   "serie": "HD Driver",
+   "ascenseur": true,
+   "type": "variateur",
+   "complet": true,
+   "verifie": "manuel",
+   "source": {
+    "titre": "HD Driver User Manual (TR/EN)",
+    "url": "https://hedefsan.net/assets/dokumanlar/HD-Driver-User-Manual-EN.pdf"
+   },
+   "codes": [
+    {
+     "code": "Aşırı Akım",
+     "nom": "Surintensité (OverCurrent)",
+     "famille": "OC",
+     "note": "قد يكون السبب أيضاً نقص طور في الخرج أو إنكودر تالف."
+    },
+    {
+     "code": "Akım Sensörü",
+     "nom": "Capteur de courant (Current Sensor)",
+     "famille": "INT"
+    },
+    {
+     "code": "Yüksek Isı",
+     "nom": "Surchauffe variateur (High Temperature)",
+     "famille": "OH"
+    },
+    {
+     "code": "Frenleme Ünitesi",
+     "nom": "Unité de freinage (BrakeUnit)",
+     "famille": "BRK"
+    },
+    {
+     "code": "Yüksek Tork",
+     "nom": "Couple trop élevé (HighTorque)",
+     "famille": "OLM",
+     "note": "محرك محجوز أو جهد دخل ضعيف أو إنكودر أو طور خرج مرتخٍ."
+    },
+    {
+     "code": "Hız Sapması",
+     "nom": "Écart de vitesse (SpeedDeflection)",
+     "famille": "DEV",
+     "note": "زمن التسارع قصير أو الحمل ثقيل أو تيار اللاحمل منخفض في الإعدادات."
+    },
+    {
+     "code": "Yüksek DC Bara",
+     "nom": "Surtension bus DC (High DC Bara)",
+     "famille": "OV"
+    },
+    {
+     "code": "Düşük DC Bara",
+     "nom": "Sous-tension bus DC (Low DC Bara)",
+     "famille": "UV"
+    },
+    {
+     "code": "Motor Yok",
+     "nom": "Moteur absent (No Motor)",
+     "famille": "OPH",
+     "note": "أو أن قدرة المحرك أقل من 1/20 من قدرة المغيّر."
+    },
+    {
+     "code": "D.Hız Yüksek Akım",
+     "nom": "Surintensité à basse vitesse",
+     "famille": "OC",
+     "note": "راجع جهد الشبكة وبيانات المحرك وزمن التباطؤ."
+    },
+    {
+     "code": "Enkoder Hatası",
+     "nom": "Défaut codeur (Encoder Error)",
+     "famille": "ENC"
+    },
+    {
+     "code": "Dururken A.Akım",
+     "nom": "Courant présent à l'arrêt (Stationary Over-Current)",
+     "famille": "CMD",
+     "note": "مع محرك متزامن: خفّض زمن إنزال التيار عند التوقف."
+    },
+    {
+     "code": "Çalışır.Ters Yön",
+     "nom": "Rotation inverse pendant la marche",
+     "famille": "ENC",
+     "note": "ترتيب أطوار الإنكودر لا يوافق المحرك، أو حد التيار منخفض."
+    },
+    {
+     "code": "Dururken Hız Ters",
+     "nom": "Vitesse détectée à l'arrêt",
+     "famille": "MBR",
+     "note": "الفرامل مرتخية والكابينة تنزلق: أوقف المصعد وافحص الفرامل."
+    },
+    {
+     "code": "Yanlış.Mot.Fazı",
+     "nom": "Ordre des phases moteur incorrect (Wrong Motor Phase)",
+     "famille": "PAR",
+     "note": "صحّح توصيل كابل المحرك أو الإعدادات."
+    },
+    {
+     "code": "Aynı Yön. Aşırı Hız",
+     "nom": "Survitesse, même sens",
+     "famille": "OS",
+     "note": "أعد التعرف الآلي (auto-apprentissage) إن كان المحرك متزامناً."
+    },
+    {
+     "code": "T.Yönde A.Hız",
+     "nom": "Survitesse, sens inverse",
+     "famille": "OS",
+     "note": "أعد التعرف الآلي (auto-apprentissage) إن كان المحرك متزامناً."
+    },
+    {
+     "code": "Motor Yönü Ters",
+     "nom": "Sens moteur inversé (Motor Direction Reverse)",
+     "famille": "ENC"
+    },
+    {
+     "code": "Enkoder Hab. Hata",
+     "nom": "Communication codeur",
+     "famille": "ENC",
+     "note": "أعد التعرف الآلي للإنكودر بعد فحص الأسلاك."
+    },
+    {
+     "code": "Motor Kısa Devre",
+     "nom": "Court-circuit moteur (Motor Short Circuit)",
+     "famille": "SC"
+    },
+    {
+     "code": "RST Yüks.Voltaj",
+     "nom": "Tension réseau trop élevée (RST High Voltage)",
+     "famille": "OV"
+    },
+    {
+     "code": "Enkoder Yok",
+     "nom": "Codeur absent (No Encoder)",
+     "famille": "ENC"
+    },
+    {
+     "code": "Hatali Enkoder",
+     "nom": "Codeur : angle non appris (Faulty Encoder)",
+     "famille": "TUN",
+     "note": "قم بالتعرف الآلي للإنكودر."
+    },
+    {
+     "code": "Motor Asırı Akım",
+     "nom": "Surcharge / surintensité moteur (Motor Over Current)",
+     "famille": "OLM"
+    },
+    {
+     "code": "SinCos Enk.Hata",
+     "nom": "Codeur SinCos",
+     "famille": "ENC"
+    },
+    {
+     "code": "Giriş Faz Kaybı",
+     "nom": "Perte de phase d'entrée (Input Phase Missing)",
+     "famille": "IPH"
+    },
+    {
+     "code": "Aşırı Hız Koruma",
+     "nom": "Protection survitesse (OverSpeed Protection)",
+     "famille": "OS"
+    },
+    {
+     "code": "Yüksek H.A.Akım",
+     "nom": "Surintensité à haute vitesse",
+     "famille": "OC",
+     "note": "راجع جهد الشبكة وبيانات المحرك والإنكودر."
+    },
+    {
+     "code": "Topraklama Koruma",
+     "nom": "Défaut de terre (Ground Protection)",
+     "famille": "GF"
+    },
+    {
+     "code": "Dengesiz Çıkış",
+     "nom": "Sortie déséquilibrée (Unbalance Out)",
+     "famille": "OPH"
+    },
+    {
+     "code": "Akım Sensörü Arız",
+     "nom": "Capteur de courant défectueux (Current Sensor Broken)",
+     "famille": "INT"
+    },
+    {
+     "code": "FrenDirencKDevre",
+     "nom": "Court-circuit résistance de freinage",
+     "famille": "BRK"
+    },
+    {
+     "code": "Anlık Aşırı Akım",
+     "nom": "Surintensité instantanée à l'arrêt (Sudden Over Current)",
+     "famille": "INT",
+     "note": "تيار عالٍ في الخرج والمغيّر متوقف: الدليل يطلب فحصاً من مختص."
+    },
+    {
+     "code": "Giriş Faz Hatası",
+     "nom": "Chute de tension d'entrée en marche (Input Phase Error)",
+     "famille": "CHG",
+     "note": "التغذية ضعيفة أو ريليه الشحن تالف."
+    }
+   ]
+  },
+  {
+   "marque": "LCM",
+   "serie": "iLift (inverter)",
+   "ascenseur": true,
+   "type": "variateur",
+   "complet": true,
+   "verifie": "manuel",
+   "source": {
+    "titre": "iLift Inverter Hata Kodları (TR)",
+    "url": "https://www.lcmlift.com/upload/dsy_Ilift.Inverter.Hata.Kodlari_1590731793.pdf"
+   },
+   "codes": [
+    {
+     "code": "1",
+     "nom": "Communication (console / clavier)",
+     "famille": "KEY",
+     "note": "كابل لوحة العرض قد يكون مفصولاً. أطفئ المغيّر ثم شغّله."
+    },
+    {
+     "code": "2",
+     "nom": "Communication (console / clavier)",
+     "famille": "KEY",
+     "note": "كابل لوحة العرض قد يكون مفصولاً. أطفئ المغيّر ثم شغّله."
+    },
+    {
+     "code": "3",
+     "nom": "Communication (console / clavier)",
+     "famille": "KEY",
+     "note": "كابل لوحة العرض قد يكون مفصولاً. أطفئ المغيّر ثم شغّله."
+    },
+    {
+     "code": "20",
+     "nom": "Surintensité module",
+     "famille": "OC"
+    },
+    {
+     "code": "21",
+     "nom": "Défaut ADC",
+     "famille": "INT"
+    },
+    {
+     "code": "22",
+     "nom": "Surchauffe",
+     "famille": "OH"
+    },
+    {
+     "code": "23",
+     "nom": "Résistance / unité de freinage",
+     "famille": "BRK"
+    },
+    {
+     "code": "24",
+     "nom": "Fusible",
+     "famille": "INT"
+    },
+    {
+     "code": "25",
+     "nom": "Couple trop élevé",
+     "famille": "OLM"
+    },
+    {
+     "code": "26",
+     "nom": "Écart de vitesse",
+     "famille": "DEV"
+    },
+    {
+     "code": "27",
+     "nom": "Surtension bus DC",
+     "famille": "OV"
+    },
+    {
+     "code": "28",
+     "nom": "Sous-tension bus DC",
+     "famille": "UV"
+    },
+    {
+     "code": "29",
+     "nom": "Perte de phase de sortie",
+     "famille": "OPH"
+    },
+    {
+     "code": "30",
+     "nom": "Surintensité à basse vitesse",
+     "famille": "OC"
+    },
+    {
+     "code": "31",
+     "nom": "Défaut codeur",
+     "famille": "ENC"
+    },
+    {
+     "code": "32",
+     "nom": "Courant présent après l'arrêt",
+     "famille": "CMD"
+    },
+    {
+     "code": "33",
+     "nom": "Vitesse inverse pendant la marche",
+     "famille": "ENC"
+    },
+    {
+     "code": "34",
+     "nom": "Vitesse non nulle à l'arrêt",
+     "famille": "MBR",
+     "note": "تحقق من الفرامل أولاً."
+    },
+    {
+     "code": "35",
+     "nom": "Ordre des phases moteur incorrect",
+     "famille": "PAR",
+     "note": "صحّح توصيل كابل المحرك أو الإعدادات."
+    },
+    {
+     "code": "36",
+     "nom": "Survitesse, même sens",
+     "famille": "OS"
+    },
+    {
+     "code": "37",
+     "nom": "Survitesse, sens inverse",
+     "famille": "OS"
+    },
+    {
+     "code": "38",
+     "nom": "Ordre des phases du codeur UVW",
+     "famille": "ENC"
+    },
+    {
+     "code": "39",
+     "nom": "Communication codeur",
+     "famille": "ENC"
+    },
+    {
+     "code": "40",
+     "nom": "Surintensité abc (instantanée)",
+     "famille": "OC",
+     "note": "قد يكون طور من المحرك متصلاً بالأرض."
+    },
+    {
+     "code": "41",
+     "nom": "Détection du frein",
+     "famille": "MBR"
+    },
+    {
+     "code": "42",
+     "nom": "Surtension d'entrée",
+     "famille": "OV"
+    },
+    {
+     "code": "43",
+     "nom": "Fil du codeur UVW coupé",
+     "famille": "ENC"
+    },
+    {
+     "code": "44",
+     "nom": "Attente (Standby)",
+     "famille": "INFO"
+    },
+    {
+     "code": "45",
+     "nom": "Codeur : auto-apprentissage non fait",
+     "famille": "TUN",
+     "note": "قم بالتعرف الآلي للإنكودر."
+    },
+    {
+     "code": "46",
+     "nom": "Surintensité de sortie (efficace)",
+     "famille": "OLM"
+    },
+    {
+     "code": "47",
+     "nom": "Codeur SinCos",
+     "famille": "ENC"
+    },
+    {
+     "code": "48",
+     "nom": "Perte de phase d'entrée",
+     "famille": "IPH"
+    },
+    {
+     "code": "49",
+     "nom": "Protection survitesse",
+     "famille": "OS"
+    },
+    {
+     "code": "50",
+     "nom": "Surintensité à haute vitesse",
+     "famille": "OC"
+    },
+    {
+     "code": "51",
+     "nom": "Défaut de terre",
+     "famille": "GF"
+    },
+    {
+     "code": "52",
+     "nom": "Condensateur vieilli",
+     "famille": "INT"
+    },
+    {
+     "code": "53",
+     "nom": "Défaut externe",
+     "famille": "EXT"
+    },
+    {
+     "code": "54",
+     "nom": "Sortie déséquilibrée",
+     "famille": "OPH"
+    },
+    {
+     "code": "55",
+     "nom": "Paramètres incorrects",
+     "famille": "PAR"
+    },
+    {
+     "code": "56",
+     "nom": "Capteur de courant",
+     "famille": "INT"
+    },
+    {
+     "code": "57",
+     "nom": "Court-circuit résistance de freinage",
+     "famille": "BRK"
+    },
+    {
+     "code": "58",
+     "nom": "Courant instantané trop élevé à l'arrêt",
+     "famille": "INT"
+    },
+    {
+     "code": "61",
+     "nom": "Court-circuit IGBT",
+     "famille": "SC"
+    },
+    {
+     "code": "63",
+     "nom": "Chute de tension pendant la marche",
+     "famille": "CHG",
+     "note": "التغذية ضعيفة أو ريليه الشحن تالف."
+    },
+    {
+     "code": "64",
+     "nom": "Surintensité",
+     "famille": "OC",
+     "note": "الدليل يحيل على خطوات الأعطال 40 إلى 46."
+    },
+    {
+     "code": "65",
+     "nom": "Surintensité",
+     "famille": "OC",
+     "note": "الدليل يحيل على خطوات الأعطال 40 إلى 46."
+    }
+   ]
+  },
+  {
+   "marque": "STEP",
+   "serie": "iAStar-S3",
+   "ascenseur": true,
+   "type": "variateur",
+   "complet": true,
+   "verifie": "manuel",
+   "source": {
+    "titre": "iAStar-S3 Teknik Dökümanı (TR)",
+    "url": "https://www.mrlift.com.tr/iAStar-S3.pdf"
+   },
+   "codes": [
+    {
+     "code": "1",
+     "nom": "Module de puissance",
+     "famille": "SC",
+     "note": "قصر في الخرج أو تغذية الوحدة أو حرارة المحيط."
+    },
+    {
+     "code": "2",
+     "nom": "Défaut DSP",
+     "famille": "INT"
+    },
+    {
+     "code": "3",
+     "nom": "Surchauffe radiateur",
+     "famille": "OH"
+    },
+    {
+     "code": "4",
+     "nom": "Unité ou résistance de freinage",
+     "famille": "BRK"
+    },
+    {
+     "code": "5",
+     "nom": "Fusible fondu",
+     "famille": "INT"
+    },
+    {
+     "code": "6",
+     "nom": "Couple trop élevé",
+     "famille": "OLM"
+    },
+    {
+     "code": "7",
+     "nom": "Écart de vitesse",
+     "famille": "DEV"
+    },
+    {
+     "code": "8",
+     "nom": "Surtension",
+     "famille": "OV"
+    },
+    {
+     "code": "9",
+     "nom": "Sous-tension",
+     "famille": "UV"
+    },
+    {
+     "code": "10",
+     "nom": "Perte de phase de sortie",
+     "famille": "OPH",
+     "note": "يظهر أيضاً إذا كانت قدرة المحرك أقل من 1/20 من قدرة المغيّر."
+    },
+    {
+     "code": "11",
+     "nom": "Surintensité / surcharge moteur",
+     "famille": "OLM",
+     "note": "تيار المحرك تجاوز 150% لمدة دقيقة."
+    },
+    {
+     "code": "12",
+     "nom": "Défaut codeur (pas de retour)",
+     "famille": "ENC"
+    },
+    {
+     "code": "13",
+     "nom": "Courant détecté à l'arrêt",
+     "famille": "CMD"
+    },
+    {
+     "code": "14",
+     "nom": "Vitesse inverse pendant la marche",
+     "famille": "ENC",
+     "note": "ترتيب أطوار المحرك لا يوافق الإنكودر."
+    },
+    {
+     "code": "15",
+     "nom": "Vitesse détectée sans ordre de marche",
+     "famille": "MBR",
+     "note": "الفرامل مرتخية والمصعد ينزلق، أو اهتزاز في الإنكودر."
+    }
+   ]
+  },
+  {
    "marque": "INVT",
    "serie": "Goodrive20",
    "ascenseur": false,
+   "type": "variateur",
    "complet": true,
    "verifie": "manuel",
    "source": {
@@ -2527,6 +3392,7 @@
    "marque": "INVT",
    "serie": "Goodrive200A",
    "ascenseur": false,
+   "type": "variateur",
    "complet": true,
    "verifie": "manuel",
    "source": {
@@ -2711,6 +3577,7 @@
    "marque": "INVT",
    "serie": "Goodrive350A",
    "ascenseur": false,
+   "type": "variateur",
    "complet": true,
    "verifie": "manuel",
    "source": {
@@ -3012,6 +3879,7 @@
    "marque": "Siemens",
    "serie": "SINAMICS V20",
    "ascenseur": false,
+   "type": "variateur",
    "complet": true,
    "verifie": "manuel",
    "source": {
@@ -3313,6 +4181,7 @@
    "marque": "ABB",
    "serie": "ACS580",
    "ascenseur": false,
+   "type": "variateur",
    "complet": true,
    "verifie": "manuel",
    "source": {
@@ -3772,6 +4641,7 @@
    "marque": "ABB",
    "serie": "ACS880",
    "ascenseur": false,
+   "type": "variateur",
    "complet": true,
    "verifie": "manuel",
    "source": {
@@ -4128,6 +4998,7 @@
    "marque": "Danfoss",
    "serie": "VLT AutomationDrive FC 301/302",
    "ascenseur": false,
+   "type": "variateur",
    "complet": true,
    "verifie": "manuel",
    "source": {
@@ -4538,6 +5409,7 @@
    "marque": "SEW-Eurodrive",
    "serie": "MOVITRAC B",
    "ascenseur": false,
+   "type": "variateur",
    "complet": true,
    "verifie": "manuel",
    "source": {
@@ -4728,6 +5600,7 @@
    "marque": "SEW-Eurodrive",
    "serie": "MOVITRAC LTE-B+",
    "ascenseur": false,
+   "type": "variateur",
    "complet": true,
    "verifie": "manuel",
    "source": {
@@ -4919,6 +5792,7 @@
    "marque": "Mitsubishi Electric",
    "serie": "FR-A800",
    "ascenseur": false,
+   "type": "variateur",
    "complet": true,
    "verifie": "manuel",
    "source": {
@@ -5306,6 +6180,7 @@
    "marque": "Mitsubishi Electric",
    "serie": "FR-F800",
    "ascenseur": false,
+   "type": "variateur",
    "complet": true,
    "verifie": "manuel",
    "source": {
@@ -5633,6 +6508,7 @@
    "marque": "LS Electric",
    "serie": "S100",
    "ascenseur": false,
+   "type": "variateur",
    "complet": true,
    "verifie": "manuel",
    "source": {
@@ -5753,6 +6629,7 @@
    "marque": "WEG",
    "serie": "CFW500",
    "ascenseur": false,
+   "type": "variateur",
    "complet": true,
    "verifie": "manuel",
    "source": {
@@ -6013,6 +6890,7 @@
    "marque": "WEG",
    "serie": "CFW11",
    "ascenseur": false,
+   "type": "variateur",
    "complet": true,
    "verifie": "manuel",
    "source": {
@@ -6878,6 +7756,7 @@
    "marque": "WEG",
    "serie": "CFW300",
    "ascenseur": false,
+   "type": "variateur",
    "complet": false,
    "verifie": "manuel",
    "source": {
@@ -6933,6 +7812,7 @@
    "marque": "Fuji Electric",
    "serie": "FRENIC-Multi",
    "ascenseur": false,
+   "type": "variateur",
    "complet": false,
    "verifie": "manuel",
    "source": {
@@ -7051,6 +7931,7 @@
    "marque": "Yaskawa",
    "serie": "A1000",
    "ascenseur": false,
+   "type": "variateur",
    "complet": false,
    "verifie": "extrait",
    "source": {
@@ -7087,6 +7968,7 @@
    "marque": "Schneider Electric",
    "serie": "Altivar 320",
    "ascenseur": false,
+   "type": "variateur",
    "complet": false,
    "verifie": "extrait",
    "source": {
@@ -7106,6 +7988,7 @@
    "marque": "Schneider Electric",
    "serie": "Altivar 630 / 930",
    "ascenseur": false,
+   "type": "variateur",
    "complet": false,
    "verifie": "extrait",
    "source": {
@@ -7118,6 +8001,2420 @@
      "nom": "Surintensité",
      "famille": "OC",
      "note": "راجع بيانات لوحة المحرك."
+    }
+   ]
+  },
+  {
+   "marque": "Hedefsan",
+   "serie": "HD200XS",
+   "ascenseur": true,
+   "type": "armoire",
+   "complet": true,
+   "verifie": "manuel",
+   "source": {
+    "titre": "HD200XS User Manual",
+    "url": "https://hedefsan.net/upload/teknik/62462136_HD200XSUserManual.pdf"
+   },
+   "codes": [
+    {
+     "code": "01",
+     "nom": "STOP interrompu",
+     "famille": "CHAIN"
+    },
+    {
+     "code": "02",
+     "nom": "Contact de porte (fiche) interrompu",
+     "famille": "DLOCK"
+    },
+    {
+     "code": "03",
+     "nom": "Serrure interrompue",
+     "famille": "DLOCK"
+    },
+    {
+     "code": "04",
+     "nom": "Retour contacteurs",
+     "famille": "CON"
+    },
+    {
+     "code": "05",
+     "nom": "PTC moteur",
+     "famille": "MOT"
+    },
+    {
+     "code": "06",
+     "nom": "Erreur de compteur d'étage",
+     "famille": "MAG"
+    },
+    {
+     "code": "07",
+     "nom": "Distance / passage d'étage",
+     "famille": "TRAVEL"
+    },
+    {
+     "code": "08",
+     "nom": "Serrure non fermée",
+     "famille": "DCLOSE"
+    },
+    {
+     "code": "09",
+     "nom": "Contact de porte (fiche) non fermé",
+     "famille": "DCLOSE"
+    },
+    {
+     "code": "10",
+     "nom": "Aucune limite basse / haute",
+     "famille": "LIMSW"
+    },
+    {
+     "code": "11",
+     "nom": "Phase R absente",
+     "famille": "PHNET"
+    },
+    {
+     "code": "12",
+     "nom": "Phase S absente",
+     "famille": "PHNET"
+    },
+    {
+     "code": "13",
+     "nom": "Phase T absente",
+     "famille": "PHNET"
+    },
+    {
+     "code": "14",
+     "nom": "Phases absentes",
+     "famille": "PHNET"
+    },
+    {
+     "code": "15",
+     "nom": "Tension basse",
+     "famille": "V24"
+    },
+    {
+     "code": "16",
+     "nom": "Mouvement involontaire",
+     "famille": "UCM",
+     "note": "بعد إصلاح السبب: اضغط EXIT مدة 60 ثانية لإزالة العطل."
+    },
+    {
+     "code": "17",
+     "nom": "Frein moteur",
+     "famille": "MBR",
+     "note": "بعد إصلاح السبب: اضغط EXIT مدة 60 ثانية لإزالة العطل."
+    },
+    {
+     "code": "18",
+     "nom": "Mouvement en sens inverse",
+     "famille": "CMD",
+     "note": "بعد إصلاح السبب: اضغط EXIT مدة 60 ثانية لإزالة العطل."
+    },
+    {
+     "code": "19",
+     "nom": "Mettre en position correcte (817 / 818)",
+     "famille": "LIMSW"
+    },
+    {
+     "code": "20",
+     "nom": "Pas d'impulsions codeur",
+     "famille": "ENC"
+    },
+    {
+     "code": "21",
+     "nom": "Court-circuit ML",
+     "famille": "MAG",
+     "note": "بعد إصلاح السبب: اضغط EXIT مدة 60 ثانية لإزالة العطل."
+    }
+   ]
+  },
+  {
+   "marque": "Hedefsan",
+   "serie": "HD-BE (erreurs permanentes)",
+   "ascenseur": true,
+   "type": "armoire",
+   "complet": false,
+   "verifie": "manuel",
+   "source": {
+    "titre": "HD-BE User Guide",
+    "url": "https://hedefsan.net/assets/dokumanlar/HD-BE-User-Guide-EN.pdf"
+   },
+   "codes": [
+    {
+     "code": "1",
+     "nom": "Mouvement involontaire (Inverse movement)",
+     "famille": "UCM",
+     "note": "أصلح السبب أولاً ثم اضغط ESC باستمرار حتى يختفي العطل."
+    },
+    {
+     "code": "2",
+     "nom": "Mouvement en sens inverse",
+     "famille": "CMD",
+     "note": "أصلح السبب أولاً ثم اضغط ESC باستمرار حتى يختفي العطل."
+    },
+    {
+     "code": "3",
+     "nom": "Court-circuit ML",
+     "famille": "MAG",
+     "note": "أصلح السبب أولاً ثم اضغط ESC باستمرار حتى يختفي العطل."
+    },
+    {
+     "code": "4",
+     "nom": "Pontage (Bridging error)",
+     "famille": "BRIDGE",
+     "note": "أصلح السبب أولاً ثم اضغط ESC باستمرار حتى يختفي العطل."
+    },
+    {
+     "code": "5",
+     "nom": "Contact du limiteur de vitesse (Reg. switch)",
+     "famille": "GOV",
+     "note": "أصلح السبب أولاً ثم اضغط ESC باستمرار حتى يختفي العطل."
+    },
+    {
+     "code": "6",
+     "nom": "Court-circuit serrure",
+     "famille": "BRIDGE",
+     "note": "أصلح السبب أولاً ثم اضغط ESC باستمرار حتى يختفي العطل."
+    },
+    {
+     "code": "7",
+     "nom": "Surveillance du frein moteur",
+     "famille": "MBR",
+     "note": "أصلح السبب أولاً ثم اضغط ESC باستمرار حتى يختفي العطل."
+    },
+    {
+     "code": "8",
+     "nom": "Survitesse",
+     "famille": "OS",
+     "note": "أصلح السبب أولاً ثم اضغط ESC باستمرار حتى يختفي العطل."
+    },
+    {
+     "code": "9",
+     "nom": "Retour contacteurs KRC",
+     "famille": "CON",
+     "note": "أصلح السبب أولاً ثم اضغط ESC باستمرار حتى يختفي العطل."
+    }
+   ]
+  },
+  {
+   "marque": "Konel",
+   "serie": "Revo-LC",
+   "ascenseur": true,
+   "type": "armoire",
+   "complet": true,
+   "verifie": "manuel",
+   "source": {
+    "titre": "Revo-LC 81/20 Asansör Kumanda Kartı Kullanım Kılavuzu (2019)",
+    "url": "https://www.mrlift.com.tr/1567066761.pdf"
+   },
+   "codes": [
+    {
+     "code": "01",
+     "nom": "Communication cabine (CAN1)",
+     "famille": "LCOM",
+     "note": "تأكد من مرور GND على جانبي CANH وCANL في الكابل المرن."
+    },
+    {
+     "code": "02",
+     "nom": "Communication paliers (CAN2)",
+     "famille": "LCOM",
+     "note": "تأكد من وجود مقاومة نهاية الخط."
+    },
+    {
+     "code": "03",
+     "nom": "Porte ne se ferme pas",
+     "famille": "DCLOSE",
+     "note": "الإعداد B05 (زمن انتظار القفل). افحص ريليهات الغلق A3-B3 في بطاقة الكابينة."
+    },
+    {
+     "code": "04",
+     "nom": "Porte ne s'ouvre pas",
+     "famille": "DOPEN",
+     "note": "افحص ريليهات الفتح A5-B5 في بطاقة الكابينة."
+    },
+    {
+     "code": "05",
+     "nom": "Hors zone de travail",
+     "famille": "MAG",
+     "note": "افحص إشارة الإنكودر ومكان مغناطيسات الطوابق."
+    },
+    {
+     "code": "06",
+     "nom": "Temps grande vitesse dépassé",
+     "famille": "TRAVEL",
+     "note": "الإعداد B06."
+    },
+    {
+     "code": "07",
+     "nom": "ML1/ML2 absent à l'approche",
+     "famille": "MAG",
+     "note": "راجع منحنيات التباطؤ I02 وI03 وI04 وأعد تعريف البئر."
+    },
+    {
+     "code": "08",
+     "nom": "Erreur de comptage codeur",
+     "famille": "ENC"
+    },
+    {
+     "code": "09",
+     "nom": "Ouverture de porte hors zone",
+     "famille": "MAG"
+    },
+    {
+     "code": "10",
+     "nom": "Fermeture de porte hors zone",
+     "famille": "MAG"
+    },
+    {
+     "code": "11",
+     "nom": "120 coupé en marche",
+     "famille": "CHAIN"
+    },
+    {
+     "code": "12",
+     "nom": "125 coupé en marche",
+     "famille": "DLOCK"
+    },
+    {
+     "code": "13",
+     "nom": "130 coupé en marche",
+     "famille": "DLOCK"
+    },
+    {
+     "code": "14",
+     "nom": "120 coupé à l'arrêt",
+     "famille": "CHAIN"
+    },
+    {
+     "code": "15",
+     "nom": "KRC 1 : retour contacteur présent en marche",
+     "famille": "CON"
+    },
+    {
+     "code": "16",
+     "nom": "KRC 2 : retour contacteur absent à l'arrêt",
+     "famille": "CON"
+    },
+    {
+     "code": "17",
+     "nom": "UCM : mouvement en zone de porte",
+     "famille": "UCM"
+    },
+    {
+     "code": "18",
+     "nom": "Contact UCM, machine sans réducteur",
+     "famille": "MBR",
+     "note": "البطاقة تراقب ميكروسويتش الفرامل."
+    },
+    {
+     "code": "19",
+     "nom": "Contact UCM, machine à réducteur",
+     "famille": "GOV",
+     "note": "البطاقة تراقب كونتاكت بوبينة محدد السرعة."
+    },
+    {
+     "code": "20",
+     "nom": "Sécurité porte cabine et palière absente",
+     "famille": "DCLOSE",
+     "note": "إن لم يوجد قاطع نهاية للباب فراجع C06."
+    },
+    {
+     "code": "21",
+     "nom": "Pontage de porte : porte non ouverte",
+     "famille": "BRIDGE"
+    },
+    {
+     "code": "22",
+     "nom": "Pontage de porte détecté",
+     "famille": "BRIDGE"
+    },
+    {
+     "code": "23",
+     "nom": "Limite haute 818 coupée",
+     "famille": "LIMSW"
+    },
+    {
+     "code": "24",
+     "nom": "Limite basse 817 coupée",
+     "famille": "LIMSW"
+    },
+    {
+     "code": "25",
+     "nom": "Défaut variateur (entrée DFI)",
+     "famille": "VFDF"
+    },
+    {
+     "code": "26",
+     "nom": "PTC moteur",
+     "famille": "MOT"
+    },
+    {
+     "code": "27",
+     "nom": "Dépassement de temps programme",
+     "famille": "PAR",
+     "note": "راجع إعدادات الأزمنة."
+    },
+    {
+     "code": "28",
+     "nom": "Secours UPS non terminé",
+     "famille": "RESC",
+     "note": "الإعداد H03."
+    },
+    {
+     "code": "29",
+     "nom": "817 et 818 coupés ensemble",
+     "famille": "LIMSW"
+    },
+    {
+     "code": "30",
+     "nom": "Mise à niveau non terminée",
+     "famille": "TRAVEL",
+     "note": "الإعداد B32."
+    },
+    {
+     "code": "31",
+     "nom": "ML1/ML2 absent en zone de porte",
+     "famille": "MAG",
+     "note": "راجع منحنيات التباطؤ I02 وI03 وI04."
+    },
+    {
+     "code": "32",
+     "nom": "Surcharge cabine (entrée 804)",
+     "famille": "OVLOAD"
+    },
+    {
+     "code": "33",
+     "nom": "Charge maximale",
+     "famille": "OVLOAD"
+    },
+    {
+     "code": "34",
+     "nom": "Destination perdue",
+     "famille": "CPU",
+     "note": "الدليل يطلب الاتصال بالمورّد."
+    },
+    {
+     "code": "35",
+     "nom": "ML1/ML2 absent au départ",
+     "famille": "MAG"
+    },
+    {
+     "code": "36",
+     "nom": "Compteur M0",
+     "famille": "MAG"
+    },
+    {
+     "code": "37",
+     "nom": "Communication duplex (CAN3)",
+     "famille": "LCOM"
+    },
+    {
+     "code": "38",
+     "nom": "Pas de mouvement",
+     "famille": "TRAVEL",
+     "note": "افحص مخارج السرعة والاتجاه وإعدادات المغيّر."
+    },
+    {
+     "code": "39",
+     "nom": "Alimentation 24V sous 19V",
+     "famille": "V24"
+    },
+    {
+     "code": "40",
+     "nom": "Temps petite vitesse dépassé",
+     "famille": "TRAVEL",
+     "note": "الإعداد B07."
+    },
+    {
+     "code": "41",
+     "nom": "Ordre des phases RST",
+     "famille": "PHSEQ"
+    },
+    {
+     "code": "42",
+     "nom": "Phase RST manquante",
+     "famille": "PHNET"
+    },
+    {
+     "code": "43",
+     "nom": "135 coupé en marche",
+     "famille": "DLOCK"
+    },
+    {
+     "code": "44",
+     "nom": "140 coupé en marche",
+     "famille": "DLOCK"
+    },
+    {
+     "code": "49",
+     "nom": "Étage non trouvé en montée",
+     "famille": "MAG",
+     "note": "افحص أيضاً 817 و818."
+    }
+   ]
+  },
+  {
+   "marque": "Arkel",
+   "serie": "ARCODE",
+   "ascenseur": true,
+   "type": "armoire",
+   "complet": true,
+   "verifie": "manuel",
+   "source": {
+    "titre": "Arcode Hızlı Kurulum Kılavuzu V2.13 (TR)",
+    "url": "https://orpanelektrik.com.tr/tema/genel/uploads/urunler/katalog/Arcode-H%C4%B1zl%C4%B1-Kurulum-K%C4%B1lavuzu.V213.tr.pdf"
+   },
+   "codes": [
+    {
+     "code": "01",
+     "nom": "Lecture des paramètres impossible",
+     "famille": "MEM"
+    },
+    {
+     "code": "02",
+     "nom": "Écriture des paramètres impossible",
+     "famille": "MEM"
+    },
+    {
+     "code": "03",
+     "nom": "Paramètres plus récents que le logiciel",
+     "famille": "PAR"
+    },
+    {
+     "code": "04",
+     "nom": "Communication carte ENCA",
+     "famille": "ENC",
+     "note": "افحص الكابل المسطح بين ENCA وArcode وLED البطاقة ونوع الإنكودر."
+    },
+    {
+     "code": "05",
+     "nom": "Configuration DIP switch",
+     "famille": "CPU",
+     "note": "الدليل يطلب الاتصال بـ ARKEL."
+    },
+    {
+     "code": "06",
+     "nom": "Canal codeur non connecté",
+     "famille": "ENC"
+    },
+    {
+     "code": "07",
+     "nom": "Courant au-dessus de la limite du variateur",
+     "famille": "OC"
+    },
+    {
+     "code": "08",
+     "nom": "Courant longtemps proche de la limite du variateur",
+     "famille": "OLI",
+     "note": "تحقق من التوازن ومن فتح الفرامل."
+    },
+    {
+     "code": "10",
+     "nom": "Contacteurs principaux : chute non détectée",
+     "famille": "CON",
+     "note": "يجب أن يكون مدخل KRC فعالاً عندما تسقط الكونتاكتورات."
+    },
+    {
+     "code": "11",
+     "nom": "Contacteurs principaux : collage non détecté",
+     "famille": "CON",
+     "note": "إن وصل 140 ولم يصل 140P فافحص بطاقة شنط الأبواب."
+    },
+    {
+     "code": "12",
+     "nom": "Frein : fermeture non détectée",
+     "famille": "MBR",
+     "note": "يجب أن تصل إشارة 100 إلى BRC والفرامل مغلقة."
+    },
+    {
+     "code": "13",
+     "nom": "Frein : ouverture non détectée",
+     "famille": "MBR"
+    },
+    {
+     "code": "14",
+     "nom": "Surtension bus DC",
+     "famille": "OV",
+     "note": "جهد الشبكة يجب ألا يتجاوز 420V. افحص مقاومة الفرملة."
+    },
+    {
+     "code": "15",
+     "nom": "Sous-tension bus DC",
+     "famille": "UV",
+     "note": "جهد الشبكة يجب ألا ينزل تحت 340V."
+    },
+    {
+     "code": "16",
+     "nom": "Défaut module de puissance (IPM)",
+     "famille": "SC",
+     "note": "في الصيانة: أوقف المصعد بضغط الزرين معاً. في الخدمة العادية افحص مقاومة الفرملة وسلسلة الأمان."
+    },
+    {
+     "code": "17",
+     "nom": "Mesure de vitesse codeur incohérente",
+     "famille": "ENC"
+    },
+    {
+     "code": "18",
+     "nom": "Survitesse cabine",
+     "famille": "OS"
+    },
+    {
+     "code": "19",
+     "nom": "Vitesse de référence non atteinte",
+     "famille": "DEV"
+    },
+    {
+     "code": "20",
+     "nom": "Communication avec le codeur impossible",
+     "famille": "ENC"
+    },
+    {
+     "code": "21",
+     "nom": "Phase réseau absente",
+     "famille": "PHNET"
+    },
+    {
+     "code": "22",
+     "nom": "Ordre des phases incorrect",
+     "famille": "PHSEQ"
+    },
+    {
+     "code": "23",
+     "nom": "Alimentation 24V faible",
+     "famille": "V24",
+     "note": "أقل من 20VDC."
+    },
+    {
+     "code": "24",
+     "nom": "Cabine au-dessus du dernier étage",
+     "famille": "MAG"
+    },
+    {
+     "code": "25",
+     "nom": "Cabine sous le premier étage",
+     "famille": "MAG"
+    },
+    {
+     "code": "26",
+     "nom": "Somme des courants non nulle",
+     "famille": "GF"
+    },
+    {
+     "code": "27",
+     "nom": "Temps de course maximal dépassé",
+     "famille": "TRAVEL"
+    },
+    {
+     "code": "28",
+     "nom": "Signal EN absent",
+     "famille": "CON",
+     "note": "يجب أن تصل إشارة 100 إلى EN عند غلق الكونتاكتورات. راجع إعداد بطاقة شنط الأبواب."
+    },
+    {
+     "code": "29",
+     "nom": "Court-circuit ML1-ML2",
+     "famille": "MAG",
+     "note": "عطل دائم."
+    },
+    {
+     "code": "30",
+     "nom": "Ordre ML1-ML2 incorrect ou illisible",
+     "famille": "MAG",
+     "note": "ML1 في الأسفل وML2 في الأعلى. عطل دائم."
+    },
+    {
+     "code": "31",
+     "nom": "Porte(s) non fermée(s)",
+     "famille": "DCLOSE"
+    },
+    {
+     "code": "32",
+     "nom": "Porte(s) non ouverte(s)",
+     "famille": "DOPEN"
+    },
+    {
+     "code": "33",
+     "nom": "Porte(s) non verrouillée(s)",
+     "famille": "DCLOSE",
+     "note": "افحص 137 و140."
+    },
+    {
+     "code": "34",
+     "nom": "140 présent sans 130",
+     "famille": "BRIDGE",
+     "note": "افحص توصيل سلسلة الأمان."
+    },
+    {
+     "code": "35",
+     "nom": "Chaîne de sécurité (120) coupée en marche",
+     "famille": "CHAIN"
+    },
+    {
+     "code": "36",
+     "nom": "Codeur absolu (Elgo LIMAX)",
+     "famille": "ENC",
+     "note": "انظر شاشة \"Limax Durumu\" في قائمة Info."
+    },
+    {
+     "code": "37",
+     "nom": "140 coupé en marche",
+     "famille": "DLOCK"
+    },
+    {
+     "code": "38",
+     "nom": "Position codeur différente des aimants",
+     "famille": "ENC",
+     "note": "الفرق أكبر من 15 سم: مغناطيس تحرك أو انزلاق في الحبال أو في وصلة الإنكودر."
+    },
+    {
+     "code": "39",
+     "nom": "Aimant d'étage non vu",
+     "famille": "MAG"
+    },
+    {
+     "code": "40",
+     "nom": "Signal séisme",
+     "famille": "EMERG",
+     "note": "عطل دائم."
+    },
+    {
+     "code": "41",
+     "nom": "817 n'a pas été coupé",
+     "famille": "LIMSW",
+     "note": "عطل دائم."
+    },
+    {
+     "code": "42",
+     "nom": "817 n'est pas revenu",
+     "famille": "LIMSW"
+    },
+    {
+     "code": "43",
+     "nom": "818 n'a pas été coupé",
+     "famille": "LIMSW",
+     "note": "عطل دائم."
+    },
+    {
+     "code": "44",
+     "nom": "818 n'est pas revenu",
+     "famille": "LIMSW"
+    },
+    {
+     "code": "45",
+     "nom": "Fin de course de porte",
+     "famille": "DCLOSE",
+     "note": "راجع P0013 وP0020."
+    },
+    {
+     "code": "47",
+     "nom": "Résistance de freinage trop chaude",
+     "famille": "BRK",
+     "note": "تأكد من قيمة المقاومة وتهويتها."
+    },
+    {
+     "code": "48",
+     "nom": "Radiateur trop chaud",
+     "famille": "OH",
+     "note": "الإعداد P0774."
+    },
+    {
+     "code": "49",
+     "nom": "Défaut externe XER1 (arrêt immédiat)",
+     "famille": "EXT"
+    },
+    {
+     "code": "50",
+     "nom": "Défaut externe XER2 (arrêt à l'étage)",
+     "famille": "EXT"
+    },
+    {
+     "code": "51",
+     "nom": "Blocage externe XBL1 (arrêt immédiat)",
+     "famille": "EXT"
+    },
+    {
+     "code": "52",
+     "nom": "Blocage externe XBL2 (arrêt à l'étage)",
+     "famille": "EXT"
+    },
+    {
+     "code": "53",
+     "nom": "Sens codeur inversé",
+     "famille": "ENC",
+     "note": "غيّر اتجاه الإنكودر من القائمة؛ مع محرك بدون ريدكتور أعد الضبط الآلي."
+    },
+    {
+     "code": "54",
+     "nom": "Erreur OGD (maintien au départ)",
+     "famille": "PAR",
+     "note": "خفّض كسب إمساك الإقلاع."
+    },
+    {
+     "code": "55",
+     "nom": "Contacteur tombé",
+     "famille": "CON"
+    },
+    {
+     "code": "56",
+     "nom": "817 et 818 coupés ensemble",
+     "famille": "LIMSW"
+    },
+    {
+     "code": "57",
+     "nom": "Courant moteur déséquilibré",
+     "famille": "OPH"
+    },
+    {
+     "code": "58",
+     "nom": "Offset des capteurs de courant",
+     "famille": "INT"
+    },
+    {
+     "code": "59",
+     "nom": "Cabine en sens inverse",
+     "famille": "LIMSW",
+     "note": "تحقق أيضاً من اتجاه المحرك في وضع الصيانة."
+    },
+    {
+     "code": "60",
+     "nom": "Pontage de portes (carte DBR)",
+     "famille": "BRIDGE"
+    },
+    {
+     "code": "61",
+     "nom": "Erreur CPU (UDI)",
+     "famille": "CPU"
+    },
+    {
+     "code": "62",
+     "nom": "Erreur CPU (Overflow)",
+     "famille": "CPU"
+    },
+    {
+     "code": "63",
+     "nom": "Erreur CPU (Watchdog)",
+     "famille": "CPU"
+    },
+    {
+     "code": "65",
+     "nom": "Communication carte DFC",
+     "famille": "BRIDGE",
+     "note": "P1029. افحص توصيل البطاقة وتحديثها."
+    },
+    {
+     "code": "66",
+     "nom": "Contacts de porte ou carte DFC",
+     "famille": "BRIDGE"
+    },
+    {
+     "code": "71",
+     "nom": "Clé de licence (dongle) absente",
+     "famille": "PAR",
+     "note": "P0839."
+    },
+    {
+     "code": "72",
+     "nom": "Fonction limitée par la licence",
+     "famille": "PAR",
+     "note": "P0839."
+    },
+    {
+     "code": "73",
+     "nom": "Accès gaine détecté",
+     "famille": "PIT",
+     "note": "عطل دائم."
+    },
+    {
+     "code": "74",
+     "nom": "Angle d'offset codeur introuvable",
+     "famille": "ENC",
+     "note": "نوع الإنكودر خاطئ على الأرجح."
+    },
+    {
+     "code": "75",
+     "nom": "Retour verrou cabine (CML)",
+     "famille": "GOV",
+     "note": "عطل دائم."
+    },
+    {
+     "code": "76",
+     "nom": "Clé de réarmement gaine active",
+     "famille": "PIT"
+    },
+    {
+     "code": "79",
+     "nom": "Courant au-dessus de la limite moteur",
+     "famille": "OC"
+    },
+    {
+     "code": "80",
+     "nom": "Courant longtemps proche de la limite moteur",
+     "famille": "OLM",
+     "note": "P0159 وP0429."
+    },
+    {
+     "code": "81",
+     "nom": "Identité de groupe en double",
+     "famille": "LCOM",
+     "note": "P0086."
+    },
+    {
+     "code": "82",
+     "nom": "Nombre d'étages différent dans le groupe",
+     "famille": "PAR",
+     "note": "P0002."
+    },
+    {
+     "code": "83",
+     "nom": "Verrou APRE non ouvert",
+     "famille": "GOV",
+     "note": "P0788. عطل دائم."
+    },
+    {
+     "code": "84",
+     "nom": "Verrou APRE non fermé",
+     "famille": "GOV",
+     "note": "P0788 وP0804. عطل دائم."
+    },
+    {
+     "code": "85",
+     "nom": "Référence codeur",
+     "famille": "ENC",
+     "note": "P0868. عجلة الإنكودر قد تنزلق."
+    },
+    {
+     "code": "86",
+     "nom": "UCM détecté",
+     "famille": "UCM",
+     "note": "عطل دائم."
+    },
+    {
+     "code": "87",
+     "nom": "Sortie de la zone de mise à niveau",
+     "famille": "UCM",
+     "note": "P0075. عطل دائم."
+    },
+    {
+     "code": "88",
+     "nom": "Survitesse pendant la mise à niveau",
+     "famille": "OS",
+     "note": "P0814."
+    },
+    {
+     "code": "89",
+     "nom": "Cabine non tenue au départ",
+     "famille": "DEV",
+     "note": "اضبط KP وKD لإمساك الإقلاع."
+    },
+    {
+     "code": "90",
+     "nom": "Survitesse pendant la pré-ouverture",
+     "famille": "OS",
+     "note": "P0813."
+    },
+    {
+     "code": "91",
+     "nom": "Gaine trop longue (apprentissage)",
+     "famille": "WELL"
+    },
+    {
+     "code": "92",
+     "nom": "Suivi de position",
+     "famille": "ENC",
+     "note": "P1085."
+    },
+    {
+     "code": "93",
+     "nom": "Date d'entretien dépassée",
+     "famille": "SRV",
+     "note": "P1005 وP1006."
+    },
+    {
+     "code": "94",
+     "nom": "Fusible éclairage cabine",
+     "famille": "EXT",
+     "note": "لا توجد 220V في بطاقة الكابينة IBC-S."
+    },
+    {
+     "code": "95",
+     "nom": "Clé de dégagement manuel (MEM / SEV)",
+     "famille": "INFO",
+     "note": "مفتاح الإنقاذ اليدوي مفعّل والكهرباء موجودة: أرجعه إلى وضعه العادي."
+    },
+    {
+     "code": "96",
+     "nom": "Test UPS échoué",
+     "famille": "RESC",
+     "note": "عطل دائم."
+    },
+    {
+     "code": "97",
+     "nom": "Limite d'inversions de sens atteinte",
+     "famille": "ROPE",
+     "note": "P0964. عطل دائم."
+    },
+    {
+     "code": "98",
+     "nom": "Périphérique critique hors service",
+     "famille": "LCOM"
+    },
+    {
+     "code": "99",
+     "nom": "Correction du glissement des câbles",
+     "famille": "ROPE",
+     "note": "حركة التصحيح تجاوزت 100 سم: افحص انزلاق الحبال على البكرة."
+    }
+   ]
+  },
+  {
+   "marque": "Arkel",
+   "serie": "ARL-300",
+   "ascenseur": true,
+   "type": "armoire",
+   "complet": true,
+   "verifie": "manuel",
+   "source": {
+    "titre": "ARL-300 User Manual V25 (TR/EN)",
+    "url": "https://www.cenkahomelift.com/FileUpload/ep903110/File/arl-300_user_manual_v25_turkce-eng.pdf"
+   },
+   "codes": [
+    {
+     "code": "H1",
+     "nom": "Porte non verrouillée, 140 absent",
+     "famille": "DCLOSE"
+    },
+    {
+     "code": "H2",
+     "nom": "Temps maximal entre étages dépassé",
+     "famille": "TRAVEL"
+    },
+    {
+     "code": "H3",
+     "nom": "Porte non fermée depuis longtemps",
+     "famille": "DCLOSE"
+    },
+    {
+     "code": "H4",
+     "nom": "Temps maximal en petite vitesse dépassé",
+     "famille": "TRAVEL"
+    },
+    {
+     "code": "H5",
+     "nom": "Limites haute et basse ouvertes ensemble",
+     "famille": "LIMSW"
+    },
+    {
+     "code": "H6",
+     "nom": "Limite haute coupée en descente",
+     "famille": "LIMSW"
+    },
+    {
+     "code": "H7",
+     "nom": "Limite basse coupée en montée",
+     "famille": "LIMSW"
+    },
+    {
+     "code": "H8",
+     "nom": "PTC moteur ouvert",
+     "famille": "MOT"
+    },
+    {
+     "code": "H9",
+     "nom": "Erreur système",
+     "famille": "CPU"
+    },
+    {
+     "code": "H10",
+     "nom": "Retour contacteurs",
+     "famille": "CON"
+    },
+    {
+     "code": "H11",
+     "nom": "Court-circuit ML1 / ML2",
+     "famille": "MAG"
+    },
+    {
+     "code": "H12",
+     "nom": "Relais de pontage SR2 et SR3 ne collent pas",
+     "famille": "BRIDGE"
+    },
+    {
+     "code": "H13",
+     "nom": "Relais de pontage SR2 ou SR3 ne retombent pas",
+     "famille": "BRIDGE"
+    },
+    {
+     "code": "H14",
+     "nom": "Retour du relais de pontage SR1",
+     "famille": "BRIDGE"
+    },
+    {
+     "code": "H15",
+     "nom": "Défaut réseau RST",
+     "famille": "PHNET"
+    },
+    {
+     "code": "H16",
+     "nom": "Alimentation 24V (100) trop basse",
+     "famille": "V24"
+    },
+    {
+     "code": "H17",
+     "nom": "PTC ouvert, moteur trop chaud",
+     "famille": "MOT"
+    },
+    {
+     "code": "H18",
+     "nom": "Défaut reçu du variateur VVVF",
+     "famille": "VFDF"
+    },
+    {
+     "code": "H19",
+     "nom": "Même identité de groupe",
+     "famille": "LCOM"
+    },
+    {
+     "code": "H20",
+     "nom": "120 (STOP) absent",
+     "famille": "CHAIN"
+    },
+    {
+     "code": "H21",
+     "nom": "Retour du relais de sécurité externe",
+     "famille": "CON"
+    },
+    {
+     "code": "H22",
+     "nom": "Date d'entretien dépassée",
+     "famille": "SRV"
+    },
+    {
+     "code": "H23",
+     "nom": "Test de la vanne A3 (HDU)",
+     "famille": "HYD"
+    },
+    {
+     "code": "H24",
+     "nom": "Détection UCM",
+     "famille": "UCM"
+    },
+    {
+     "code": "H25",
+     "nom": "Retour contacteurs",
+     "famille": "CON"
+    },
+    {
+     "code": "H26",
+     "nom": "Retour du frein",
+     "famille": "MBR"
+    },
+    {
+     "code": "H27",
+     "nom": "Retour du frein",
+     "famille": "MBR"
+    },
+    {
+     "code": "H28",
+     "nom": "Circuit de sécurité des portes ponté",
+     "famille": "BRIDGE"
+    },
+    {
+     "code": "H29",
+     "nom": "Erreur i-Valve",
+     "famille": "HYD"
+    },
+    {
+     "code": "H30",
+     "nom": "Ordre ML1 / ML2 inversé",
+     "famille": "MAG"
+    },
+    {
+     "code": "H31",
+     "nom": "Nombre de zones de porte incorrect",
+     "famille": "MAG"
+    },
+    {
+     "code": "H32",
+     "nom": "817 / 818 activé dans le mauvais sens",
+     "famille": "LIMSW"
+    },
+    {
+     "code": "H33",
+     "nom": "Sens codeur inversé",
+     "famille": "ENC"
+    },
+    {
+     "code": "H34",
+     "nom": "Pas de signal codeur",
+     "famille": "ENC"
+    }
+   ]
+  },
+  {
+   "marque": "Aybey",
+   "serie": "ALC",
+   "ascenseur": true,
+   "type": "armoire",
+   "complet": true,
+   "verifie": "manuel",
+   "source": {
+    "titre": "ALC kumanda kartı hata listesi (TR)",
+    "url": "https://aybey.com/app/uploads/2021/07/ALC-kumanda-karti-hata-listesi.pdf"
+   },
+   "codes": [
+    {
+     "code": "1",
+     "nom": "STOP (120) coupé",
+     "famille": "CHAIN"
+    },
+    {
+     "code": "2",
+     "nom": "125-130 coupé en marche",
+     "famille": "DLOCK"
+    },
+    {
+     "code": "3",
+     "nom": "140 coupé en marche",
+     "famille": "DLOCK"
+    },
+    {
+     "code": "6",
+     "nom": "Temps entre étages dépassé",
+     "famille": "TRAVEL",
+     "note": "في السرعة البطيئة: C09."
+    },
+    {
+     "code": "7",
+     "nom": "Porte ne s'ouvre pas",
+     "famille": "DOPEN",
+     "note": "C04 للباب A وC34 للباب B."
+    },
+    {
+     "code": "8",
+     "nom": "Porte ne se ferme pas",
+     "famille": "DCLOSE",
+     "note": "C03 للباب A وC33 للباب B."
+    },
+    {
+     "code": "9",
+     "nom": "817 et 818 absents",
+     "famille": "LIMSW"
+    },
+    {
+     "code": "11",
+     "nom": "Erreur de compteur",
+     "famille": "MAG",
+     "note": "رقم الطابق لا يوافق 817 / 818."
+    },
+    {
+     "code": "12",
+     "nom": "Sens codeur incorrect",
+     "famille": "ENC",
+     "note": "بدّل ENA مع ENB."
+    },
+    {
+     "code": "13",
+     "nom": "Pas de signal codeur",
+     "famille": "ENC",
+     "note": "C29."
+    },
+    {
+     "code": "14",
+     "nom": "Erreur bypass",
+     "famille": "BRIDGE",
+     "note": "مدخل BTP فعال والمصعد في الوضع العادي: أرجع مفتاح bypass إلى وضعه."
+    },
+    {
+     "code": "15",
+     "nom": "Étage de parking incorrect",
+     "famille": "PAR",
+     "note": "B04 يجب ألا يتجاوز A01-1."
+    },
+    {
+     "code": "16",
+     "nom": "Étage incendie incorrect",
+     "famille": "PAR",
+     "note": "B05 يجب ألا يتجاوز A01-1."
+    },
+    {
+     "code": "18",
+     "nom": "Cabine ne répond pas",
+     "famille": "LCOM",
+     "note": "A18. راقب LED BE وLE."
+    },
+    {
+     "code": "19",
+     "nom": "Communication paliers",
+     "famille": "LCOM",
+     "note": "A19. راقب LED BE وLE."
+    },
+    {
+     "code": "20",
+     "nom": "PTC / thermistance absent",
+     "famille": "MOT"
+    },
+    {
+     "code": "21",
+     "nom": "HU-HD absents",
+     "famille": "LIMSW",
+     "note": "A11. قواطع السرعة العالية HU وHD."
+    },
+    {
+     "code": "22",
+     "nom": "Température moteur de porte",
+     "famille": "EXT",
+     "note": "المدخل DTP."
+    },
+    {
+     "code": "23",
+     "nom": "Réinitialisation désactivée",
+     "famille": "INFO",
+     "note": "B30."
+    },
+    {
+     "code": "24",
+     "nom": "Gaine non apprise",
+     "famille": "WELL"
+    },
+    {
+     "code": "25",
+     "nom": "Données codeur incorrectes",
+     "famille": "WELL"
+    },
+    {
+     "code": "26",
+     "nom": "Température local machine",
+     "famille": "MROOM",
+     "note": "B43 هو الحد الأعلى."
+    },
+    {
+     "code": "27",
+     "nom": "Défaut variateur",
+     "famille": "VFDF",
+     "note": "المدخل DER."
+    },
+    {
+     "code": "29",
+     "nom": "Contacteur collé",
+     "famille": "CON",
+     "note": "المدخل CNT."
+    },
+    {
+     "code": "30",
+     "nom": "Modem GSM",
+     "famille": "COM"
+    },
+    {
+     "code": "31",
+     "nom": "Ordre des phases",
+     "famille": "PHSEQ"
+    },
+    {
+     "code": "32",
+     "nom": "Relais de phase externe (FKI)",
+     "famille": "PHNET"
+    },
+    {
+     "code": "33",
+     "nom": "ML2 ouvert à l'étage",
+     "famille": "MAG"
+    },
+    {
+     "code": "34",
+     "nom": "Court-circuit ML2",
+     "famille": "MAG"
+    },
+    {
+     "code": "35",
+     "nom": "Phase L1/R absente",
+     "famille": "PHNET"
+    },
+    {
+     "code": "36",
+     "nom": "Phase L2/S absente",
+     "famille": "PHNET"
+    },
+    {
+     "code": "37",
+     "nom": "Phase L3/T absente",
+     "famille": "PHNET"
+    },
+    {
+     "code": "39",
+     "nom": "Numéro de groupe",
+     "famille": "LCOM",
+     "note": "A13."
+    },
+    {
+     "code": "40",
+     "nom": "Contacts de porte ouverts, porte fermée",
+     "famille": "DCLOSE",
+     "note": "KL1 وKL2."
+    },
+    {
+     "code": "41",
+     "nom": "Temps de mise à niveau dépassé",
+     "famille": "TRAVEL",
+     "note": "C16."
+    },
+    {
+     "code": "44",
+     "nom": "KL1 - KL2 absents en bypass",
+     "famille": "DCLOSE"
+    },
+    {
+     "code": "45",
+     "nom": "Pontage carte SDB",
+     "famille": "BRIDGE"
+    },
+    {
+     "code": "49",
+     "nom": "Secours : porte non ouverte",
+     "famille": "DOPEN"
+    },
+    {
+     "code": "50",
+     "nom": "Secours : porte non fermée",
+     "famille": "DCLOSE"
+    },
+    {
+     "code": "52",
+     "nom": "Secours : temps maximal dépassé",
+     "famille": "RESC",
+     "note": "C41."
+    },
+    {
+     "code": "53",
+     "nom": "ML1 ouvert à l'étage",
+     "famille": "MAG"
+    },
+    {
+     "code": "54",
+     "nom": "Court-circuit ML1",
+     "famille": "MAG"
+    },
+    {
+     "code": "55",
+     "nom": "Piston : stop haut (hydraulique)",
+     "famille": "LIMSW",
+     "note": "عطل دائم يُمسح يدوياً بعد الفحص."
+    },
+    {
+     "code": "56",
+     "nom": "Réarmement incendie",
+     "famille": "EMERG",
+     "note": "B46."
+    },
+    {
+     "code": "57",
+     "nom": "Bouton palier bloqué",
+     "famille": "BTN",
+     "note": "B16."
+    },
+    {
+     "code": "58",
+     "nom": "Alerte séisme",
+     "famille": "EMERG",
+     "note": "DPM."
+    },
+    {
+     "code": "59",
+     "nom": "Autorisation de marche absente 1 (GMV NGV-A3)",
+     "famille": "HYD",
+     "note": "RDY وRUN مفتوحان معاً."
+    },
+    {
+     "code": "60",
+     "nom": "Autorisation de marche absente 2 (GMV NGV-A3)",
+     "famille": "HYD",
+     "note": "RDY وRUN مغلقان معاً."
+    },
+    {
+     "code": "61",
+     "nom": "Signal NGV au départ",
+     "famille": "HYD"
+    },
+    {
+     "code": "62",
+     "nom": "Signal NGV à l'arrêt",
+     "famille": "HYD"
+    },
+    {
+     "code": "63",
+     "nom": "UCM externe",
+     "famille": "UCM"
+    },
+    {
+     "code": "64",
+     "nom": "Frein resté ouvert",
+     "famille": "MBR",
+     "note": "BR1 وBR2."
+    },
+    {
+     "code": "65",
+     "nom": "Frein non ouvert",
+     "famille": "MBR",
+     "note": "BR1 وBR2."
+    },
+    {
+     "code": "66",
+     "nom": "SGC erreur 1",
+     "famille": "GOV"
+    },
+    {
+     "code": "67",
+     "nom": "SGC erreur 2",
+     "famille": "GOV"
+    },
+    {
+     "code": "68",
+     "nom": "Vanne de sécurité",
+     "famille": "HYD"
+    },
+    {
+     "code": "69",
+     "nom": "Vanne de descente",
+     "famille": "HYD"
+    },
+    {
+     "code": "70",
+     "nom": "Contact limiteur erreur 3",
+     "famille": "GOV",
+     "note": "SGO."
+    },
+    {
+     "code": "72",
+     "nom": "UCM",
+     "famille": "UCM"
+    },
+    {
+     "code": "73",
+     "nom": "Contact limiteur erreur 1",
+     "famille": "GOV",
+     "note": "SGO والبوبينة A3."
+    },
+    {
+     "code": "74",
+     "nom": "Contact limiteur erreur 2",
+     "famille": "GOV",
+     "note": "SGO والبوبينة A3."
+    },
+    {
+     "code": "75",
+     "nom": "Erreur i-Valve",
+     "famille": "HYD",
+     "note": "RDY."
+    },
+    {
+     "code": "76",
+     "nom": "Interrupteurs d'étage extrême 917 / 918",
+     "famille": "LIMSW"
+    },
+    {
+     "code": "77",
+     "nom": "HD / HU",
+     "famille": "LIMSW"
+    },
+    {
+     "code": "78",
+     "nom": "Communication codeur CAN",
+     "famille": "ENC",
+     "note": "A05."
+    },
+    {
+     "code": "79",
+     "nom": "Apprentissage codeur",
+     "famille": "WELL"
+    },
+    {
+     "code": "82",
+     "nom": "Court-circuit CNT",
+     "famille": "CON"
+    },
+    {
+     "code": "84",
+     "nom": "Carte ALSK / ALPK absente",
+     "famille": "LCOM"
+    },
+    {
+     "code": "85",
+     "nom": "SDB 141",
+     "famille": "BRIDGE"
+    },
+    {
+     "code": "87",
+     "nom": "Réarmement inspection cuvette",
+     "famille": "PIT",
+     "note": "يجب تدوير مفتاح KRR مرة والأبواب مغلقة."
+    },
+    {
+     "code": "88",
+     "nom": "Court-circuit KL1",
+     "famille": "BRIDGE"
+    },
+    {
+     "code": "89",
+     "nom": "Court-circuit KL2",
+     "famille": "BRIDGE"
+    },
+    {
+     "code": "90",
+     "nom": "Port CAN du groupe",
+     "famille": "PAR",
+     "note": "A18 وA19 وA20."
+    },
+    {
+     "code": "91",
+     "nom": "Temps came mobile (lirpomp)",
+     "famille": "DCLOSE"
+    },
+    {
+     "code": "92",
+     "nom": "Communication fond de cuvette (SPB)",
+     "famille": "LCOM",
+     "note": "A19 وA23."
+    }
+   ]
+  },
+  {
+   "marque": "Aybey",
+   "serie": "Série AC (ACT)",
+   "ascenseur": true,
+   "type": "armoire",
+   "complet": true,
+   "verifie": "manuel",
+   "source": {
+    "titre": "ACT Kumanda Kartı Hata Listesi (TR)",
+    "url": "https://aybey.com/app/uploads/2021/07/ACT-Kumanda-Karti-Hata-Listesi.pdf"
+   },
+   "codes": [
+    {
+     "code": "1",
+     "nom": "STOP coupé",
+     "famille": "CHAIN"
+    },
+    {
+     "code": "2",
+     "nom": "Contact de porte (130) coupé en marche",
+     "famille": "DLOCK"
+    },
+    {
+     "code": "3",
+     "nom": "Serrure (140) coupée en marche",
+     "famille": "DLOCK"
+    },
+    {
+     "code": "4",
+     "nom": "Limite basse 817 coupée",
+     "famille": "LIMSW"
+    },
+    {
+     "code": "5",
+     "nom": "Limite haute 818 coupée",
+     "famille": "LIMSW"
+    },
+    {
+     "code": "6",
+     "nom": "Temps entre étages dépassé",
+     "famille": "TRAVEL",
+     "note": "C08 وC09."
+    },
+    {
+     "code": "7",
+     "nom": "Porte ne s'ouvre pas",
+     "famille": "DOPEN",
+     "note": "C04."
+    },
+    {
+     "code": "8",
+     "nom": "Temps maximal de verrouillage",
+     "famille": "DCLOSE",
+     "note": "C05."
+    },
+    {
+     "code": "9",
+     "nom": "817 et 818 ouverts ensemble",
+     "famille": "LIMSW"
+    },
+    {
+     "code": "10",
+     "nom": "Information d'étage incorrecte",
+     "famille": "MAG"
+    },
+    {
+     "code": "11",
+     "nom": "Erreur de compteur",
+     "famille": "MAG"
+    },
+    {
+     "code": "12",
+     "nom": "Sens codeur incorrect",
+     "famille": "ENC",
+     "note": "بدّل ENA مع ENB."
+    },
+    {
+     "code": "13",
+     "nom": "Pas de signal codeur",
+     "famille": "ENC"
+    },
+    {
+     "code": "15",
+     "nom": "Étage de parking incorrect",
+     "famille": "PAR",
+     "note": "A01."
+    },
+    {
+     "code": "16",
+     "nom": "Étage incendie incorrect",
+     "famille": "PAR"
+    },
+    {
+     "code": "17",
+     "nom": "Système de trafic : carte PI absente",
+     "famille": "PAR"
+    },
+    {
+     "code": "18",
+     "nom": "Communication cabine",
+     "famille": "LCOM"
+    },
+    {
+     "code": "19",
+     "nom": "Communication paliers",
+     "famille": "LCOM"
+    },
+    {
+     "code": "20",
+     "nom": "PTC / thermistance absent",
+     "famille": "MOT"
+    },
+    {
+     "code": "21",
+     "nom": "Limites hautes vitesses ouvertes (HU, HD)",
+     "famille": "LIMSW",
+     "note": "A11."
+    },
+    {
+     "code": "25",
+     "nom": "Données codeur incorrectes",
+     "famille": "WELL"
+    },
+    {
+     "code": "26",
+     "nom": "Température local machine",
+     "famille": "MROOM",
+     "note": "THR."
+    },
+    {
+     "code": "27",
+     "nom": "Défaut variateur ou groupe hydraulique",
+     "famille": "VFDF"
+    },
+    {
+     "code": "28",
+     "nom": "Erreur de mise à niveau",
+     "famille": "MAG",
+     "note": "MKU وMKD."
+    },
+    {
+     "code": "29",
+     "nom": "Contacteur collé",
+     "famille": "CON",
+     "note": "CNT."
+    },
+    {
+     "code": "30",
+     "nom": "Phase manquante",
+     "famille": "PHNET"
+    },
+    {
+     "code": "31",
+     "nom": "Ordre des phases",
+     "famille": "PHSEQ"
+    },
+    {
+     "code": "32",
+     "nom": "Relais de phase externe",
+     "famille": "PHNET"
+    },
+    {
+     "code": "33",
+     "nom": "ML2 ouvert à l'étage",
+     "famille": "MAG"
+    },
+    {
+     "code": "34",
+     "nom": "Court-circuit ML2",
+     "famille": "MAG"
+    },
+    {
+     "code": "35",
+     "nom": "Phase L1/R absente",
+     "famille": "PHNET"
+    },
+    {
+     "code": "36",
+     "nom": "Phase L2/S absente",
+     "famille": "PHNET"
+    },
+    {
+     "code": "37",
+     "nom": "Phase L3/T absente",
+     "famille": "PHNET"
+    },
+    {
+     "code": "38",
+     "nom": "Pas de mouvement",
+     "famille": "TRAVEL",
+     "note": "C21. اجعله 0 إن كان RUN غير مستعمل."
+    },
+    {
+     "code": "39",
+     "nom": "Numéro de groupe en double",
+     "famille": "LCOM",
+     "note": "A13."
+    },
+    {
+     "code": "40",
+     "nom": "Carte EMD sans communication",
+     "famille": "RESC"
+    },
+    {
+     "code": "41",
+     "nom": "Temps de mise à niveau dépassé",
+     "famille": "TRAVEL",
+     "note": "C23."
+    },
+    {
+     "code": "42",
+     "nom": "CAN-0 : erreur de ligne",
+     "famille": "LCOM"
+    },
+    {
+     "code": "43",
+     "nom": "CAN-0 : erreur de bus",
+     "famille": "LCOM"
+    },
+    {
+     "code": "44",
+     "nom": "Temps moteur maximal dépassé",
+     "famille": "TRAVEL",
+     "note": "C28."
+    },
+    {
+     "code": "45",
+     "nom": "Pontage carte SLB",
+     "famille": "BRIDGE"
+    },
+    {
+     "code": "46",
+     "nom": "Secours : onduleur transformateur absent",
+     "famille": "RESC"
+    },
+    {
+     "code": "47",
+     "nom": "Secours : onduleur moteur absent",
+     "famille": "RESC"
+    },
+    {
+     "code": "48",
+     "nom": "Secours : batterie faible",
+     "famille": "RESC"
+    },
+    {
+     "code": "49",
+     "nom": "Secours : porte non ouverte",
+     "famille": "DOPEN"
+    },
+    {
+     "code": "50",
+     "nom": "Secours : porte non fermée",
+     "famille": "DCLOSE"
+    },
+    {
+     "code": "51",
+     "nom": "Secours : courant moteur trop élevé",
+     "famille": "RESC",
+     "note": "B30."
+    },
+    {
+     "code": "52",
+     "nom": "Secours : temps maximal dépassé",
+     "famille": "RESC",
+     "note": "C25."
+    },
+    {
+     "code": "53",
+     "nom": "ML1 ouvert à l'étage",
+     "famille": "MAG"
+    },
+    {
+     "code": "54",
+     "nom": "Court-circuit ML1",
+     "famille": "MAG"
+    },
+    {
+     "code": "55",
+     "nom": "Hydraulique : stop haut",
+     "famille": "LIMSW"
+    },
+    {
+     "code": "56",
+     "nom": "Pas de 24V signal",
+     "famille": "V24"
+    },
+    {
+     "code": "57",
+     "nom": "Bouton bloqué",
+     "famille": "BTN"
+    },
+    {
+     "code": "58",
+     "nom": "Alerte séisme",
+     "famille": "EMERG",
+     "note": "DPM."
+    },
+    {
+     "code": "59",
+     "nom": "Autorisation de marche absente (RDY et RUN passifs)",
+     "famille": "HYD"
+    },
+    {
+     "code": "60",
+     "nom": "Autorisation de marche absente (RDY et RUN actifs)",
+     "famille": "HYD"
+    },
+    {
+     "code": "61",
+     "nom": "Signal NGV au départ",
+     "famille": "HYD"
+    },
+    {
+     "code": "62",
+     "nom": "Signal NGV à l'arrêt",
+     "famille": "HYD"
+    },
+    {
+     "code": "63",
+     "nom": "UCM externe",
+     "famille": "UCM"
+    },
+    {
+     "code": "64",
+     "nom": "Frein resté ouvert",
+     "famille": "MBR",
+     "note": "BR1 وBR2."
+    },
+    {
+     "code": "65",
+     "nom": "Frein non ouvert",
+     "famille": "MBR",
+     "note": "BR1 وBR2."
+    },
+    {
+     "code": "66",
+     "nom": "Contact KSG (SGC non passif)",
+     "famille": "GOV"
+    },
+    {
+     "code": "67",
+     "nom": "Contact KSG (SGC actif)",
+     "famille": "GOV"
+    },
+    {
+     "code": "68",
+     "nom": "Vanne supplémentaire",
+     "famille": "HYD"
+    },
+    {
+     "code": "69",
+     "nom": "Vanne de descente",
+     "famille": "HYD"
+    },
+    {
+     "code": "70",
+     "nom": "Contact du limiteur",
+     "famille": "GOV"
+    },
+    {
+     "code": "71",
+     "nom": "Zone non définie",
+     "famille": "WELL"
+    },
+    {
+     "code": "72",
+     "nom": "UCM",
+     "famille": "UCM"
+    },
+    {
+     "code": "73",
+     "nom": "Contact SGO non actif",
+     "famille": "GOV"
+    },
+    {
+     "code": "74",
+     "nom": "Contact SGO non passif",
+     "famille": "GOV"
+    },
+    {
+     "code": "75",
+     "nom": "Erreur iValve",
+     "famille": "HYD",
+     "note": "RDY."
+    },
+    {
+     "code": "76",
+     "nom": "Interrupteurs d'étage extrême 917 / 918",
+     "famille": "LIMSW",
+     "note": "B61."
+    },
+    {
+     "code": "77",
+     "nom": "HD / HU",
+     "famille": "LIMSW"
+    },
+    {
+     "code": "78",
+     "nom": "Communication codeur CAN",
+     "famille": "ENC"
+    },
+    {
+     "code": "79",
+     "nom": "Apprentissage codeur",
+     "famille": "WELL"
+    }
+   ]
+  },
+  {
+   "marque": "EEM",
+   "serie": "Gizmo+A3",
+   "ascenseur": true,
+   "type": "armoire",
+   "complet": true,
+   "verifie": "manuel",
+   "source": {
+    "titre": "GIZMO+A3 Asansör Kumanda Kartı 2.30 (TR)",
+    "url": "https://www.eem.com.tr/upload/pdftr_GIZMOA3.ASANSOR.KUMANDA.KARTI_1506668100.pdf"
+   },
+   "codes": [
+    {
+     "code": "H1",
+     "nom": "STOP ouvert (Stop Hatasi)",
+     "famille": "CHAIN"
+    },
+    {
+     "code": "H2",
+     "nom": "Porte ouverte (KapiAcik)",
+     "famille": "DCLOSE"
+    },
+    {
+     "code": "H3",
+     "nom": "PTC moteur",
+     "famille": "MOT"
+    },
+    {
+     "code": "H4",
+     "nom": "Retour contacteurs KRC",
+     "famille": "CON"
+    },
+    {
+     "code": "H5",
+     "nom": "Surcharge cabine (AsiriYuk)",
+     "famille": "OVLOAD",
+     "note": "المدخل 804."
+    },
+    {
+     "code": "H6",
+     "nom": "818 limite haute absente",
+     "famille": "LIMSW"
+    },
+    {
+     "code": "H7",
+     "nom": "817 limite basse absente",
+     "famille": "LIMSW"
+    },
+    {
+     "code": "H8",
+     "nom": "Temps petite vitesse dépassé",
+     "famille": "TRAVEL"
+    },
+    {
+     "code": "H9",
+     "nom": "Temps grande vitesse dépassé",
+     "famille": "TRAVEL"
+    },
+    {
+     "code": "H19",
+     "nom": "Tension basse (DusukVoltaj)",
+     "famille": "V24",
+     "note": "تغذية البطاقة أقل من 17V."
+    },
+    {
+     "code": "H.22",
+     "nom": "Défaut variateur (SURUCU HATA)",
+     "famille": "VFDF",
+     "note": "المدخل ST."
+    },
+    {
+     "code": "H.24",
+     "nom": "Séisme (Deprem)",
+     "famille": "EMERG",
+     "note": "المدخل 815."
+    },
+    {
+     "code": "H.25",
+     "nom": "Incendie (Yangin)",
+     "famille": "EMERG"
+    },
+    {
+     "code": "H.26",
+     "nom": "UCM",
+     "famille": "UCM",
+     "note": "الإعداد 51. بعد إصلاح السبب: ESC مدة 5 ثوانٍ."
+    },
+    {
+     "code": "Uygun Konuma Al",
+     "nom": "Mettre en position correcte (817 et 818 coupés)",
+     "famille": "LIMSW"
+    },
+    {
+     "code": "TersYondeHareket",
+     "nom": "Mouvement en sens inverse",
+     "famille": "MAG",
+     "note": "بدّل مكان ML1 وML2. ثم ESC مدة 5 ثوانٍ."
+    },
+    {
+     "code": "istemDisiHareket",
+     "nom": "Mouvement involontaire",
+     "famille": "UCM",
+     "note": "بعد إصلاح السبب: ESC مدة 5 ثوانٍ."
+    },
+    {
+     "code": "M.Freni Hatasi",
+     "nom": "Frein moteur",
+     "famille": "MBR",
+     "note": "الإعداد 43 والمدخل BRK. بعد إصلاح السبب: ESC مدة 5 ثوانٍ."
+    },
+    {
+     "code": "Sinyal Kisa Devre",
+     "nom": "Court-circuit signaux d'afficheur",
+     "famille": "V24",
+     "note": "قصر في أسلاك شاشات الطوابق أو الكابينة."
+    },
+    {
+     "code": "ML KisaDevre",
+     "nom": "Court-circuit ML1 / ML2",
+     "famille": "MAG"
+    },
+    {
+     "code": "[R] Faz Hatasi",
+     "nom": "Phase R absente",
+     "famille": "PHNET"
+    },
+    {
+     "code": "[S] Faz Hatasi",
+     "nom": "Phase S absente",
+     "famille": "PHNET"
+    },
+    {
+     "code": "[T] Faz Hatasi",
+     "nom": "Phase T absente",
+     "famille": "PHNET"
+    },
+    {
+     "code": "Enkoder Hatasi",
+     "nom": "Défaut codeur",
+     "famille": "ENC"
+    },
+    {
+     "code": "Reg.Bob.Birakmadi",
+     "nom": "Bobine du limiteur restée collée",
+     "famille": "GOV",
+     "note": "بعد إصلاح السبب: ESC مدة 5 ثوانٍ."
+    }
+   ]
+  },
+  {
+   "marque": "STEP",
+   "serie": "F5021B",
+   "ascenseur": true,
+   "type": "armoire",
+   "complet": true,
+   "verifie": "manuel",
+   "source": {
+    "titre": "Manual F5021B (EN)",
+    "url": "https://www.mrlift.com.tr/stepf5021b.pdf"
+   },
+   "codes": [
+    {
+     "code": "01",
+     "nom": "Échéance d'entretien dépassée",
+     "famille": "SRV"
+    },
+    {
+     "code": "02",
+     "nom": "Chaîne de sécurité ouverte",
+     "famille": "CHAIN"
+    },
+    {
+     "code": "03",
+     "nom": "Fin de course haut atteint",
+     "famille": "LIMSW"
+    },
+    {
+     "code": "04",
+     "nom": "Fin de course bas atteint",
+     "famille": "LIMSW"
+    },
+    {
+     "code": "05",
+     "nom": "Porte ne s'ouvre pas (8 essais)",
+     "famille": "DOPEN"
+    },
+    {
+     "code": "06",
+     "nom": "Porte ne se ferme pas (8 essais)",
+     "famille": "DCLOSE"
+    },
+    {
+     "code": "07",
+     "nom": "Contact de serrure palière ponté",
+     "famille": "BRIDGE",
+     "note": "القفل يبقى مغلقاً 3 ثوانٍ بعد فتح الباب."
+    },
+    {
+     "code": "08",
+     "nom": "Communication cabine (CAN)",
+     "famille": "LCOM"
+    },
+    {
+     "code": "09",
+     "nom": "Défaut variateur (entrée X9)",
+     "famille": "VFDF"
+    },
+    {
+     "code": "10",
+     "nom": "Interrupteur de ralentissement haut",
+     "famille": "LIMSW"
+    },
+    {
+     "code": "11",
+     "nom": "Interrupteur de ralentissement bas",
+     "famille": "LIMSW"
+    },
+    {
+     "code": "13",
+     "nom": "Interrupteur d'extrémité",
+     "famille": "LIMSW"
+    },
+    {
+     "code": "15",
+     "nom": "Étage extrême incohérent",
+     "famille": "LIMSW"
+    },
+    {
+     "code": "16",
+     "nom": "Ralentissement haut trop court",
+     "famille": "LIMSW",
+     "note": "زد المسافة حسب السرعة الاسمية."
+    },
+    {
+     "code": "17",
+     "nom": "Ralentissement bas trop court",
+     "famille": "LIMSW",
+     "note": "زد المسافة حسب السرعة الاسمية."
+    },
+    {
+     "code": "18",
+     "nom": "Entrée de surveillance de porte (X24)",
+     "famille": "DLOCK"
+    },
+    {
+     "code": "19",
+     "nom": "Fins de course porte actifs ensemble",
+     "famille": "DCLOSE"
+    },
+    {
+     "code": "20",
+     "nom": "Étage principal ou de service mal réglé",
+     "famille": "PAR"
+    },
+    {
+     "code": "21",
+     "nom": "Moteur trop chaud (PTC)",
+     "famille": "MOT"
+    },
+    {
+     "code": "22",
+     "nom": "Cabine en sens inverse",
+     "famille": "ENC"
+    },
+    {
+     "code": "23",
+     "nom": "Survitesse",
+     "famille": "OS"
+    },
+    {
+     "code": "24",
+     "nom": "Sous-vitesse",
+     "famille": "DEV"
+    },
+    {
+     "code": "25",
+     "nom": "Temps de marche dépassé",
+     "famille": "TRAVEL",
+     "note": "F62."
+    },
+    {
+     "code": "27",
+     "nom": "Capteur de mise à niveau montée",
+     "famille": "MAG"
+    },
+    {
+     "code": "28",
+     "nom": "Capteur de mise à niveau descente",
+     "famille": "MAG"
+    },
+    {
+     "code": "29",
+     "nom": "Température local machine (X21)",
+     "famille": "MROOM"
+    },
+    {
+     "code": "30",
+     "nom": "Éclairage cabine absent",
+     "famille": "EXT"
+    },
+    {
+     "code": "31",
+     "nom": "Glissement : mouvement à l'arrêt",
+     "famille": "UCM",
+     "note": "الإنكودر يرى حركة والمصعد متوقف: افحص الفرامل والحبال."
+    },
+    {
+     "code": "32",
+     "nom": "Sécurité coupée en marche",
+     "famille": "CHAIN",
+     "note": "قد يكون السبب قفل باب."
+    },
+    {
+     "code": "33",
+     "nom": "Serrure de porte pontée",
+     "famille": "BRIDGE"
+    },
+    {
+     "code": "34",
+     "nom": "Contacteur moteur 1 (K1)",
+     "famille": "CON",
+     "note": "Y2 وX15."
+    },
+    {
+     "code": "35",
+     "nom": "Contacteur de frein (K8)",
+     "famille": "MBR",
+     "note": "Y0 وX17."
+    },
+    {
+     "code": "36",
+     "nom": "Contacteur moteur 2 (K2)",
+     "famille": "CON",
+     "note": "Y3 وX16."
+    },
+    {
+     "code": "37",
+     "nom": "Relais de serrure",
+     "famille": "BRIDGE"
+    },
+    {
+     "code": "38",
+     "nom": "Contact de frein",
+     "famille": "MBR",
+     "note": "X22 وX23."
+    },
+    {
+     "code": "39",
+     "nom": "Relais de chaîne de sécurité",
+     "famille": "CON"
+    },
+    {
+     "code": "40",
+     "nom": "Signal de marche variateur",
+     "famille": "CMD"
+    },
+    {
+     "code": "45",
+     "nom": "Relais de mise à niveau porte ouverte",
+     "famille": "BRIDGE"
+    },
+    {
+     "code": "54",
+     "nom": "Serrures palière et cabine différentes",
+     "famille": "DLOCK"
+    },
+    {
+     "code": "58",
+     "nom": "Ralentissement descente mal monté (1)",
+     "famille": "LIMSW"
+    },
+    {
+     "code": "59",
+     "nom": "Ralentissement descente mal monté (2)",
+     "famille": "LIMSW"
+    },
+    {
+     "code": "60",
+     "nom": "Ralentissement descente mal monté (3)",
+     "famille": "LIMSW"
+    },
+    {
+     "code": "61",
+     "nom": "Ralentissement descente mal monté (4)",
+     "famille": "LIMSW"
+    },
+    {
+     "code": "62",
+     "nom": "Ralentissement montée mal monté (1)",
+     "famille": "LIMSW"
+    },
+    {
+     "code": "63",
+     "nom": "Ralentissement montée mal monté (2)",
+     "famille": "LIMSW"
+    },
+    {
+     "code": "64",
+     "nom": "Ralentissement montée mal monté (3)",
+     "famille": "LIMSW"
+    },
+    {
+     "code": "65",
+     "nom": "Ralentissement montée mal monté (4)",
+     "famille": "LIMSW"
+    },
+    {
+     "code": "66",
+     "nom": "Nombre d'interrupteurs de ralentissement",
+     "famille": "PAR"
+    },
+    {
+     "code": "67",
+     "nom": "Capteurs de niveau inversés",
+     "famille": "MAG"
+    },
+    {
+     "code": "68",
+     "nom": "Longueur de zone de niveau",
+     "famille": "MAG"
+    },
+    {
+     "code": "69",
+     "nom": "Nombre d'étages en apprentissage",
+     "famille": "WELL"
+    },
+    {
+     "code": "70",
+     "nom": "Apprentissage impossible",
+     "famille": "WELL"
     }
    ]
   }
